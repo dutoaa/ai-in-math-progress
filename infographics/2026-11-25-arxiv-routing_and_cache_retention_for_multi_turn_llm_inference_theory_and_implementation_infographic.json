@@ -1,19 +1,19 @@
 {
-  "key_insight": "Jointly optimizing request routing and KV-cache retention improves multi-turn LLM serving by balancing compute and memory costs against expected session reuse.",
-  "engineering_relevance": "PARK turns this framework into a practical controller for GPU clusters, coordinating routing and local cache eviction despite asynchronous arrivals and delayed load reports.",
+  "key_insight": "Jointly pricing compute, memory, and future session reuse guides routing and KV-cache retention to improve multi-turn LLM serving throughput.",
+  "engineering_relevance": "PARK turns this optimization framework into a practical controller for GPU clusters with asynchronous arrivals, delayed load reports, and engine-local cache management.",
   "method": [
-    "Model serving with a fluid approximation using endpoint-specific compute and memory shadow prices plus session continuation values.",
-    "Develop an asymptotically optimal buffer-reserve policy that absorbs fluctuations with a vanishing capacity share.",
-    "Implement online price updates, one-turn migration lookahead, and KV retention ranked by expected reuse value per byte-epoch."
+    "Derive admission, routing, and eviction rules from a fluid model using resource shadow prices and session continuation values.",
+    "Develop an asymptotically optimal buffer-reserve policy to absorb stochastic fluctuations.",
+    "Implement PARK with online price updates, one-turn migration lookahead, and KV retention ranked by expected reuse value per byte-epoch."
   ],
-  "evidence_signal": "Serving a 197B-parameter MoE model on 16 H200 GPUs, PARK improved output throughput over the strongest baseline by 24.2% on SWE and 40.0% on Terminal-Bench; 128-GPU tests sustained 50,789–67,363 output tokens/s.",
-  "watch_item": "Results cover one model and two agent benchmarks; robustness to other workloads and inaccurate reuse estimates remains to be established.",
+  "evidence_signal": "Serving a 197B-parameter MoE model on 16 H200 GPUs, PARK improves output throughput over the strongest of five baselines by 24.2% on SWE and 40.0% on Terminal-Bench; separate 128-GPU tests sustain 50,789–67,363 output tokens/s.",
+  "watch_item": "The asymptotic guarantee applies to the buffer-reserve policy; production PARK performance may depend on workload-specific reuse estimates and delayed cluster telemetry.",
   "hashtags": [
     "#LLMInference",
     "#KVCache",
     "#ResourceAllocation",
-    "#DistributedSystems",
-    "#AgentInfrastructure"
+    "#GPUClusters",
+    "#MultiTurnAgents"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
   "paper_date": "2026-11-25",
   "paper_category": "Number Theory and Algebra",
-  "generated_at": "2026-11-28T20:45:07",
+  "generated_at": "2026-11-29T21:10:20",
   "generator": "openai"
 }
