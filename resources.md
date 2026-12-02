@@ -1,6 +1,6 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-01
+Generated: 2026-12-02
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
 ## 1. Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning
