@@ -1,0 +1,54 @@
+{
+  "repo_title": "AI in Math",
+  "period": "month",
+  "label": "2026-11",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 223,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-11",
+    "executive_summary": "The supplied November 2026 papers point toward AI-assisted mathematics built around tighter connections between discovery, computation, and verification. LLM agents are being paired with interpretable small models for conjecture generation, proof assistants for formalization, and computer algebra for immediate reasoning checks. Scientific computing shows a parallel emphasis on reliability: convergence analysis, exact integration, structure-preserving representations, and rigorous numerical certification complement improvements in neural PDE solvers. Mathematical reasoning research increasingly examines how post-training changes exploration, coverage, and generalization, rather than treating benchmark accuracy as sufficient evidence of capability transfer. Operations research provides another important testing ground, with evaluations of agent-designed algorithms and LLM assistance on open mixed-integer programming instances. These conclusions are based on the provided metadata and often-truncated abstracts; they describe reported contributions rather than independently verified results.",
+    "major_themes": [
+      "Discovery linked to verification: conjecture-generation systems and formalization agents address complementary stages of mathematical research.",
+      "Verification during reasoning: computer algebra, proof assistants, and executable checks are being integrated into workflows rather than reserved for final outputs.",
+      "Neural PDE methods with stronger numerical foundations: convergence theory, integration accuracy, validation-based parameter selection, and certification receive sustained attention.",
+      "Mathematical structure as an architectural constraint: harmonic representations, compatible differential complexes, symmetry, and well-balanced formulations encode properties that generic losses may not preserve.",
+      "Exploration beyond raw entropy: reasoning methods distinguish useful diversity from invalid trajectories and study how sharpening affects difficult problems.",
+      "Distillation under scrutiny: capability transfer, supervision redundancy, and access to black-box teachers emerge as separate design challenges.",
+      "Agentic optimization facing realistic tests: open MIP instances, large-scale operations research benchmarks, and modeling-error analyses expose gaps beyond code generation.",
+      "Statistical and computational efficiency: sparse differentiation, random features, reduced-order models, adaptive group sizes, and latent-space search target the cost of mathematical AI."
+    ],
+    "notable_papers": [
+      "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models — Proposes a discovery workflow in which an LLM generates mathematical datasets, trains narrow models, and interprets learned patterns to formulate conjectures. It connects open-ended data exploration with language-based mathematical reasoning; the supplied abstract does not establish downstream proof success.",
+      "Turing Agent: Agentic Formal Verification for Mathematical Research — Introduces an orchestration framework for research-level formal verification using theorem and proof formalization agents, structured decomposition, parallel verification, accumulated proof experience, and selective semantic review. Its importance lies in treating verification as a coordinated research workflow rather than a single proof-generation task.",
+      "Rigorously Certified Neural-Network Computation of Nonlinear Water Waves at Near-Machine Precision — Combines neural discovery with rigorous computer-assisted numerical certification and formal verification. The abstract reports near-machine-precision equation residuals and recovery of several water-wave families, illustrating a route from learned numerical candidates toward trustworthy scientific results without making small residuals alone the standard of correctness.",
+      "Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit — Develops convergence analysis for regularized Newton and Gauss-Newton methods in neural PDE training. It addresses a theoretical gap behind the growing empirical use of second-order optimizers, with the stated analysis tied to the overparameterized limit.",
+      "Exact Integration of ReLU-type Neural Networks for Solving PDEs — Identifies a setting in which standard numerical integration during training yields incorrect gradients for spatial-gradient-dependent objectives, even as the number of integration points increases. Its integration framework for single-hidden-layer ReLU networks highlights an important distinction between approximation capacity and a numerically correct training objective.",
+      "On the Generalization Limitation of On-Policy Distillation for Post-RL Consolidation — Reports that strong in-distribution imitation need not preserve broader teacher capabilities. In the described extrapolative evaluations, distilled models reach 96.04–102.73% of teacher in-distribution scores while remaining 2.45–16.25% below the base model's out-of-distribution scores, making generalization a central evaluation requirement.",
+      "Controlling Sharpening in LLM Post-Training — Derives closed-form optimal policies for KL-regularized pass@k and max@k objectives. The reported analysis explains how repeated-sampling objectives redirect learning pressure toward harder prompts, providing a theoretical lens on the trade-off between single-answer accuracy and behavioral coverage.",
+      "Catch It Where It Happens: Real Time Error Correction During LLM Reasoning — Proposes deterministic checks of reasoning steps as they are generated, demonstrated in symbolic mathematics through computer algebra. It offers a targeted alternative to restarting after an incorrect final answer or relying exclusively on another LLM as verifier.",
+      "How Much Can Large Language Models Help Solve MIPs? — Introduces LLM4MIP, a benchmark using 217 open MIPLIB 2017 instances. The abstract reports that LLMs can exploit instance-specific structure through heuristics, cutting planes, and sometimes mathematical proofs, making it a substantive test of assistance on unresolved computational instances rather than a claim that all instances are solved.",
+      "Embedding a de Rham Complex Structure into Eig-PIELM for Maxwell Eigenvalue Problems — Constructs a structure-preserving neural eigenvalue method that removes represented gradient modes before the eigensolve. It demonstrates why imposing boundary conditions alone may be insufficient and why compatible trial spaces matter for avoiding nonphysical solutions."
+    ],
+    "field_progress": [
+      "The proposed mathematical AI workflow is becoming more modular: discovery, formalization, verification, and numerical certification are increasingly treated as distinct components with explicit interfaces. The supplied papers do not yet establish a universally reliable end-to-end system.",
+      "Neural scientific computing is moving beyond residual minimization as its sole organizing principle. Papers analyze optimizer convergence, integration-induced gradient errors, identifiability, and preservation of physical or geometric structure.",
+      "Reasoning evaluation is broadening from aggregate correctness to capability coverage, out-of-distribution transfer, modeling fidelity, and error localization. The distillation and optimization-modeling studies show why executable or in-distribution-successful outputs can still be inadequate.",
+      "Post-training research offers more differentiated accounts of exploration and optimization. Effective entropy, hard-prompt transition analysis, advantage matching, and U-statistic-based group-size selection address different mechanisms rather than assuming that more randomness or more samples are always beneficial.",
+      "Application-facing benchmarks are raising the bar for agentic algorithm design. FrontierOR reports that its strongest one-shot model meets the combined objective-quality and runtime criterion on only 39% of large instances, while LLM4MIP tests assistance on open instances and modeling studies examine feasible-but-incorrect solutions."
+    ],
+    "open_questions": [
+      "Can conjecture-generation systems reliably pass their outputs to formalization and proof tools without losing the intended mathematical meaning, and how should discovery success be measured independently of plausible-looking conjectures?",
+      "How can formal verification workflows validate that specifications faithfully express the original mathematical or scientific problem, rather than merely proving a mistranslated statement?",
+      "Which neural PDE guarantees survive finite width, finite precision, imperfect quadrature, and practical stopping criteria, and how can rigorous error certification become affordable for larger problems?",
+      "Can post-training improve hard-problem success while preserving useful reasoning diversity and out-of-distribution capability, especially when distilling from multiple or black-box teachers?",
+      "How should benchmarks distinguish genuine algorithmic progress from benchmark-specific heuristics, hidden modeling errors, and excessive search costs in agentic optimization?"
+    ],
+    "outlook": "The most promising direction suggested by this collection is a closed-loop mathematical workflow: generate candidates, test them computationally, identify errors locally, and certify the resulting claims with tools suited to the task. Near-term progress should be judged by verified outcomes and total computational cost, not only fluent derivations, low training residuals, or in-distribution scores. Particularly valuable next steps would connect discovery agents to explicit semantic checks, extend neural-solver guarantees to practical finite settings, and evaluate reasoning systems on generalization and realistic optimization workloads. Because many supplied abstracts end before their complete results or limitations, stronger comparative claims require examination of the full papers.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-11.md",
+  "generated_at": "2026-12-03T01:40:35"
+}
