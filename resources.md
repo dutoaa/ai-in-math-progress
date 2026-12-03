@@ -1,164 +1,164 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-02
+Generated: 2026-12-03
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
-## 1. Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning
+## 1. Iterative Physics-Informed Corrections for PDE Solving
 
-- Date: 2026-11-28
-- Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2611.38931v1
-- PDF: https://arxiv.org/pdf/2611.38931v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-28-arxiv-advantage_matching_a_general_reinforcement_learning_framework_for_llm_reasoning_infographic.json
-
-## 2. How Much Can Large Language Models Help Solve MIPs?
-
-- Date: 2026-11-27
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2611.38194v1
-- PDF: https://arxiv.org/pdf/2611.38194v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-how_much_can_large_language_models_help_solve_mips_infographic.json
-
-## 3. Simplicity is Enough: ReAct Agents for Prompt Optimization
-
-- Date: 2026-11-26
-- Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2611.36061v1
-- PDF: https://arxiv.org/pdf/2611.36061v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-26-arxiv-simplicity_is_enough_react_agents_for_prompt_optimization_infographic.json
-
-## 4. Unrolled iterative reconstruction networks for implicit motion compensation in dynamic nano computed tomography
-
-- Date: 2026-11-27
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2611.37321v1
-- PDF: https://arxiv.org/pdf/2611.37321v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-unrolled_iterative_reconstruction_networks_for_implicit_motion_compensation_in_dynamic_nan_infographic.json
-
-## 5. Towards LLM-Driven Automation of Lagrangian Relaxation Design for Mixed-Integer Linear Programs
-
-- Date: 2026-11-27
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2611.37386v1
-- PDF: https://arxiv.org/pdf/2611.37386v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-towards_llm_driven_automation_of_lagrangian_relaxation_design_for_mixed_integer_linear_pro_infographic.json
-
-## 6. Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective
-
-- Date: 2026-11-26
-- Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2611.36453v1
-- PDF: https://arxiv.org/pdf/2611.36453v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-26-arxiv-mind_the_domain_gap_post_training_robustness_is_geometrically_selective_infographic.json
-
-## 7. Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia
-
-- Date: 2026-11-27
+- Date: 2026-12-02
 - Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2611.37068v1
-- PDF: https://arxiv.org/pdf/2611.37068v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-corleone_jl_a_modular_shooting_framework_for_dynamic_optimization_and_scientific_machine_l_infographic.json
+- arXiv: https://arxiv.org/abs/2612.03113v1
+- PDF: https://arxiv.org/pdf/2612.03113v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-iterative_physics_informed_corrections_for_pde_solving_infographic.json
 
-## 8. Bi-fidelity Design of Nonlinear Dynamical Systems Under Uncertainty Using Neural Networks
+## 2. From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning
 
-- Date: 2026-11-27
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2611.36920v1
-- PDF: https://arxiv.org/pdf/2611.36920v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-bi_fidelity_design_of_nonlinear_dynamical_systems_under_uncertainty_using_neural_networks_infographic.json
-
-## 9. The Spatial Confounding Endgame: Resolution, Roughness, and the Limits of Effect Estimation
-
-- Date: 2026-11-28
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2611.38577v1
-- PDF: https://arxiv.org/pdf/2611.38577v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-28-arxiv-the_spatial_confounding_endgame_resolution_roughness_and_the_limits_of_effect_estimation_infographic.json
-
-## 10. Stability-Certified Imitation Learning for Boundary Control of Reaction--Diffusion PDEs
-
-- Date: 2026-11-27
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2611.36755v1
-- PDF: https://arxiv.org/pdf/2611.36755v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-stability_certified_imitation_learning_for_boundary_control_of_reaction_diffusion_pdes_infographic.json
-
-## 11. ReasModel: An Asynchronous Multi-Agent System for End-to-End Mathematical Modeling
-
-- Date: 2026-11-26
+- Date: 2026-12-02
 - Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2611.35569v1
-- PDF: https://arxiv.org/pdf/2611.35569v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-26-arxiv-reasmodel_an_asynchronous_multi_agent_system_for_end_to_end_mathematical_modeling_infographic.json
+- arXiv: https://arxiv.org/abs/2612.03069v1
+- PDF: https://arxiv.org/pdf/2612.03069v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-from_self_correction_to_self_evolution_agentic_test_time_learning_for_mathematical_reasoni_infographic.json
 
-## 12. Formalizing a Syntax-Directed Graph Rewriting Language in Rocq
+## 3. Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models
 
-- Date: 2026-11-27
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2611.37927v1
-- PDF: https://arxiv.org/pdf/2611.37927v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-formalizing_a_syntax_directed_graph_rewriting_language_in_rocq_infographic.json
+- Date: 2026-12-01
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.02167v1
+- PDF: https://arxiv.org/pdf/2612.02167v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-duet_prm_factorizing_plan_reliability_and_step_correctness_in_process_reward_models_infographic.json
 
-## 13. Physics-Informed Optimal Control by Control-Only Supervision with Error Guarantees on Value and Policy
+## 4. Operator Learning for Data Assimilation and Unique Continuation in PDEs
 
-- Date: 2026-11-27
-- Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2611.37139v1
-- PDF: https://arxiv.org/pdf/2611.37139v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-physics_informed_optimal_control_by_control_only_supervision_with_error_guarantees_on_valu_infographic.json
+- Date: 2026-12-01
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.02102v1
+- PDF: https://arxiv.org/pdf/2612.02102v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-operator_learning_for_data_assimilation_and_unique_continuation_in_pdes_infographic.json
 
-## 14. Beyond Decoupled Decisions: Jointly Learning Label Extension and Column Selection in Column Generation for Vehicle Routing
+## 5. Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours
 
-- Date: 2026-11-26
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2611.36229v1
-- PDF: https://arxiv.org/pdf/2611.36229v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-26-arxiv-beyond_decoupled_decisions_jointly_learning_label_extension_and_column_selection_in_column_infographic.json
-
-## 15. QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification
-
-- Date: 2026-11-27
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2611.36857v1
-- PDF: https://arxiv.org/pdf/2611.36857v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-qimeng_theoremv_agentic_theorem_proving_with_speculated_irs_for_large_scale_rtl_formal_ver_infographic.json
-
-## 16. On forest-type tree ensemble approaches to density learning under a generalized Bayesian framework
-
-- Date: 2026-11-29
+- Date: 2026-12-02
 - Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2611.39208v1
-- PDF: https://arxiv.org/pdf/2611.39208v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-29-arxiv-on_forest_type_tree_ensemble_approaches_to_density_learning_under_a_generalized_bayesian_f_infographic.json
+- arXiv: https://arxiv.org/abs/2612.03631v1
+- PDF: https://arxiv.org/pdf/2612.03631v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-flow_matching_based_surrogate_model_for_solar_perturbed_lunar_flyby_tours_infographic.json
 
-## 17. Good-Turing for neighborhoods: sharp leave-one-out risk bounds for the mass near values seen $k$ times
+## 6. Grab, Drop, Glue: Formalizing Deep Learning's Data Flows
 
-- Date: 2026-11-28
+- Date: 2026-12-02
 - Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2611.38912v1
-- PDF: https://arxiv.org/pdf/2611.38912v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-28-arxiv-good_turing_for_neighborhoods_sharp_leave_one_out_risk_bounds_for_the_mass_near_values_see_infographic.json
+- arXiv: https://arxiv.org/abs/2612.04311v1
+- PDF: https://arxiv.org/pdf/2612.04311v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-grab_drop_glue_formalizing_deep_learning_s_data_flows_infographic.json
 
-## 18. Thinking Like a Mathematician: Counterexample-Guided Bidirectional Reasoning for Mathematical Discovery
+## 7. Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations
 
-- Date: 2026-11-27
+- Date: 2026-12-01
 - Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2611.37608v1
-- PDF: https://arxiv.org/pdf/2611.37608v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-thinking_like_a_mathematician_counterexample_guided_bidirectional_reasoning_for_mathematic_infographic.json
+- arXiv: https://arxiv.org/abs/2612.02353v1
+- PDF: https://arxiv.org/pdf/2612.02353v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-autonomous_formalisation_of_finite_dimensional_quantum_mechanics_grounded_in_axiomatic_fou_infographic.json
 
-## 19. Composing SAT and Algebraic Certificates in Lean for End-to-End Circuit Verification
+## 8. Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning
 
-- Date: 2026-11-27
+- Date: 2026-12-02
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.02997v1
+- PDF: https://arxiv.org/pdf/2612.02997v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-guide_as_you_go_experience_driven_streaming_guidance_for_mathematical_reasoning_infographic.json
+
+## 9. Deep Hilbert--Galerkin Methods for Partially Observed Stochastic Control
+
+- Date: 2026-12-01
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.02035v1
+- PDF: https://arxiv.org/pdf/2612.02035v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-deep_hilbert_galerkin_methods_for_partially_observed_stochastic_control_infographic.json
+
+## 10. When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+
+- Date: 2026-11-30
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2611.41906v1
+- PDF: https://arxiv.org/pdf/2611.41906v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-30-arxiv-when_and_why_muon_wins_a_complexity_theoretic_separation_from_sgd_infographic.json
+
+## 11. Algebraic spectral representation of spherical random fields
+
+- Date: 2026-12-02
 - Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2611.37210v1
-- PDF: https://arxiv.org/pdf/2611.37210v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-composing_sat_and_algebraic_certificates_in_lean_for_end_to_end_circuit_verification_infographic.json
+- arXiv: https://arxiv.org/abs/2612.03761v1
+- PDF: https://arxiv.org/pdf/2612.03761v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-algebraic_spectral_representation_of_spherical_random_fields_infographic.json
 
-## 20. Stochastic Gradient Descent Dynamics in Neural Networks with Exponential Spline Activations
+## 12. TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information
 
-- Date: 2026-11-27
+- Date: 2026-12-01
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.02419v1
+- PDF: https://arxiv.org/pdf/2612.02419v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-textpredopt_a_testbed_for_llm_predict_then_optimize_with_textual_information_infographic.json
+
+## 13. Where Modal Logic Meets Machine Learning: Graph Neural Networks
+
+- Date: 2026-12-01
 - Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2611.37201v1
-- PDF: https://arxiv.org/pdf/2611.37201v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-27-arxiv-stochastic_gradient_descent_dynamics_in_neural_networks_with_exponential_spline_activation_infographic.json
+- arXiv: https://arxiv.org/abs/2612.02011v1
+- PDF: https://arxiv.org/pdf/2612.02011v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-where_modal_logic_meets_machine_learning_graph_neural_networks_infographic.json
+
+## 14. CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics
+
+- Date: 2026-12-01
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.02761v1
+- PDF: https://arxiv.org/pdf/2612.02761v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-cumath_a_benchmark_for_evaluating_llm_step_by_step_reasoning_in_undergraduate_mathematics_infographic.json
+
+## 15. RoMA: VLM as Universal Robot Policy via Environment Scaling
+
+- Date: 2026-11-30
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2611.41797v1
+- PDF: https://arxiv.org/pdf/2611.41797v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-30-arxiv-roma_vlm_as_universal_robot_policy_via_environment_scaling_infographic.json
+
+## 16. Distilling Model-Inherent Reasoning Circuit for Large Language Models
+
+- Date: 2026-12-02
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.03091v1
+- PDF: https://arxiv.org/pdf/2612.03091v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-distilling_model_inherent_reasoning_circuit_for_large_language_models_infographic.json
+
+## 17. Optimal Model-Free Learning in Average-Reward MDPs via Bellman Sharpness
+
+- Date: 2026-12-01
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.02786v1
+- PDF: https://arxiv.org/pdf/2612.02786v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-optimal_model_free_learning_in_average_reward_mdps_via_bellman_sharpness_infographic.json
+
+## 18. When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct
+
+- Date: 2026-12-02
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.03912v1
+- PDF: https://arxiv.org/pdf/2612.03912v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-02-arxiv-when_does_preference_optimization_transfer_to_reasoning_a_preference_signal_ablation_on_ll_infographic.json
+
+## 19. AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education
+
+- Date: 2026-12-01
+- Category: AI math
+- arXiv: https://arxiv.org/abs/2612.00952v2
+- PDF: https://arxiv.org/pdf/2612.00952v2
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-01-arxiv-aid_cif_an_ai_enhanced_dynamic_curriculum_integration_framework_for_agent_mediated_educati_infographic.json
+
+## 20. Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data
+
+- Date: 2026-11-30
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.00434v1
+- PDF: https://arxiv.org/pdf/2612.00434v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-11-30-arxiv-generative_ai_transformation_of_banks_and_financial_institutions_a_generalised_transformat_infographic.json
