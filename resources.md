@@ -1,6 +1,6 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
 ## 1. Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks
