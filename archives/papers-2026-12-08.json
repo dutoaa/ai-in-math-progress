@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-04-arxiv-slm_reasons_llm_advises_a_cost_efficient_collaborative_reasoning_framework",
+    "arxiv_id": "2612.08353v1",
+    "date": "2026-12-04",
+    "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+    "authors": "Jawad Hossain, Pin Yu Chen, Chong Liu",
+    "abstract": "Deploying large language models (LLMs) for reasoning-intensive tasks presents a fundamental cost-accuracy trade-off: frontier models achieve strong performance but incur substantial inference costs, whereas small local models are inexpensive but less reliable. We introduce SRLA, a refinement framework in which a small language model (SLM) performs the primary reasoning and selectively seeks feedback from an LLM when its reasoning is likely to contain an error. SRLA determines when and where external guidance is needed using Chunk-level Guided Scoring (CGS), a lightweight adapter trained with direct preference optimization on chunk-level correctness preferences. At inference time, CGS evaluates intermediate reasoning without access to reference answers and identifies the least reliable portion of the solution. When the refinement gate is triggered, the LLM advisor receives the original problem, complete solver trajectory, and problematic chunk, and returns a structured diagnosis with targeted corrective feedback. The SLM uses this feedback to refine its solution, otherwise reasoning entirely locally. We evaluate SRLA on five mathematical reasoning and six code generation benchmarks using Qwen3.5-9B as the local solver and GPT-5.4 as the advisor. SRLA matches or exceeds standalone GPT-5.4 on the majority of benchmarks while reducing per-problem external API cost by up to 92% on mathematical reasoning and 94% on code generation. On several benchmarks, the advisor is invoked rarely, yielding negligible external API cost while preserving strong accuracy. These results demonstrate that selectively using frontier LLMs to diagnose and advise a capable local solver can achieve frontier-level reasoning performance at substantially lower external API cost.",
+    "category": "Mathematical Reasoning",
+    "source": "arXiv",
+    "published": "2026-12-04T21:55:45Z",
+    "updated": "2026-12-04T21:55:45Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.08353v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.08353v1"
+      }
+    ],
+    "score": 76,
+    "infographic": {
+      "key_insight": "SRLA lets a small local model do the reasoning and selectively request targeted advice from a frontier model, preserving strong accuracy while reducing external API costs.",
+      "engineering_relevance": "Selective diagnosis and correction offer a practical way to reduce paid API usage in mathematical reasoning and code-generation systems.",
+      "method": [
+        "A local SLM generates the solution and remains the primary reasoner.",
+        "Chunk-level Guided Scoring, trained with direct preference optimization, identifies unreliable reasoning without reference answers.",
+        "When refinement is triggered, an LLM diagnoses the problematic chunk and provides feedback for the SLM to revise its solution."
+      ],
+      "evidence_signal": "Across five math and six code benchmarks, Qwen3.5-9B with GPT-5.4 advice matched or exceeded standalone GPT-5.4 on most benchmarks, reducing per-problem external API costs by up to 92% for math and 94% for code.",
+      "watch_item": "Reported savings concern external API costs; deployment should also account for local inference, scorer training, and refinement latency.",
+      "hashtags": [
+        "#MathematicalReasoning",
+        "#SmallLanguageModels",
+        "#CollaborativeAI",
+        "#EfficientInference",
+        "#CodeGeneration"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-slm_reasons_llm_advises_a_cost_efficient_collaborative_reasoning_framework",
+      "paper_title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+      "paper_date": "2026-12-04",
+      "paper_category": "Mathematical Reasoning",
+      "generated_at": "2026-12-08T02:46:41",
+      "generator": "openai"
+    }
+  },
+  {
     "id": "2026-12-03-arxiv-contributions_to_solving_optimization_and_optimal_control_problems_subject_to_stochastic_d",
     "arxiv_id": "2612.05493v1",
     "date": "2026-12-03",
@@ -27,17 +80,17 @@
         "url": "https://arxiv.org/pdf/2612.05493v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "Neural networks and ODE-based solvers offer complementary approaches to optimization and optimal control under uncertainty.",
-      "engineering_relevance": "These methods could support engineering decisions with probabilistic constraints and the numerical solution of high-dimensional dynamical systems.",
+      "key_insight": "Neural-network and ODE-based methods address optimization and optimal control under uncertainty, with global convergence guarantees for a specific distributionally robust formulation.",
+      "engineering_relevance": "These methods could support risk-aware engineering decisions and the numerical solution of high-dimensional dynamical systems.",
       "method": [
-        "Compare direct and indirect chance-constrained optimal control methods using copulas to model uncertainty dependence.",
+        "Compare direct and indirect chance-constrained control methods using copulas to model uncertainty dependence.",
         "Derive KKT-based ODE solvers and a recurrent neural-network duplex for distributionally robust joint chance-constrained geometric optimization.",
-        "Use physics-informed neural networks for initial-value and two-point boundary-value problems."
+        "Apply physics-informed neural networks to initial-value and two-point boundary-value problems."
       ],
-      "evidence_signal": "The abstract reports global convergence guarantees for the recurrent-network optimizer and numerical efficiency evaluations on high-dimensional ODE systems from spatially discretized PDEs.",
-      "watch_item": "The abstract provides no quantitative benchmarks, leaving practical speedups and scalability relative to conventional solvers unclear.",
+      "evidence_signal": "The abstract reports global convergence guarantees for the recurrent-network solver and numerical efficiency evaluations of PINNs on high-dimensional ODE systems from spatially discretized PDEs.",
+      "watch_item": "The abstract provides no quantitative performance results, and the stated convergence guarantees should not be generalized to all methods presented.",
       "hashtags": [
         "#Optimization",
         "#OptimalControl",
@@ -51,7 +104,222 @@
       "paper_title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
       "paper_date": "2026-12-03",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-06T21:04:43",
+      "generated_at": "2026-12-08T02:46:43",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-just_in_time_physics_adaptation_regime_adaptive_pinns",
+    "arxiv_id": "2612.07495v1",
+    "date": "2026-12-04",
+    "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+    "authors": "Lefei Zhang, Jian Cheng Wong, Chin Chun Ooi, Yew-Soon Ong, Ivor W. Tsang, Masashi Sugiyama",
+    "abstract": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized families of partial differential equations (PDEs) that share a common form yet span heterogeneous parameter regimes, requiring models to rapidly adapt and generalize to unseen parameter settings. We study physics-informed meta-learning with just-in-time physics adaptation, where a task-specific linear output head is solved by ridge least squares, yielding a stable and differentiable closed-form adaptation. A central challenge arises under multi-regime task distributions: widely separated regimes induce distinct solution structures and adaptation geometries, such that naive pooling can cause severe negative transfer. We show that (i) training on a single regime fails to transfer across regimes, and (ii) a shared meta-learner trained on multiple regimes can degrade on all regimes. While mixture-of-experts is a natural regime-adaptive strategy, it requires explicit expert selection and tends to be brittle when regime boundaries are ambiguous or continuous. To overcome these challenges, we propose a regime-adaptive physics-informed meta-learning framework that avoids expert selection and explicit regime clustering by conditioning the representation on a learned task embedding through a nonlinear fusion network, followed by just-in-time physics adaptation. We introduce two geometry-aware measures: PDE-constraint compatibility characterizes within-task PDE-constraint interaction, and adaptation-geometry divergence captures cross-task adaptation mismatch through the task-specific least-squares geometry. Our evaluations on benchmark datasets demonstrate improved cross-regime generalization of our framework and provide interpretable regime separation analyses and ablation studies.",
+    "category": "Optimization and PDEs",
+    "source": "arXiv",
+    "published": "2026-12-04T13:51:15Z",
+    "updated": "2026-12-04T13:51:15Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "math.NA"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.07495v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.07495v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "Conditioning a shared physics-informed model on learned task embeddings enables adaptation across heterogeneous PDE regimes without explicit expert selection or regime clustering.",
+      "engineering_relevance": "The approach targets rapid reuse of PDE solvers across parameter settings while reducing negative transfer between distinct physical regimes.",
+      "method": [
+        "Fuse a learned task embedding nonlinearly with the shared representation.",
+        "Adapt the task-specific linear output head using differentiable closed-form ridge least squares.",
+        "Analyze PDE-constraint compatibility and cross-task adaptation-geometry divergence."
+      ],
+      "evidence_signal": "Benchmark evaluations report improved cross-regime generalization, supported by regime-separation analyses and ablations, but the abstract provides no quantitative gains.",
+      "watch_item": "Closed-form adaptation still requires solving a task-specific linear system, so cost and numerical conditioning warrant attention as the output-head dimension grows.",
+      "hashtags": [
+        "#PhysicsInformedLearning",
+        "#MetaLearning",
+        "#PDESolvers",
+        "#RegimeAdaptation",
+        "#ScientificMachineLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-just_in_time_physics_adaptation_regime_adaptive_pinns",
+      "paper_title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+      "paper_date": "2026-12-04",
+      "paper_category": "Optimization and PDEs",
+      "generated_at": "2026-12-08T02:46:45",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-05-arxiv-adaptive_physics_informed_neural_networks",
+    "arxiv_id": "2612.08615v1",
+    "date": "2026-12-05",
+    "title": "Adaptive Physics-Informed Neural Networks",
+    "authors": "Assaf Zimand, Shai Dekel",
+    "abstract": "Physics-Informed Neural Networks (PINNs) provide a flexible framework for solving partial differential equations (PDEs). However, standard PINNs typically employ a fixed network architecture chosen a priori and optimize only the corresponding network weights. Such architectures may be inefficient when the complexity of the target solution varies substantially across the spatiotemporal domain. In this work, we introduce a method that adapts the network architecture during PINN training. Inspired by adaptive domain-decomposition methods and grounded in nonlinear approximation theory, our approach allocates network capacity according to the local complexity of the solution. Experiments on the Burgers, nonlinear Schrödinger, Allen-Cahn, Korteweg-de Vries and Kuramoto-Sivashinsky equations demonstrate that the method produces more parameter-efficient models while achieving accuracy comparable to or better than that of standard fixed-architecture PINNs.",
+    "category": "Optimization and PDEs",
+    "source": "arXiv",
+    "published": "2026-12-05T06:24:25Z",
+    "updated": "2026-12-05T06:24:25Z",
+    "primary_category": "math.NA",
+    "categories": [
+      "math.NA",
+      "math-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.08615v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.08615v1"
+      }
+    ],
+    "score": 71,
+    "infographic": {
+      "key_insight": "Adapting PINN architecture during training allocates capacity to local solution complexity instead of relying on a fixed network.",
+      "engineering_relevance": "Adaptive capacity allocation could reduce model size for PDE solutions with uneven spatiotemporal complexity while preserving accuracy.",
+      "method": [
+        "Adapt the network architecture during PINN training.",
+        "Allocate capacity according to local solution complexity.",
+        "Draw on adaptive domain decomposition and nonlinear approximation theory."
+      ],
+      "evidence_signal": "Experiments on Burgers, nonlinear Schrödinger, Allen–Cahn, Korteweg–de Vries, and Kuramoto–Sivashinsky equations report greater parameter efficiency with comparable or better accuracy than fixed-architecture PINNs.",
+      "watch_item": "The abstract does not quantify architecture-adaptation overhead, so fewer parameters should not be assumed to mean faster training.",
+      "hashtags": [
+        "#PhysicsInformedNeuralNetworks",
+        "#AdaptiveArchitectures",
+        "#ScientificMachineLearning",
+        "#PDESolvers",
+        "#NonlinearApproximation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-05-arxiv-adaptive_physics_informed_neural_networks",
+      "paper_title": "Adaptive Physics-Informed Neural Networks",
+      "paper_date": "2026-12-05",
+      "paper_category": "Optimization and PDEs",
+      "generated_at": "2026-12-08T02:46:46",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-online_penalty_parameter_adaptation_for_admm_from_convex_theory_to_nonconvex_ai_workloads",
+    "arxiv_id": "2612.08436v1",
+    "date": "2026-12-04",
+    "title": "Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads",
+    "authors": "Selina Y. Xiao, Meisam Razaviyayn",
+    "abstract": "The practical performance of the Alternating Direction Method of Multipliers (ADMM) is highly sensitive to its penalty parameter $ρ$, particularly in stochastic and nonconvex machine learning settings. Although various tuning mechanisms exist, most rely on ad-hoc heuristics that lack theoretical foundations and formal connections. To bridge this gap, we introduce a unified online convex optimization framework for dynamically adapting the log-penalty $u = \\log ρ$. Under this framework, existing principles (such as residual balancing and spectral-radius approximation) are reinterpreted as convex online loss functions. Parameter updates are then driven by (clipped) online gradient descent over the chosen loss. This perspective allows us to unify, extend, and rigorously analyze these heuristics. Our analysis is loss-agnostic across a broad class of convex losses. We establish an $\\mathcal{O}(\\sqrt{K})$ regret bound against the best fixed log-penalty on the realized frozen losses. For exact convex two-block ADMM with bounded iterates, a fixed-reference Lyapunov analysis further guarantees an $\\mathcal{O}(K^{-1/2})$ best-iterate decay of the squared residual pair. Empirically, absolute-target updates perform best on most convex and quantization problems, whereas damped spectral-radius updates excel in federated learning. On 3-bit language-model quantization, our framework achieves both the lowest WikiText-2 perplexity and the smallest perplexity span over a 1000-fold initialization range: 1.33, compared to 7.70 for a normalized square-root update and 26.13 for the default schedule.",
+    "category": "Theorem Proving",
+    "source": "arXiv",
+    "published": "2026-12-04T23:57:05Z",
+    "updated": "2026-12-04T23:57:05Z",
+    "primary_category": "math.OC",
+    "categories": [
+      "math.OC",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.08436v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.08436v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "ADMM penalty tuning can be unified as online convex optimization of the log-penalty, with regret guarantees and conditional residual convergence.",
+      "engineering_relevance": "Adaptive penalty updates can reduce initialization sensitivity in optimization, model quantization, and federated learning.",
+      "method": [
+        "Optimize u = log ρ using clipped online gradient descent.",
+        "Express residual-balancing and spectral-radius principles as convex online losses.",
+        "Prove O(√K) regret against the best fixed log-penalty on realized frozen losses."
+      ],
+      "evidence_signal": "In 3-bit language-model quantization, the framework reports the lowest WikiText-2 perplexity and a perplexity span of 1.33 across a 1000-fold initialization range, versus 7.70 and 26.13 for the compared updates.",
+      "watch_item": "The O(K^−1/2) best-iterate squared-residual guarantee requires exact convex two-block ADMM with bounded iterates; it does not establish convergence for nonconvex AI workloads.",
+      "hashtags": [
+        "#ADMM",
+        "#OnlineOptimization",
+        "#ConvexAnalysis",
+        "#ModelQuantization",
+        "#FederatedLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-online_penalty_parameter_adaptation_for_admm_from_convex_theory_to_nonconvex_ai_workloads",
+      "paper_title": "Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads",
+      "paper_date": "2026-12-04",
+      "paper_category": "Theorem Proving",
+      "generated_at": "2026-12-08T02:46:48",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-relpo_resolution_lifted_policy_optimization_for_rl_post_training_of_autoregressive_diffusi",
+    "arxiv_id": "2612.06768v1",
+    "date": "2026-12-04",
+    "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+    "authors": "Junde Wu, Jiayuan Zhu, Minhao Hu, Weixiang Shen, Fenglin Liu, Jiazhen Pan",
+    "abstract": "Autoregressive (AR)--diffusion hybrid language models combine revisable latent refinement with irreversible token realization, creating a distinct challenge for reinforcement learning (RL) post-training in assigning outcome credit across both forms of decision making. We observe that hybrid generation naturally induces a \\emph{native relaxation hierarchy}. Each partially resolved state defines a completion fiber containing all terminal sequences consistent with its committed tokens, while its unresolved latent state determines a continuation distribution over this fiber. Latent refinement reshapes this distribution while preserving possible completions, whereas autoregressive realization progressively contracts the fiber toward a single discrete output. Building on this structure, we introduce \\textsc{ReLPO} (\\textbf{Resolution-Lifted Policy Optimization}), which propagates terminal outcome information through the hierarchy using a \\emph{Resolution-Lifted Outcome Value} (RLOV). RLOV defines a soft potential over partially resolved states and is learned from completed rollouts and terminal verifier rewards through a consistency relation spanning both refinement and resolution transitions. The resulting shared potential guides continuous latent refinement and autoregressive realization through a coupled policy improvement operator, allowing terminal outcomes to coordinate refinement, deferral, and token commitment throughout generation. Across eight mathematical reasoning and code-generation benchmarks, \\textsc{ReLPO} improves the shared Evo backbone. Using separate potentials for the two branches reaches 57.7 under matched capacity, demonstrating the benefit of coupling refinement and realization through a shared potential. Under a unified protocol across six diffusion and AR--diffusion backbones, \\textsc{ReLPO} improves every model.",
+    "category": "Mathematical Reasoning",
+    "source": "arXiv",
+    "published": "2026-12-04T03:11:10Z",
+    "updated": "2026-12-04T03:11:10Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06768v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06768v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "ReLPO uses a shared outcome-value potential to coordinate revisable latent refinement and irreversible token commitment in autoregressive–diffusion language models.",
+      "engineering_relevance": "It offers a unified RL post-training approach for assigning terminal-reward credit across both latent updates and token decisions.",
+      "method": [
+        "Represent generation as a hierarchy of partially resolved states and compatible final outputs.",
+        "Learn a Resolution-Lifted Outcome Value from completed rollouts and terminal verifier rewards.",
+        "Use the shared potential to guide latent refinement, deferral, and token commitment."
+      ],
+      "evidence_signal": "The abstract reports gains on eight math and code benchmarks with the Evo backbone and improvements for all six diffusion and AR–diffusion backbones evaluated under a unified protocol.",
+      "watch_item": "The abstract does not quantify training overhead or sensitivity to verifier quality, leaving deployment cost and reward robustness unclear.",
+      "hashtags": [
+        "#ReLPO",
+        "#ReinforcementLearning",
+        "#DiffusionLanguageModels",
+        "#MathematicalReasoning",
+        "#CreditAssignment"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-relpo_resolution_lifted_policy_optimization_for_rl_post_training_of_autoregressive_diffusi",
+      "paper_title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+      "paper_date": "2026-12-04",
+      "paper_category": "Mathematical Reasoning",
+      "generated_at": "2026-12-08T02:46:50",
       "generator": "openai"
     }
   },
@@ -81,23 +349,23 @@
         "url": "https://arxiv.org/pdf/2612.05468v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "The paper proposes generative cryptography: AI agents that help design candidate cryptographic algorithms from security goals, hardness assumptions, and supporting mathematical problems.",
-      "engineering_relevance": "A structured crypto-copilot workflow could support security engineering by linking algorithm generation with testing, formal validation, and expert review.",
+      "key_insight": "The paper proposes generative cryptography: AI agents help turn security goals, hardness assumptions and mathematical problems into candidate cryptographic algorithms.",
+      "engineering_relevance": "A structured crypto-copilot workflow could assist algorithm design and validation, but it is not yet an implemented or demonstrated engineering tool.",
       "method": [
-        "Represent cryptographic artifacts through graphs of goals, assumptions, and hard problems.",
+        "Represent cryptographic artifacts using graphs of goals, assumptions and hard problems.",
         "Coordinate generation, testing and validation, and patching agents across a 19-step pipeline.",
-        "Combine retrieval, fine-tuned models, theorem proving, adversarial agents, and human expertise; explore hard problems using problem graphs and a partially ordered lattice."
+        "Combine retrieval, fine-tuned models, automated testing, theorem proving, adversarial agents and human review."
       ],
-      "evidence_signal": "The abstract describes a conceptual framework and a cryptanalysis survey, but reports no implementation or empirical evaluation.",
-      "watch_item": "Generated algorithms require rigorous security validation; hallucination and bias can affect every stage, and quantum-safe does not imply AI-safe.",
+      "evidence_signal": "The abstract describes a conceptual framework and a cryptanalysis literature survey, but reports no implementation or experimental validation.",
+      "watch_item": "Hallucinations and bias can affect every stage; generated candidates require rigorous security validation against explicit threat models.",
       "hashtags": [
         "#GenerativeCryptography",
         "#AIAgents",
         "#AutomatedTheoremProving",
-        "#Cryptanalysis",
-        "#PostQuantumCryptography"
+        "#PostQuantumCryptography",
+        "#Cryptanalysis"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -105,7 +373,7 @@
       "paper_title": "Generation of Cryptography Algorithms Using AI Agents",
       "paper_date": "2026-12-03",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-06T21:04:45",
+      "generated_at": "2026-12-08T02:46:51",
       "generator": "openai"
     }
   },
@@ -135,17 +403,17 @@
         "url": "https://arxiv.org/pdf/2612.05316v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "A graph neural network learns to relocate surface mesh nodes through attention-weighted diffusion, amortizing adaptation while keeping nodes on the surface.",
-      "engineering_relevance": "The approach targets the accuracy–cost trade-off in surface finite element simulations relevant to atmospheric modeling and computational biology.",
+      "key_insight": "A graph neural network learns to relocate surface mesh nodes through attention-weighted diffusion, amortizing mesh adaptation while keeping nodes on the surface.",
+      "engineering_relevance": "The approach targets the accuracy–cost trade-off in surface finite element simulations, with potential applications in atmospheric dynamics and computational biology.",
       "method": [
-        "Adapt meshes on level set surfaces using attention-weighted graph diffusion.",
-        "Keep nodes on the surface with a projection–retraction scheme.",
-        "Train directly on FEM error using adjoint calculations and simple constructed elliptic problems."
+        "Move mesh nodes using graph-based, attention-weighted diffusion.",
+        "Apply a projection–retraction scheme to keep nodes on level set surfaces.",
+        "Train directly on FEM error using adjoint calculations and derive a sufficient condition for untangled diffusion steps."
       ],
-      "evidence_signal": "Numerical experiments demonstrate transfer across mesh sizes, geometries, topologies, and problem types, including learned and time-evolving surfaces; the abstract provides no quantitative gains.",
-      "watch_item": "A non-tangling condition is provided for diffusion steps, but implementations must verify its assumptions rather than assume unconditional mesh validity.",
+      "evidence_signal": "Numerical experiments report transfer from training on simple constructed elliptic problems across mesh sizes, geometries, topologies, and problem types, including learned and time-evolving surfaces.",
+      "watch_item": "The untangling guarantee is conditional; implementations must satisfy the derived diffusion-step condition rather than assume every learned relocation is safe.",
       "hashtags": [
         "#MeshAdaptation",
         "#GraphNeuralNetworks",
@@ -159,7 +427,7 @@
       "paper_title": "Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion",
       "paper_date": "2026-12-03",
       "paper_category": "Symbolic Computation",
-      "generated_at": "2026-12-06T21:04:47",
+      "generated_at": "2026-12-08T02:46:53",
       "generator": "openai"
     }
   },
@@ -188,17 +456,17 @@
         "url": "https://arxiv.org/pdf/2612.05685v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "A unified Lyapunov framework characterizes moment blow-up in McKean–Vlasov diffusions, with explicit lifetime bounds and sharp blow-up rates when growth exponents match.",
-      "engineering_relevance": "The results help assess finite-time instability in mean-field algorithms, including Stein variational gradient descent, ensemble Kalman sampling, and consensus-based optimization.",
+      "key_insight": "A Lyapunov-moment framework gives explicit two-sided bounds on McKean–Vlasov solution lifetimes, with sharp blow-up rates when growth exponents agree and exact blow-up times when coefficients also match.",
+      "engineering_relevance": "The results help characterize stability and finite-time moment blow-up in mean-field algorithms, including Stein variational gradient descent, ensemble Kalman sampling, and consensus-based optimization.",
       "method": [
-        "Construct maximal weak solutions by concatenating local martingale solutions while preserving consistency with their time-marginal laws.",
-        "Derive two-sided lifetime bounds from Lyapunov moment growth and establish well-posedness under local regularity assumptions.",
-        "Extend the analysis to nonlinear Fokker–Planck equations and mean-field optimization models."
+        "Construct maximal weak solutions by concatenating local martingale solutions while preserving process–law consistency.",
+        "Use Lyapunov-moment growth estimates to bound lifetimes and characterize blow-up.",
+        "Establish well-posedness under local Lipschitz assumptions and extend results to nonlinear Fokker–Planck equations."
       ],
-      "evidence_signal": "The abstract reports theoretical guarantees and model applications, including a blow-up/global-existence transition and possible blow-up acceleration by additive noise; no empirical benchmarks are described.",
-      "watch_item": "The guarantees require model-specific Lyapunov and regularity conditions; sharp rates and exact blow-up times need additional matching assumptions.",
+      "evidence_signal": "The abstract reports theoretical guarantees and model applications, including a transition between moment blow-up and global existence, but no numerical benchmarks or empirical evaluation.",
+      "watch_item": "Guarantees depend on structural assumptions; additive noise can accelerate moment blow-up in the studied mean-field model rather than stabilize it.",
       "hashtags": [
         "#McKeanVlasov",
         "#MeanFieldDynamics",
@@ -212,7 +480,7 @@
       "paper_title": "Quantitative Blow-Up and Maximal Solutions for McKean--Vlasov Diffusions",
       "paper_date": "2026-12-03",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-06T21:04:49",
+      "generated_at": "2026-12-08T02:46:55",
       "generator": "openai"
     }
   },
@@ -242,23 +510,23 @@
         "url": "https://arxiv.org/pdf/2612.05644v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "A human-supervised AI-agent lab designed transparent nonlinear imaging operators through mathematical reasoning rather than task-specific model training.",
-      "engineering_relevance": "The approach offers an auditable alternative to trained neural networks for imaging tasks where explicit models of image structure and physical phenomena are available.",
+      "key_insight": "An AI-agent lab designed interpretable nonlinear imaging operators through mathematical reasoning rather than task-specific model training.",
+      "engineering_relevance": "The framework offers an auditable approach to developing imaging algorithms when transparency and explicit mathematical assumptions matter.",
       "method": [
-        "A director agent derives an operator from mathematical models of images and depicted phenomena.",
-        "Independent agents review proofs and empirical evidence, contribute domain knowledge, and propose alternatives under human oversight.",
-        "A writer agent explains, proves, and corrects the final operator and predicts failure cases."
+        "A director agent derives operators from models of images and underlying phenomena.",
+        "Independent agents review mathematics and empirical evidence under human oversight.",
+        "A writer agent explains, proves and corrects the final operator and predicts failure modes."
       ],
-      "evidence_signal": "Across mammography and drone landmine detection, operators designed in about 12 hours of frontier-model reasoning were reported competitive with networks trained on the same data; the mammography operator missed no woman with a suspicious test-set region, and the landmine operator outperformed the best network on higher-altitude frames.",
-      "watch_item": "The abstract reports only two tasks and gives no test-set sizes or uncertainty estimates, leaving broader generalization unclear.",
+      "evidence_signal": "After about 12 hours of frontier-model reasoning per task, the operators reportedly competed with trained neural networks: mammography missed no woman with a suspicious region in the test set, while landmine detection approached the best network’s average precision and exceeded it on higher-altitude frames.",
+      "watch_item": "The abstract reports only two tasks and omits test-set sizes, so broader generalization and clinical reliability remain unestablished.",
       "hashtags": [
         "#MathematicalReasoning",
         "#MultiAgentAI",
-        "#NonlinearImaging",
         "#InterpretableAI",
-        "#ComputationalEngineering"
+        "#NonlinearImaging",
+        "#ComputerVision"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -266,7 +534,7 @@
       "paper_title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
       "paper_date": "2026-12-03",
       "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-06T21:04:51",
+      "generated_at": "2026-12-08T02:46:56",
       "generator": "openai"
     }
   },
@@ -296,17 +564,17 @@
         "url": "https://arxiv.org/pdf/2612.05075v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "AI performed strongly on optimization mathematics but was unreliable at judging error severity, proof simplicity, and research priorities.",
-      "engineering_relevance": "Use AI to assist with technical proofs and error audits, while retaining expert control over research goals and final assessments.",
+      "key_insight": "The evaluated models performed strongly on mathematical tasks in optimization research but were unreliable at judging errors, proof simplicity, and research priorities.",
+      "engineering_relevance": "Use AI to assist proof auditing and derivation, while keeping experts responsible for setting research goals and validating conclusions.",
       "method": [
-        "Evaluated GPT-5.6 on published work across eight optimization areas.",
-        "Tested error auditing, proof simplification, target proving, and research-direction selection.",
+        "Evaluated GPT-5.6 on four tasks across eight optimization areas using published work as reference.",
+        "Tested correctness auditing, proof simplification, target-result proving, and research-direction selection.",
         "Partially repeated the error audit with GPT-6.2."
       ],
-      "evidence_signal": "The model found previously corrected errors in 17 of 18 papers, substantively improved 13 of 22 proofs, and fully proved targets for three of four starting papers.",
-      "watch_item": "These task-specific results do not establish general research reliability; confident judgments and prompt-sensitive recommendations still require expert review.",
+      "evidence_signal": "GPT-5.6 found errors identified by later corrections in 17 of 18 papers, substantively improved 13 of 22 proofs, and fully proved targets for three of four starting papers.",
+      "watch_item": "Strong mathematical performance does not validate model self-assessment: severity ratings, simplification claims, and research choices still require expert review.",
       "hashtags": [
         "#AIForScience",
         "#Optimization",
@@ -320,61 +588,277 @@
       "paper_title": "Strong at Mathematics, Unreliable at Judgment: An Experimental Study of AI in Optimization Research",
       "paper_date": "2026-12-03",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-06T21:04:53",
+      "generated_at": "2026-12-08T02:46:58",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-02-arxiv-iterative_physics_informed_corrections_for_pde_solving",
-    "arxiv_id": "2612.03113v1",
-    "date": "2026-12-02",
-    "title": "Iterative Physics-Informed Corrections for PDE Solving",
-    "authors": "Jin Wu, Xinquan Huang, Paris Perdikaris",
-    "abstract": "Conventional single-stage physics-informed neural solvers approximate solutions to partial differential equations (PDEs) by directly optimizing a neural representation of the solution field. For challenging PDEs, however, this direct optimization can be difficult. We introduce Iterative Physics-informed Corrections (IterCorr), which constructs the solution through a sequence of refinement stages. At each stage, a corrector predicts an additive update conditioned on the current solution estimate and is trained using the governing residual. To regularize correction learning, we introduce annealed perturbations to the current solution estimate. Across four PDE benchmarks and four neural backbones, IterCorr achieves lower mean relative $L_2$ errors than single-stage physics-informed baselines trained with the same number of gradient updates. Ablation studies identify iterative corrections as the primary source of the improvement, with annealed perturbations providing additional regularization benefits.",
-    "category": "Optimization and PDEs",
+    "id": "2026-12-04-arxiv-a_two_level_gauss_newton_method_for_the_distributed_neural_approximation_of_partial_differ",
+    "arxiv_id": "2612.06876v1",
+    "date": "2026-12-04",
+    "title": "A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations",
+    "authors": "Santiago Badia, Alberto F. Martín",
+    "abstract": "Neural networks hold great promise as nonlinear approximations for partial differential equations, but still lag behind traditional linear discretisations. A major bottleneck is training, a non-convex and highly ill-conditioned optimisation problem. Gauss--Newton and natural gradient methods are accurate, but solve at every iteration a symmetric positive semidefinite system, severely ill-conditioned on its range and dense for a single network. We address this bottleneck with domain decomposition, for weak-form losses like Ritz energies and residual dual norms. A sum of local networks on overlapping subdomains, weighted by a partition of unity, makes the Gauss--Newton matrix block-sparse. Conjugate gradients solve this system with a two-level preconditioner in parameter space, its coarse space spanned by preimages of the partition of unity. For symmetric coercive problems, we bound the preconditioned condition number independently of the number of subdomains and parameters, up to two local tangent-space constants. Weak scalability tests with finite element interpolated neural networks on 2D Poisson and convection--diffusion--reaction problems reach 3072 processes on the Gadi supercomputer, 4.9 million degrees of freedom and 125,952 parameters (463,872 with two hidden layers). About 20 conjugate gradient iterations suffice for any number of subdomains, mesh resolution and depth, and a Gauss--Newton iteration takes 0.15 seconds on the Poisson problem with one hidden layer. With at most two hidden layers of 10 neurons, the $H^{1}$ error decays approximately as $h^{2}$, against $h$ for bilinear finite elements, a thousandfold reduction on the largest problem. The method outperforms the quasi-Newton methods BFGS and SSBroyden in accuracy, cost and scalability.",
+    "category": "Symbolic Computation",
     "source": "arXiv",
-    "published": "2026-12-02T04:12:24Z",
-    "updated": "2026-12-02T04:12:24Z",
-    "primary_category": "cs.LG",
+    "published": "2026-12-04T04:59:02Z",
+    "updated": "2026-12-04T04:59:02Z",
+    "primary_category": "math.NA",
     "categories": [
-      "cs.LG",
       "math.NA"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.03113v1"
+        "url": "https://arxiv.org/abs/2612.06876v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.03113v1"
+        "url": "https://arxiv.org/pdf/2612.06876v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "IterCorr improves physics-informed PDE solving by learning successive additive corrections instead of optimizing the solution in a single stage.",
-      "engineering_relevance": "The approach offers a way to improve neural PDE solver accuracy without increasing the number of gradient updates relative to single-stage baselines.",
+      "key_insight": "Overlapping local neural networks and a two-level Gauss–Newton preconditioner enable scalable PDE training with nearly constant inner-solver iteration counts.",
+      "engineering_relevance": "The method targets ill-conditioned neural PDE training while distributing computation across thousands of processes.",
       "method": [
-        "Build the solution through iterative refinement stages.",
-        "Train each corrector on the governing PDE residual, conditioned on the current solution estimate.",
-        "Apply annealed perturbations to regularize correction learning."
+        "Combine local networks on overlapping subdomains using partition-of-unity weights.",
+        "Use weak-form losses to obtain a block-sparse Gauss–Newton system.",
+        "Solve with conjugate gradients and a two-level parameter-space preconditioner."
       ],
-      "evidence_signal": "Across four PDE benchmarks and four neural backbones, IterCorr achieves lower mean relative L2 errors than single-stage baselines with matched gradient-update counts; ablations attribute most gains to iterative corrections.",
-      "watch_item": "Matched gradient-update counts do not establish equal wall-clock cost or memory requirements.",
+      "evidence_signal": "Tests on 2D Poisson and convection–diffusion–reaction problems scaled to 3,072 processes and 4.9 million degrees of freedom, requiring about 20 conjugate-gradient iterations across tested subdomain counts, mesh resolutions and network depths.",
+      "watch_item": "The condition-number guarantee applies to symmetric coercive problems and depends on two local tangent-space constants; performance beyond the tested settings remains uncertain.",
       "hashtags": [
-        "#PhysicsInformedLearning",
-        "#PDESolvers",
         "#ScientificMachineLearning",
-        "#IterativeRefinement",
-        "#ComputationalEngineering"
+        "#NeuralPDEs",
+        "#DomainDecomposition",
+        "#GaussNewton",
+        "#HighPerformanceComputing"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-iterative_physics_informed_corrections_for_pde_solving",
-      "paper_title": "Iterative Physics-Informed Corrections for PDE Solving",
-      "paper_date": "2026-12-02",
+      "paper_id": "2026-12-04-arxiv-a_two_level_gauss_newton_method_for_the_distributed_neural_approximation_of_partial_differ",
+      "paper_title": "A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations",
+      "paper_date": "2026-12-04",
+      "paper_category": "Symbolic Computation",
+      "generated_at": "2026-12-08T02:47:00",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-finite_inner_loop_analysis_for_bilevel_optimization",
+    "arxiv_id": "2612.06854v1",
+    "date": "2026-12-04",
+    "title": "Finite-Inner-Loop Analysis for Bilevel Optimization",
+    "authors": "Yuqian Zhang, Meisam Razaviyayn",
+    "abstract": "Bilevel optimization models are mainly used for hierarchical learning problems, but when lower-level problems are nonconvex, the exact bilevel objective is often intractable and not well-defined. In practice, people circumvent this by using the unrolling method in a lower level for a finite number of steps before differentiating through the resulting trajectories. However, a complete complexity characterization of this procedure remains obscured when the lower-level problem is nonconvex. In particular, it is unclear how the combination of inner horizon, stepsize, lower-level curvature, and choice of inner algorithm can determine the smoothness of the algorithm-induced objective and the resulting total computational cost. Hence, we developed an end-to-end analysis for applying the unrolling method to the surro- gate objective, using either gradient descent or proximal point as the inner method. Across the different settings, the analysis is governed by two main parts: the inner horizon required to achieve the desired lower-level accuracy and the smooth- ness bound of the corresponding unrolled objective. To handle different classes of convexity, we start from a weakly convex lower level, which covers general smooth nonconvex lower levels and can be extended to convex and strongly convex lower levels. For lower-level problems, a single difficulty parameter separates the complexity into polynomial and exponential regimes, with explicit thresholds determined by the problem constants. For each setting, we characterize how cur- vature shapes the complexity regimes and compare the total inner-update budgets of gradient descent and proximal point under common inner and outer accuracy requirements. As a special case, our framework recovers and extends existing complexity results for nonconvex-nonconcave min-max optimization.",
+    "category": "Optimization and PDEs",
+    "source": "arXiv",
+    "published": "2026-12-04T04:32:45Z",
+    "updated": "2026-12-04T04:32:45Z",
+    "primary_category": "math.OC",
+    "categories": [
+      "math.OC",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06854v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06854v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "Finite-step unrolling in bilevel optimization can have polynomial or exponential complexity, with regimes determined by lower-level curvature and explicit difficulty thresholds.",
+      "engineering_relevance": "The analysis helps practitioners choose inner algorithms, step sizes, and iteration horizons by linking lower-level accuracy to surrogate smoothness and total computational cost.",
+      "method": [
+        "Analyze finite-horizon surrogate objectives induced by gradient descent or proximal-point inner updates.",
+        "Combine inner accuracy requirements with unrolled-objective smoothness bounds across weakly convex, convex, and strongly convex lower levels.",
+        "Compare total inner-update budgets under common inner and outer accuracy targets."
+      ],
+      "evidence_signal": "The abstract reports theoretical complexity bounds and recovery and extension of nonconvex–nonconcave min–max results, but describes no empirical evaluation.",
+      "watch_item": "The guarantees concern finite-unrolling surrogate objectives, not necessarily the exact bilevel objective; proximal-point subproblem solution costs also warrant attention.",
+      "hashtags": [
+        "#BilevelOptimization",
+        "#UnrolledOptimization",
+        "#NonconvexOptimization",
+        "#ComplexityAnalysis",
+        "#ComputationalMathematics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-finite_inner_loop_analysis_for_bilevel_optimization",
+      "paper_title": "Finite-Inner-Loop Analysis for Bilevel Optimization",
+      "paper_date": "2026-12-04",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-06T21:04:55",
+      "generated_at": "2026-12-08T02:47:01",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-heatflow_a_non_autoregressive_solution_to_the_cloud_workflow_scheduling_problem",
+    "arxiv_id": "2612.06748v1",
+    "date": "2026-12-04",
+    "title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
+    "authors": "Vivek Anand Rajopanth, Rakesh Nagi, Asser Tantawi",
+    "abstract": "Efficiently orchestrating large batches of data and compute-intensive workflows is a central challenge for modern cloud platforms. Existing production schedulers rely on hand-crafted heuristics that trade solution quality for speed, whereas exact approaches such as Mixed Integer Linear Programming (MILP) can deliver optimal schedules that are prohibitively slow for use in practice. We introduce HeatFlow, an MILP-aided, non-autoregressive Graph Neural Network (GNN) framework with low scheduling latency for the cloud workflow scheduling problem. HeatFlow consists of GNNs that predict an ordering of operations along with an allocation of operations to resources. The resulting \"heat maps\" are decoded using a lightweight heuristic that guarantees feasibility. Training labels are harvested offline from an MILP that accounts for all relevant constraints in the cloud environment. Experiments on the TPCH and Alibaba traces demonstrate that HeatFlow attains gaps of 5.44% and 2.91% respectively compared to the best known incumbent, and around a 53% improvement over the best heuristic baseline on the synthetic SRASearch dataset. Furthermore, experiments conducted on a simulated Kubernetes KWOK cluster validate HeatFlow's robustness, outperforming heuristic baselines on average by around 8-11% even in the presence of pod lifecycle uncertainties, highlighting the promise of learning-augmented optimization for cloud schedulers and for other similar combinatorial problems.",
+    "category": "Geometry and Topology",
+    "source": "arXiv",
+    "published": "2026-12-04T02:54:08Z",
+    "updated": "2026-12-04T02:54:08Z",
+    "primary_category": "cs.DC",
+    "categories": [
+      "cs.DC",
+      "cs.LG",
+      "math.OC"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06748v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06748v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "HeatFlow learns operation ordering and resource allocation in parallel, then uses a lightweight decoder to produce feasible cloud workflow schedules.",
+      "engineering_relevance": "The framework targets better schedule quality than hand-crafted heuristics without the prohibitive runtime of online MILP optimization.",
+      "method": [
+        "Generate training labels offline using a MILP that models cloud scheduling constraints.",
+        "Use non-autoregressive GNNs to predict ordering and resource-allocation heat maps.",
+        "Decode predictions with a lightweight heuristic that guarantees feasibility."
+      ],
+      "evidence_signal": "Reported gaps to the best known incumbent are 5.44% on TPCH and 2.91% on Alibaba traces, with about 53% improvement over the best heuristic on synthetic SRASearch and 8–11% average improvement over heuristics in simulated Kubernetes KWOK tests.",
+      "watch_item": "Offline MILP label generation is costly, and robustness beyond the evaluated workloads and simulated cluster remains to be established.",
+      "hashtags": [
+        "#CloudScheduling",
+        "#GraphNeuralNetworks",
+        "#LearningAugmentedOptimization",
+        "#CombinatorialOptimization",
+        "#NonAutoregressive"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-heatflow_a_non_autoregressive_solution_to_the_cloud_workflow_scheduling_problem",
+      "paper_title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
+      "paper_date": "2026-12-04",
+      "paper_category": "Geometry and Topology",
+      "generated_at": "2026-12-08T02:47:03",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-the_optimal_solution_to_the_wrong_problem_rethinking_human_ai_collaboration_in_optimizatio",
+    "arxiv_id": "2612.08245v1",
+    "date": "2026-12-04",
+    "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+    "authors": "Shixiang Zhu, Peter Zhang, Holly Wiberg, Rema Padman, Ramayya Krishnan, Jonathan Caulkins",
+    "abstract": "Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility that human teams seeking to apply optimization to managerial and policy problems may turn to AI for the formulation and solution steps in the overall process. These advances could broaden access and accelerate model building and interpretation. However, a technically correct model formulation of an incomplete or ambiguous verbal request may misrepresent the true decision situation. Iterating on the problem specification to ensure validity stands to become a central focus of human-AI collaboration in optimization. Building on the traditional optimization workflow, we distinguish contextual validation, requirement verification, and mathematical verification. A simple example illustrates how four AI systems gave discordant answers to the same underspecified prompt because they introduced different assumptions when formulating the problem. We discuss how problem difficulty, interaction horizon, and the distribution of knowledge and authority across roles may shift the boundary of human-AI collaboration. Delegating model formulation to AI may free human time for consultation and review, with AI support, of missing requirements and implicit assumptions. We hypothesize how these complementary contributions could improve sustained decision quality.",
+    "category": "Optimization and PDEs",
+    "source": "arXiv",
+    "published": "2026-12-04T19:45:09Z",
+    "updated": "2026-12-04T19:45:09Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "math.OC"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.08245v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.08245v1"
+      }
+    ],
+    "score": 62,
+    "infographic": {
+      "key_insight": "AI can correctly formulate and solve an optimization model yet address the wrong decision problem when the request omits requirements or leaves assumptions ambiguous.",
+      "engineering_relevance": "Engineering teams should pair AI-assisted formulation and coding with explicit review of stakeholder needs, constraints, and assumptions.",
+      "method": [
+        "Distinguish contextual validation, requirement verification, and mathematical verification.",
+        "Compare four AI systems on the same underspecified optimization prompt.",
+        "Examine how problem difficulty, interaction horizon, and distributed knowledge and authority shape human–AI roles."
+      ],
+      "evidence_signal": "A simple illustrative example found discordant answers across four AI systems due to differing introduced assumptions; improved sustained decision quality is hypothesized, not demonstrated.",
+      "watch_item": "Mathematical correctness alone cannot establish that an AI-generated model represents the real decision situation.",
+      "hashtags": [
+        "#Optimization",
+        "#HumanAICollaboration",
+        "#ModelValidation",
+        "#OperationsResearch",
+        "#DecisionQuality"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-the_optimal_solution_to_the_wrong_problem_rethinking_human_ai_collaboration_in_optimizatio",
+      "paper_title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "paper_date": "2026-12-04",
+      "paper_category": "Optimization and PDEs",
+      "generated_at": "2026-12-08T02:47:05",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-04-arxiv-revisiting_the_dimension_dependence_of_zeroth_order_optimization_under_hessian_trace_norm",
+    "arxiv_id": "2612.06907v1",
+    "date": "2026-12-04",
+    "title": "Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions",
+    "authors": "Shunta Akiyama",
+    "abstract": "Zeroth-order (ZO) optimization is broadly applied to high-dimensional problems where gradients are unavailable or costly, yet classical theory predicts rates that scale with the ambient dimension. Recent work replaces the dimension with a spectral quantity of the Hessian but assumes a fixed Hessian or a curvature envelope on a neighborhood or on the whole space. We show that, for the standard two-point Gaussian estimator, a pointwise Hessian trace-norm condition suffices: the sum of the absolute Hessian eigenvalues is bounded by a constant $H$ at every point. Under this condition, we prove convergence to first-order stationary points at rate $\\mathcal{O}(H/T)$ for general non-convex objectives and, under the Polyak--Łojasiewicz (PL) condition with constant $μ$, linear convergence with contraction factor $1-Θ(μ/H)$. Both guarantees hold up to explicit error terms for finite-difference bias and oracle noise. A ``Twisted Valley'' function whose principal curvature direction tilts toward each of $d-2$ coordinate axes in turn satisfies the condition with constants independent of the dimension, whereas the envelope analyses of prior work pay a factor of the dimension on it, in the trace of the envelope or in the step size. On the Twisted Valley, the Gaussian estimator reduces the optimality gap at similar rates across dimensions. In forward-only adaptation of a CNN and a Vision Transformer, its training loss after $4000$ queries varies little with the trainable dimension.",
+    "category": "Optimization and PDEs",
+    "source": "arXiv",
+    "published": "2026-12-04T05:43:48Z",
+    "updated": "2026-12-04T05:43:48Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "math.OC"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.06907v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.06907v1"
+      }
+    ],
+    "score": 62,
+    "infographic": {
+      "key_insight": "For two-point Gaussian zeroth-order optimization, a pointwise Hessian trace-norm bound H replaces ambient dimension in convergence guarantees: O(H/T) stationarity and linear convergence under the PL condition.",
+      "engineering_relevance": "This supports gradient-free optimization in high-dimensional, forward-only settings when total absolute curvature remains controlled as dimension grows.",
+      "method": [
+        "Use the standard two-point Gaussian finite-difference estimator.",
+        "Bound the sum of absolute Hessian eigenvalues by H at every point, without requiring a shared curvature envelope.",
+        "Account explicitly for finite-difference bias and oracle noise in nonconvex and PL convergence bounds."
+      ],
+      "evidence_signal": "The Twisted Valley example shows similar optimality-gap reduction across dimensions, while CNN and Vision Transformer forward-only adaptation shows little training-loss variation with trainable dimension after 4,000 queries.",
+      "watch_item": "Dimension-independent behavior requires H itself to remain dimension-independent; finite-difference bias and oracle noise still affect accuracy.",
+      "hashtags": [
+        "#ZerothOrderOptimization",
+        "#GradientFreeLearning",
+        "#HessianGeometry",
+        "#OptimizationTheory",
+        "#ForwardOnlyAdaptation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-04-arxiv-revisiting_the_dimension_dependence_of_zeroth_order_optimization_under_hessian_trace_norm",
+      "paper_title": "Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions",
+      "paper_date": "2026-12-04",
+      "paper_category": "Optimization and PDEs",
+      "generated_at": "2026-12-08T02:47:06",
       "generator": "openai"
     }
   },
@@ -405,23 +889,23 @@
         "url": "https://arxiv.org/pdf/2612.06200v1"
       }
     ],
-    "score": 67,
+    "score": 62,
     "infographic": {
-      "key_insight": "Rescaling symmetry organizes homogeneous neural-network parameters into functionally equivalent orbits, with the balanced invariant set H(0) distinguished by maximal identifiability and its role as the categorical quotient.",
-      "engineering_relevance": "Initialization fixes the balance vector and invariant set of gradient flow, making parameter balance relevant to the geometry and dynamics of training.",
+      "key_insight": "Rescaling symmetry organizes ReLU network parameters into functionally equivalent orbits, while the balanced invariant set H(0) is distinguished as the most identifiable set and the categorical quotient under rescaling.",
+      "engineering_relevance": "Initialization selects the invariant set that confines gradient flow, making parameter balance relevant to the geometry and dynamics of training.",
       "method": [
-        "Analyze rescaling symmetry in DAG networks with homogeneous activations.",
-        "Compare invariant sets H(c) from functional, topological, and dynamical perspectives.",
-        "Characterize the balanced set H(0) as the categorical quotient under rescaling."
+        "Analyze rescaling symmetry for homogeneous-activation networks on directed acyclic graphs.",
+        "Characterize quadratic invariant sets H(c) indexed by initialization-dependent balance vectors.",
+        "Compare invariant sets from functional, topological, and dynamical perspectives."
       ],
-      "evidence_signal": "The abstract reports theoretical characterizations but provides no datasets, empirical benchmarks, or quantitative evaluation.",
-      "watch_item": "The invariant-set guarantee concerns gradient flow; preservation under finite-step optimizers should not be assumed.",
+      "evidence_signal": "The abstract reports theoretical characterizations for a general class of DAG networks, but specifies no datasets, benchmarks, or empirical results.",
+      "watch_item": "The confinement result concerns continuous-time gradient flow; its applicability to discrete optimizers or modified training procedures requires separate verification.",
       "hashtags": [
         "#ReLUNetworks",
         "#RescalingSymmetry",
         "#GradientFlow",
-        "#GeometricDeepLearning",
-        "#OptimizationTheory"
+        "#LearningGeometry",
+        "#NeuralNetworkTheory"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -429,7 +913,7 @@
       "paper_title": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
       "paper_date": "2026-12-03",
       "paper_category": "Geometry and Topology",
-      "generated_at": "2026-12-06T21:04:56",
+      "generated_at": "2026-12-08T02:47:08",
       "generator": "openai"
     }
   },
@@ -459,22 +943,22 @@
         "url": "https://arxiv.org/pdf/2612.06174v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "For polynomial networks representing homogenized singularities, realization-fiber excess dimension modulo neuron rescaling equals 2μ−2 for A_n and 4μ−18 for D_n on the studied strata, linking network geometry to the Milnor number μ.",
-      "engineering_relevance": "These exact representations and fiber formulas offer a theoretical lens on parameter redundancy and zero-loss sets in polynomial neural network optimization.",
+      "key_insight": "Polynomial neural networks exactly represent ADE singularities, while specified realization-fiber strata for A_n and D_n exhibit excess dimensions determined by their Milnor numbers.",
+      "engineering_relevance": "These results offer a theoretical lens on parameter redundancy and zero-loss geometry in polynomial neural networks, rather than demonstrated gains in practical training.",
       "method": [
-        "Introduce separated polynomial neural networks with independent branches for homogeneous polynomial components.",
-        "Analyze shallow homogeneous realization fibers through the Waring map and its differential.",
-        "Study a distinguished A_n stratum at minimal width 2n+1 and an explicit four-block D_n stratum at width 4n−12."
+        "Use separated polynomial neural networks with independent branches for homogeneous polynomial components.",
+        "Analyze homogeneous realization fibers through the Waring map, accounting for neuron-rescaling symmetries.",
+        "Compute differentials on explicit block-structured strata for homogenized A_n and D_n singularities."
       ],
-      "evidence_signal": "The abstract reports analytical formulas, with the D_n result holding on a nonempty Zariski-open subset for n≥8; it reports no empirical benchmarks.",
-      "watch_item": "The fiber results concern specific structured strata and do not establish practical training behavior or global fiber geometry.",
+      "evidence_signal": "The abstract reports analytical formulas δ_W(A_n)=2μ(A_n)−2 at minimal width 2n+1 and δ_W(D_n)=4μ(D_n)−18 on a nonempty Zariski-open subset of a four-block stratum of width 4n−12 for n≥8; no empirical evaluation is described.",
+      "watch_item": "The excess-dimension formulas concern specified strata, not necessarily entire realization fibers or general neural-network architectures.",
       "hashtags": [
         "#PolynomialNeuralNetworks",
         "#SingularityTheory",
         "#AlgebraicGeometry",
-        "#WaringDecomposition",
+        "#FiberGeometry",
         "#LossLandscape"
       ],
       "model": "gpt-6.1-sol",
@@ -483,113 +967,7 @@
       "paper_title": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
       "paper_date": "2026-12-03",
       "paper_category": "Geometry and Topology",
-      "generated_at": "2026-12-06T21:04:58",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-arxiv-ideal_objects_empirical_truths_mathematical_truth_following_artifical_intelligence",
-    "arxiv_id": "2612.04718v1",
-    "date": "2026-12-02",
-    "title": "Ideal Objects, Empirical Truths? Mathematical Truth following Artifical Intelligence",
-    "authors": "Olivier Collin",
-    "abstract": "This article argues that the intervention of artificial intelligence in mathematical research alters the status of mathematical truths. Large language models being text predictors performing statistically probable continuations within the language games of mathematical writing, through engineering and computing processes, the warrant for mathematical truth thereby comes to rest, in the last analysis, on the principles, the equipment and the methods of the natural sciences. The situation is interpreted as the dissolution of an alliance between ideal objects and ideal truth that has held since Plato and which mathematicians - at least those working in pure mathematics - have agreed upon and highly value. The final section draws the consequences: a graded vocabulary of corroboration; practices of replication, documentation, audit and training; and most importantly, an independent axis of understanding, analyzed in the light of Richard Rorty's pragmatism.",
-    "category": "Number Theory and Algebra",
-    "source": "arXiv",
-    "published": "2026-12-02T22:56:37Z",
-    "updated": "2026-12-02T22:56:37Z",
-    "primary_category": "math.HO",
-    "categories": [
-      "math.HO"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.04718v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.04718v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "Collin argues that AI-assisted mathematics shifts the warrant for mathematical truth from ideal objects toward empirically grounded computational processes.",
-      "engineering_relevance": "The argument motivates replication, documentation, and auditing of AI-assisted mathematical workflows, with understanding assessed separately from corroboration.",
-      "method": [
-        "Analyze language models as statistical predictors of mathematical text.",
-        "Interpret AI-mediated truth claims as dependent on engineering and natural-science methods.",
-        "Develop implications for corroboration and understanding through Rorty’s pragmatism."
-      ],
-      "evidence_signal": "The abstract presents a philosophical argument, not a dataset, benchmark, or empirical evaluation.",
-      "watch_item": "Treat the proposed shift in mathematical truth as a philosophical thesis, not evidence that AI-generated arguments satisfy formal proof standards.",
-      "hashtags": [
-        "#AIMathematics",
-        "#PhilosophyOfMathematics",
-        "#MathematicalTruth",
-        "#ResearchReproducibility",
-        "#Pragmatism"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-ideal_objects_empirical_truths_mathematical_truth_following_artifical_intelligence",
-      "paper_title": "Ideal Objects, Empirical Truths? Mathematical Truth following Artifical Intelligence",
-      "paper_date": "2026-12-02",
-      "paper_category": "Number Theory and Algebra",
-      "generated_at": "2026-12-06T21:05:00",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-arxiv-from_self_correction_to_self_evolution_agentic_test_time_learning_for_mathematical_reasoni",
-    "arxiv_id": "2612.03069v1",
-    "date": "2026-12-02",
-    "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
-    "authors": "Rui Zou, Yutao Zhu, Mengqi Wei, Ji-Rong Wen",
-    "abstract": "Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning. With model parameters frozen and without requiring ground-truth answers as learning feedback, SC2SE learns from its own verification and revision experience through four collaborating agents for problem solving, stepwise correction, skill evolution, and role calibration. These agents distill correction experience into skills; role calibration checks each skill's suitability for the solver role before and after skill aggregation, turning diagnoses of existing solutions into actionable guidance for subsequent problem solving. Updated skills guide the next round of problem solving, and new answers undergo further verification and correction, forming a test-time self-evolution loop: correction $\\rightarrow$ skill accumulation $\\rightarrow$ skill-assisted answering $\\rightarrow$ further correction. We conduct same-pool evaluation on four mainstream large language models and five public mathematics datasets. The results show that skill-assisted initial answers achieve higher mean accuracy (ACC) than the compared RSI baselines; with further correction, SC2SE improves mean ACC by 14.3 percentage points over the highest mean ACC among the compared baselines. Together with component comparisons and process case studies, these results support the complementary roles of self-correction and skill accumulation: correction provides experience for skill learning, while accumulated skills support subsequent problem solving and revision.",
-    "category": "Mathematical Reasoning",
-    "source": "arXiv",
-    "published": "2026-12-02T03:27:36Z",
-    "updated": "2026-12-02T03:27:36Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.03069v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.03069v1"
-      }
-    ],
-    "score": 65,
-    "infographic": {
-      "key_insight": "SC2SE turns self-correction experience into reusable reasoning skills, enabling test-time improvement without updating model parameters or requiring ground-truth feedback.",
-      "engineering_relevance": "The framework offers a modular way to improve mathematical reasoning through verification, revision, and skill reuse rather than model retraining.",
-      "method": [
-        "Four agents handle problem solving, stepwise correction, skill evolution, and role calibration.",
-        "Role calibration checks whether skills suit the solver before and after skill aggregation.",
-        "Repeat the loop: correction → skill accumulation → skill-assisted answering → further correction."
-      ],
-      "evidence_signal": "Same-pool evaluation across four LLMs and five public math datasets reports a 14.3-percentage-point mean accuracy gain after further correction over the highest-scoring compared baseline.",
-      "watch_item": "Without ground-truth feedback, inaccurate self-verification could introduce faulty skills that persist across reasoning rounds.",
-      "hashtags": [
-        "#MathematicalReasoning",
-        "#TestTimeLearning",
-        "#SelfCorrection",
-        "#AgenticAI",
-        "#SkillAccumulation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-from_self_correction_to_self_evolution_agentic_test_time_learning_for_mathematical_reasoni",
-      "paper_title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
-      "paper_date": "2026-12-02",
-      "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-06T21:05:02",
+      "generated_at": "2026-12-08T02:47:10",
       "generator": "openai"
     }
   },
@@ -619,17 +997,17 @@
         "url": "https://arxiv.org/pdf/2612.04880v1"
       }
     ],
-    "score": 63,
+    "score": 58,
     "infographic": {
-      "key_insight": "At the edge of stability, mirror descent oscillations modify both loss dynamics and optimizer geometry, potentially increasing or decreasing effective coordinate-wise learning rates.",
-      "engineering_relevance": "Large-step-size mirror descent may require monitoring curvature relative to the mirror metric rather than relying on Euclidean sharpness alone.",
+      "key_insight": "At the edge of stability, mirror descent oscillations modify both the effective loss dynamics and the optimizer’s geometry, potentially increasing or decreasing coordinate-wise effective learning rates.",
+      "engineering_relevance": "Large-step-size mirror descent should be monitored using mirror-metric-preconditioned sharpness, whose observed stability threshold is approximately 2/η.",
       "method": [
-        "Empirically track the largest loss-Hessian eigenvalue preconditioned by the mirror metric against the threshold 2/η.",
+        "Empirically examine edge-of-stability behavior across mirror maps and neural network architectures.",
         "Characterize how Bregman divergence asymmetry affects descent at large step sizes.",
         "Derive a central-flow differential equation approximating time-averaged mirror descent dynamics."
       ],
-      "evidence_signal": "Across multiple mirror maps and neural network architectures, experiments observe the 2/η stability threshold; preliminary tests show central flow closely tracking training loss and generalized sharpness.",
-      "watch_item": "The reported edge-of-stability evidence is empirical, and central-flow validation is preliminary rather than a universal guarantee.",
+      "evidence_signal": "The abstract reports generalized sharpness approaching 2/η across tested settings, with preliminary experiments showing central flow closely tracking training loss and generalized sharpness.",
+      "watch_item": "The reported validation is preliminary and empirical; the abstract does not establish universal stability guarantees across mirror maps or architectures.",
       "hashtags": [
         "#MirrorDescent",
         "#EdgeOfStability",
@@ -643,399 +1021,21 @@
       "paper_title": "The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries",
       "paper_date": "2026-12-03",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-06T21:05:03",
+      "generated_at": "2026-12-08T02:47:12",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-03-arxiv-hypodifferential_descent_for_strongly_convex_max_functions_constant_stepsize_two_phase_rat",
-    "arxiv_id": "2612.06278v1",
-    "date": "2026-12-03",
-    "title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
-    "authors": "Majid E. Abbasov",
-    "abstract": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an approximation bias and a conditioning bottleneck that degrade iteration complexity to $\\mathcal{O}(\\varepsilon^{-1/2}\\ln(1/\\varepsilon))$, whereas existing analyses of classical hypodifferential descent provide sublinear rates for general nonsmooth convex objectives, with linear convergence requiring additional structural assumptions. In this paper, we address both limitations for finite maxima of strongly convex and smooth functions. First, we establish an explicit, line-search-free constant stepsize and derive a sharp two-phase convergence guarantee for classical hypodifferential descent: global linear convergence far from the optimum, followed by an $\\mathcal{O}(1/\\varepsilon)$ worst-case complexity bound near the solution. Second, we establish a global linear convergence guarantee for the gap-dependent scaled method, with an explicit problem-dependent contraction factor, under active-set regularity; consequently, the method achieves $\\mathcal{O}(\\ln(1/\\varepsilon))$ iteration complexity without smoothing bias. Finally, we propose an adaptive gradient-scaled algorithm that requires no knowledge of the optimal value and guarantees strict monotonicity, while exhibiting fast empirical linear convergence. Experiments on ill-conditioned minimax and regularized Chebyshev regression problems are consistent with our theoretical results and demonstrate substantial reductions in outer iteration counts compared with constant-step, line-search, and Nesterov smoothing methods.",
-    "category": "Number Theory and Algebra",
-    "source": "arXiv",
-    "published": "2026-12-03T18:52:56Z",
-    "updated": "2026-12-03T18:52:56Z",
-    "primary_category": "math.OC",
-    "categories": [
-      "math.OC"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.06278v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.06278v1"
-      }
-    ],
-    "score": 62,
-    "infographic": {
-      "key_insight": "For finite maxima of smooth, strongly convex functions, hypodifferential descent admits explicit constant stepsizes and two-phase rates, while gap-dependent scaling achieves global linear convergence under active-set regularity.",
-      "engineering_relevance": "These methods target nonsmooth worst-case optimization without smoothing bias, with applications to ill-conditioned minimax problems and regularized Chebyshev regression.",
-      "method": [
-        "Use line-search-free constant stepsizes for classical hypodifferential descent: linear convergence far from the optimum, then O(1/ε) worst-case complexity near it.",
-        "Apply gap-dependent metric scaling for O(log(1/ε)) iteration complexity under active-set regularity.",
-        "Use adaptive gradient scaling without knowing the optimal value, guaranteeing strict monotonicity."
-      ],
-      "evidence_signal": "Experiments on ill-conditioned minimax and regularized Chebyshev regression problems report substantially fewer outer iterations than constant-step, line-search, and Nesterov smoothing baselines.",
-      "watch_item": "The scaled method’s proven linear rate requires active-set regularity; linear convergence of the adaptive variant is empirical, and outer-iteration savings do not establish runtime savings.",
-      "hashtags": [
-        "#NonsmoothOptimization",
-        "#HypodifferentialDescent",
-        "#StrongConvexity",
-        "#MinimaxOptimization",
-        "#MetricScaling"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-hypodifferential_descent_for_strongly_convex_max_functions_constant_stepsize_two_phase_rat",
-      "paper_title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
-      "paper_date": "2026-12-03",
-      "paper_category": "Number Theory and Algebra",
-      "generated_at": "2026-12-06T21:05:05",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-arxiv-flow_matching_based_surrogate_model_for_solar_perturbed_lunar_flyby_tours",
-    "arxiv_id": "2612.03631v1",
-    "date": "2026-12-02",
-    "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
-    "authors": "Hirotaka Okada, Naoya Ozaki, Yosuke Kawabata, Satoshi Ikari, Ryu Funase",
-    "abstract": "As commercial lunar deliveries increase opportunities for missions to the Moon, expectations are growing for low-cost missions that exploit solar-perturbed lunar flybys. A tour of such flybys chains Moon-to-Moon legs, and a tour search evaluates many candidate legs at every flyby, each requiring a costly trajectory optimization under multibody dynamics. Conventional neural networks avoid this cost but return one answer per query, whereas a leg's boundary conditions admit several solution families. This paper proposes a generative surrogate in the planar Sun-Earth circular restricted three-body problem. Given boundary conditions, a conditional flow matching model samples legs of several families as collocation vectors. Within a root-mean-square distance of 10,000 km, 256 samples as generated recall on average 97.5% of the legs optimized at an unseen test condition, and 256 legs retrieved from the nearest training conditions recall 13.1%. The samples are screened by their constraint residual without propagation, and a beam search corrects only the leading candidates and chains them into tours. For three benchmarks modeled on past and planned missions, the beam search builds tours in seconds on one graphics processor after offline training, finding better tours than with retrieved legs in 71 to 84% of the test cases.",
-    "category": "Geometry and Topology",
-    "source": "arXiv",
-    "published": "2026-12-02T11:17:39Z",
-    "updated": "2026-12-02T11:17:39Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG",
-      "astro-ph.IM",
-      "math.OC"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.03631v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.03631v1"
-      }
-    ],
-    "score": 62,
-    "infographic": {
-      "key_insight": "A conditional flow matching surrogate generates multiple families of lunar flyby legs, enabling fast tour searches without optimizing every candidate trajectory.",
-      "engineering_relevance": "The approach could accelerate low-cost lunar mission design by exploring solar-perturbed flyby tours in seconds after offline training.",
-      "method": [
-        "Sample trajectory collocation vectors conditioned on leg boundary conditions.",
-        "Screen samples using constraint residuals without trajectory propagation.",
-        "Use beam search to correct leading candidates and chain legs into tours."
-      ],
-      "evidence_signal": "At unseen test conditions, 256 generated samples achieved 97.5% average recall within 10,000 km RMS distance versus 13.1% for retrieved legs; across three mission-inspired benchmarks, generated-leg search found better tours in 71–84% of cases.",
-      "watch_item": "Results use planar Sun–Earth circular restricted three-body dynamics; performance in higher-fidelity mission models remains unestablished.",
-      "hashtags": [
-        "#FlowMatching",
-        "#GenerativeAI",
-        "#TrajectoryOptimization",
-        "#LunarFlybys",
-        "#MissionDesign"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-flow_matching_based_surrogate_model_for_solar_perturbed_lunar_flyby_tours",
-      "paper_title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
-      "paper_date": "2026-12-02",
-      "paper_category": "Geometry and Topology",
-      "generated_at": "2026-12-06T21:05:07",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-arxiv-lego_diffusion_compositional_structure_preserving_generative_operators_for_multiphysics_pd",
-    "arxiv_id": "2612.04622v1",
-    "date": "2026-12-02",
-    "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
-    "authors": "Bongseok Kim, Jiahao Zhang, Yueqi Wang, Guang Lin",
-    "abstract": "Predicting the evolution of a physical system is difficult when the material and transport coefficients of the system are available only through sparse and noisy measurements. We propose Lego-Diffusion, which infers and assembles the operator blocks of discretized partial differential equations (PDEs) directly from coefficient measurements. In the offline stage, Lego-Diffusion trains a separate conditional diffusion model for each physical process, including diffusion, advection, reaction, drift, and forcing. Each conditional diffusion model maps sparse, noisy coefficient measurements to the corresponding operator block through a structure-preserving parameterization. The parameterization enforces the symmetry associated with dissipation or conservation. For linear systems, each generated sample then satisfies a discrete energy law under backward Euler or implicit midpoint time integration. In the online stage, the trained diffusion models generate operator blocks conditioned on new coefficient measurements and assemble the generated blocks into multiple systems with different combinations of physical processes, without additional training. As a result, the plug-and-play design enables Lego-Diffusion to analyze a variety of multiphysics systems. In numerical experiments, we compare Lego-Diffusion with DiffusionPDE on six two-dimensional problems, including porous-medium dynamics and forced Navier-Stokes flows. Relative to reference solutions computed with the exact coefficients, the final-time relative L2 errors range from 0.72% to 7.38% for Lego-Diffusion and from 1.60% to 75.90% for DiffusionPDE. On three three-dimensional problems, the corresponding ranges are 3.48% to 7.24% and 9.47% to 32.97%, respectively. Additionally, we derive an a priori error bound in terms of the predicted operator blocks for exemplary linear PDEs.",
-    "category": "Optimization and PDEs",
-    "source": "arXiv",
-    "published": "2026-12-02T20:54:33Z",
-    "updated": "2026-12-02T20:54:33Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG",
-      "math.NA"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.04622v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.04622v1"
-      }
-    ],
-    "score": 59,
-    "infographic": {
-      "key_insight": "Lego-Diffusion learns reusable, structure-preserving PDE operator blocks from sparse, noisy coefficient measurements and assembles them into multiphysics systems without retraining.",
-      "engineering_relevance": "Its modular design supports simulation with incompletely measured material and transport coefficients while preserving discrete energy laws for linear systems under specified time integrators.",
-      "method": [
-        "Train a separate conditional diffusion model for each physical process.",
-        "Generate operator blocks with parameterizations that enforce dissipative or conservative structure.",
-        "Assemble generated blocks for new process combinations without additional training."
-      ],
-      "evidence_signal": "Across six 2D and three 3D problems, final-time relative L2 errors were 0.72–7.38% and 3.48–7.24%, respectively, versus 1.60–75.90% and 9.47–32.97% for DiffusionPDE.",
-      "watch_item": "The stated discrete energy-law guarantee applies to linear systems with backward Euler or implicit midpoint integration; it should not be assumed for arbitrary nonlinear assemblies.",
-      "hashtags": [
-        "#ScientificMachineLearning",
-        "#Multiphysics",
-        "#DiffusionModels",
-        "#StructurePreserving",
-        "#PDEs"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-lego_diffusion_compositional_structure_preserving_generative_operators_for_multiphysics_pd",
-      "paper_title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
-      "paper_date": "2026-12-02",
-      "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-06T21:05:08",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-compositional_symbolic_reasoning_for_diffie_hellman_group_operations",
-    "arxiv_id": "2612.06040v1",
-    "date": "2026-12-03",
-    "title": "Compositional Symbolic Reasoning for Diffie--Hellman Group Operations",
-    "authors": "Eloise Christian, Lyx Huston, Tejas Gadwalkar, Arthur Azevedo de Amorim, Edward V. Zieglar",
-    "abstract": "Automated symbolic analyzers have had great success in verifying protocol security, but faithfully modeling the underlying cryptographic primitives remains a challenge. In particular, Diffie-Hellman key exchange and related protocols employ operations such as exponentiation, multiplication and inverses, whose analysis might be unsupported by these tools or lead to scalability issues. In this paper, we take a different approach, showing how to reason about Diffie-Hellman terms with an interactive protocol logic, which checks correctness proofs supplied by a user rather than attempting to prove such properties by itself. We extend Cryptis, a recent protocol logic built on the Rocq prover, with operations modeling multiplication and inverses in the group of exponents and in the Diffie-Hellman group, subject to standard equational laws. We define a set of sufficient conditions that guarantee that terms with these operations can be sent over the network safely, without compromising protocol security. Our approach is foundational: the equational laws of term operations and our safety conditions can be proved from first principles inside a proof assistant, leading to a small trusted computing base (TCB). Moreover, it enables compositional verification, where each protocol can be checked by combining independently verified components. We demonstrate our approach by providing the first machine-checked symbolic proof of security for the HMQV and OPAQUE protocols. Our OPAQUE proof is the first to model its oblivious pseudo-random function sub-protocol concretely, in terms of Diffie-Hellman operations rather than an abstract primitive.",
-    "category": "Symbolic Computation",
-    "source": "arXiv",
-    "published": "2026-12-03T16:42:33Z",
-    "updated": "2026-12-03T16:42:33Z",
-    "primary_category": "cs.CR",
-    "categories": [
-      "cs.CR"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.06040v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.06040v1"
-      }
-    ],
-    "score": 58,
-    "infographic": {
-      "key_insight": "Extending Cryptis with Diffie–Hellman group operations enables foundational, compositional symbolic security proofs for protocols with complex algebraic structure.",
-      "engineering_relevance": "Engineers can combine independently verified protocol components while explicitly modeling multiplication, inverses, and exponentiation in a proof assistant.",
-      "method": [
-        "Extend the Rocq-based Cryptis logic with multiplication and inverses in exponent and Diffie–Hellman groups.",
-        "Establish sufficient conditions for safely sending algebraic terms over the network.",
-        "Check user-supplied proofs compositionally, with equational laws and safety conditions proved from first principles."
-      ],
-      "evidence_signal": "The abstract reports the first machine-checked symbolic security proofs for HMQV and OPAQUE, with OPAQUE’s oblivious pseudo-random function modeled concretely using Diffie–Hellman operations.",
-      "watch_item": "Verification requires user-supplied proofs, and symbolic security results do not by themselves establish security of deployed implementations.",
-      "hashtags": [
-        "#SymbolicVerification",
-        "#DiffieHellman",
-        "#FormalMethods",
-        "#ProtocolSecurity",
-        "#ProofAssistants"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-compositional_symbolic_reasoning_for_diffie_hellman_group_operations",
-      "paper_title": "Compositional Symbolic Reasoning for Diffie--Hellman Group Operations",
-      "paper_date": "2026-12-03",
-      "paper_category": "Symbolic Computation",
-      "generated_at": "2026-12-06T21:05:10",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-born_ftt_quantum_inspired_density_estimation_via_neural_functional_tensor_trains",
-    "arxiv_id": "2612.04912v1",
-    "date": "2026-12-03",
-    "title": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
-    "authors": "Yani Feng",
-    "abstract": "Generative modeling aims to learn high-dimensional probability distributions. Tensor train (TT) representations provide an efficient low-rank framework for modeling such distributions. Building on the probabilistic interpretation of quantum states, discrete TT-based generative models have been developed for high-dimensional discrete distributions, while their extension to continuous distributions remains less explored. We propose Born-FTT, a continuous quantum-inspired density estimation framework that represents a wavefunction as a neural functional tensor train (FTT), whose TT-core functions are parameterized by neural networks. The density is obtained by Born's rule: squaring the FTT representation and dividing by a normalization factor. This guarantees nonnegativity, tractable normalization, direct sampling and calculations of marginal distributions. We establish a Jensen-Shannon divergence bound that explicitly captures the dependence on the FTT rank, dimension, and smoothness through its TT-truncation term, along with an arbitrarily small network-approximation term. Experiments on density estimation, real-world data, PDEs, and statistical mechanics show that Born-FTT achieves competitive performance compared against related generative models.",
-    "category": "Number Theory and Algebra",
-    "source": "arXiv",
-    "published": "2026-12-03T03:34:46Z",
-    "updated": "2026-12-03T03:34:46Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG",
-      "math.PR"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.04912v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.04912v1"
-      }
-    ],
-    "score": 58,
-    "infographic": {
-      "key_insight": "Born-FTT models continuous probability densities by squaring and normalizing a neural functional tensor-train wavefunction.",
-      "engineering_relevance": "The framework supports high-dimensional density estimation with guaranteed nonnegativity, tractable normalization, direct sampling, and marginal calculations.",
-      "method": [
-        "Parameterize functional tensor-train cores with neural networks.",
-        "Apply Born’s rule to convert the wavefunction into a normalized density.",
-        "Bound Jensen–Shannon divergence using TT-truncation and network-approximation terms."
-      ],
-      "evidence_signal": "Experiments spanning density estimation, real-world data, PDEs, and statistical mechanics report competitive performance against related generative models.",
-      "watch_item": "Required tensor-train rank depends on the target distribution; the abstract does not quantify computational costs or benchmark gains.",
-      "hashtags": [
-        "#BornFTT",
-        "#TensorTrains",
-        "#DensityEstimation",
-        "#QuantumInspired",
-        "#ScientificMachineLearning"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-born_ftt_quantum_inspired_density_estimation_via_neural_functional_tensor_trains",
-      "paper_title": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
-      "paper_date": "2026-12-03",
-      "paper_category": "Number Theory and Algebra",
-      "generated_at": "2026-12-06T21:05:11",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-arxiv-guide_as_you_go_experience_driven_streaming_guidance_for_mathematical_reasoning",
-    "arxiv_id": "2612.02997v1",
-    "date": "2026-12-02",
-    "title": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
-    "authors": "Rui Zou",
-    "abstract": "In multistep mathematical reasoning, each step builds on earlier ones. An early error can carry over to later steps and compound until the reasoning fails. An important question for reliable reasoning is how to use past corrections to recognize steps that are prone to error and decide when to prompt a model to check its work before it proceeds. We introduce E2SG (Experience to Streaming Guidance), a streaming guidance framework that draws on past solutions and corrections to identify common sources of error and ways to check and revise the reasoning. When the solver agent reaches a step that has caused problems in the past, the guidance agent can use the reasoning so far to prompt the solver to check that step before continuing. Once the answer is complete, the system verifies it, corrects it if needed, and uses the full record to update its experience library. The process requires no updates to model parameters. We evaluate four large language models on five mathematical problem sets, using each set both to accumulate experience and to evaluate performance. Average accuracy rises from 42.2% when the models solve the problems independently to 59.3% with the full E2SG framework. These results support the value of E2SG for mathematical problem solving and illustrate how models revise individual reasoning steps in response to guidance.",
+    "id": "2026-12-05-arxiv-causally_de_duplicated_on_policy_distillation",
+    "arxiv_id": "2612.08461v1",
+    "date": "2026-12-05",
+    "title": "Causally De-duplicated On-Policy Distillation",
+    "authors": "Meijia Chen, Chen Zhao, Meimei Zhang, Xiaoyu Deng, Haoliang Zhang, Yixue Liu",
+    "abstract": "Distilling long-form reasoning into smaller language models is essential for affordable deployment, but standard on-policy distillation supervises every downstream disagreement, repeatedly charging one upstream error and wasting teacher computation. We aim to identify the student decision that causally governs eventual success and focus supervision there while retaining the student's own training distribution. We introduce Causally De-duplicated On-Policy Distillation (CD-OPD), which measures how teacher repairs at individual steps change final verifier success and learns a minimum-norm linear predictor over student representations to locate the highest-impact step. During training, CD-OPD applies the standard reverse-KL loss only at the predicted positive-effect step in the original student trajectory; repaired branches provide causal credit but never serve as training targets. With a Qwen3-1.7B student, CD-OPD raises average Avg@16 accuracy from 27.7% to 34.4% across eight mathematical reasoning benchmarks and average pass@1 from 52.9% to 58.2% across HumanEval+, MBPP+, and LiveCodeBench, while using 0.49 times the teacher-processed tokens and 0.73 times the training FLOPs of full OPD. These results show that causal de-duplication can improve selective distillation across mathematics, code, model scales, and model families without abandoning on-policy training.",
     "category": "Mathematical Reasoning",
     "source": "arXiv",
-    "published": "2026-12-02T02:10:39Z",
-    "updated": "2026-12-02T02:10:39Z",
-    "primary_category": "cs.CL",
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.02997v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.02997v1"
-      }
-    ],
-    "score": 58,
-    "infographic": {
-      "key_insight": "E2SG uses past errors and corrections to guide models at error-prone reasoning steps, raising average math accuracy from 42.2% to 59.3%.",
-      "engineering_relevance": "The framework adds adaptive checking to multistep reasoning workflows without updating model parameters.",
-      "method": [
-        "Build an experience library from past solutions and corrections.",
-        "Use a guidance agent to prompt checks at historically error-prone steps.",
-        "Verify completed answers, correct errors, and update the experience library."
-      ],
-      "evidence_signal": "Across four large language models and five mathematical problem sets, full E2SG improved average accuracy by 17.1 percentage points over independent solving.",
-      "watch_item": "Each problem set was used for both experience accumulation and evaluation, leaving transfer to unseen problem distributions uncertain.",
-      "hashtags": [
-        "#MathematicalReasoning",
-        "#LLMAgents",
-        "#StreamingGuidance",
-        "#AIReliability",
-        "#E2SG"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-guide_as_you_go_experience_driven_streaming_guidance_for_mathematical_reasoning",
-      "paper_title": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
-      "paper_date": "2026-12-02",
-      "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-06T21:05:13",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-02-arxiv-algebraic_spectral_representation_of_spherical_random_fields",
-    "arxiv_id": "2612.03761v1",
-    "date": "2026-12-02",
-    "title": "Algebraic spectral representation of spherical random fields",
-    "authors": "Simmaco Di Lillo",
-    "abstract": "Isotropic random fields on the hypersphere can be expanded in series of spherical harmonics with uncorrelated random coefficients, and their covariance function is a non-negative combination of Gegenbauer polynomials. These expansions are the basic tool for the analysis of spherical random fields, from cosmological data on the 2-dimensional sphere to random neural networks with inputs on high-dimensional spheres. We give a purely algebraic proof of the spectral representation of finite-variance spherical random fields, for every dimensions. The argument relies on the Peter--Weyl theorem for SO(d+1), on the classification of its irreducible representations by highest weights and on the branching rule from SO(d+1) to SO(d). It shows that only the representations with highest weight (l,0,...,0) contribute, that they are realized on harmonic polynomials of degree ell, and that the Gegenbauer polynomials arise as their unique invariants under the stabilizer of a point. The proof requires neither mean-square continuity nor Schoenberg's theorem. This extends to spheres of arbitrary dimension the representation-theoretic approach developed for the 2-dimensional one by Marinucci and Peccati.",
-    "category": "Theorem Proving",
-    "source": "arXiv",
-    "published": "2026-12-02T12:45:55Z",
-    "updated": "2026-12-02T12:45:55Z",
-    "primary_category": "math.PR",
-    "categories": [
-      "math.PR",
-      "math.RT",
-      "math.SP"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.03761v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.03761v1"
-      }
-    ],
-    "score": 57,
-    "infographic": {
-      "key_insight": "A purely algebraic proof establishes the spherical-harmonic spectral representation of finite-variance isotropic random fields on spheres of arbitrary dimension, without assuming mean-square continuity or using Schoenberg’s theorem.",
-      "engineering_relevance": "The result strengthens the mathematical foundation for spherical covariance models used in cosmological analysis and neural networks with spherical inputs.",
-      "method": [
-        "Apply the Peter–Weyl theorem to SO(d+1).",
-        "Use highest-weight classification and branching to SO(d) to isolate representations with weights (ℓ,0,…,0).",
-        "Identify harmonic-polynomial realizations and Gegenbauer polynomials as stabilizer invariants."
-      ],
-      "evidence_signal": "The abstract reports a theoretical proof extending an existing two-dimensional representation-theoretic approach, with no datasets or numerical benchmarks described.",
-      "watch_item": "The abstract does not address numerical truncation error or computational cost when implementing the infinite spectral expansion.",
-      "hashtags": [
-        "#SphericalRandomFields",
-        "#RepresentationTheory",
-        "#SphericalHarmonics",
-        "#SpectralMethods",
-        "#MathematicalFoundations"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-02-arxiv-algebraic_spectral_representation_of_spherical_random_fields",
-      "paper_title": "Algebraic spectral representation of spherical random fields",
-      "paper_date": "2026-12-02",
-      "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-06T21:05:15",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-03-arxiv-tracing_perceptual_transfer_in_vision_language_models_via_model_merging",
-    "arxiv_id": "2612.05958v1",
-    "date": "2026-12-03",
-    "title": "Tracing Perceptual Transfer in Vision-Language Models via Model Merging",
-    "authors": "Jiashu Li, Tianyu Gao, Qinglong Liu, Jinping Wang, Zimin Xia, Maolin Wang",
-    "abstract": "Despite recent progress in visual mathematical reasoning, perception remains a major bottleneck for Vision-Language Models (VLMs). However, it remains unclear where perceptual transfer occurs within the visual hierarchy of VLMs and how its representational and functional effects vary across layers. To investigate this question, we use model merging as a tool and apply it to the perception modules of VLMs, while keeping the language model frozen, allowing us to understand how perceptual transfer occurs across layers. Across multiple VLMs, this intervention yields gains on several visual mathematical reasoning benchmarks (MathVista, MathVerse, MathVision), providing evidence that perceptual capabilities can be transferred without modifying the LLM. To understand where these gains arise, we further analyze perceptual transfer across the visual hierarchy. Layer-wise probing shows that primitive geometric attributes become linearly accessible relatively early in the visual hierarchy, whereas relation-sensitive information becomes more prominent in intermediate layers. We further perform backward and forward layer replacement to examine the functional effects of perceptual transfer. Removing merged parameters from intermediate layers causes the largest performance degradation, while inserting them into the base model yields the largest performance gains in the same layers. Together, these complementary analyses reveal a non-uniform layer-wise organization of perceptual transfer, with relation-sensitive information and its strongest functional effects concentrated in middle layers. These findings provide a layer-wise account of how perceptual knowledge is represented and transferred within VLMs, offering insights for targeted perception-side adaptation.",
-    "category": "Mathematical Reasoning",
-    "source": "arXiv",
-    "published": "2026-12-03T15:48:05Z",
-    "updated": "2026-12-03T15:48:05Z",
+    "published": "2026-12-05T00:56:16Z",
+    "updated": "2026-12-05T00:56:16Z",
     "primary_category": "cs.LG",
     "categories": [
       "cs.LG"
@@ -1043,38 +1043,38 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.05958v1"
+        "url": "https://arxiv.org/abs/2612.08461v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.05958v1"
+        "url": "https://arxiv.org/pdf/2612.08461v1"
       }
     ],
-    "score": 56,
+    "score": 57,
     "infographic": {
-      "key_insight": "Perceptual transfer in vision-language models is strongest in middle visual layers, where relation-sensitive information is most prominent.",
-      "engineering_relevance": "Targeted adaptation of middle visual layers may improve visual mathematical reasoning without modifying the language model.",
+      "key_insight": "CD-OPD targets the student reasoning step with the highest predicted positive causal impact on success, avoiding repeated supervision of downstream errors.",
+      "engineering_relevance": "Selective on-policy distillation improves reasoning accuracy while reducing teacher-token use and training compute relative to full OPD.",
       "method": [
-        "Merge perception-module parameters while keeping the language model frozen.",
-        "Probe layers for primitive geometric attributes and relation-sensitive information.",
-        "Use forward and backward layer replacement to localize functional gains."
+        "Measure how teacher repairs at individual steps change final verifier success.",
+        "Fit a minimum-norm linear predictor on student representations to identify the highest-impact step.",
+        "Apply reverse-KL loss only at the predicted positive-effect step in the original student trajectory; repaired branches supply credit, not training targets."
       ],
-      "evidence_signal": "Across multiple VLMs, merging improves MathVista, MathVerse, and MathVision performance; replacing middle-layer parameters produces the largest gains or losses.",
-      "watch_item": "The abstract provides no gain magnitudes or merging details, limiting assessment of practical impact and reproducibility.",
+      "evidence_signal": "For Qwen3-1.7B, math Avg@16 rose from 27.7% to 34.4% across eight benchmarks and coding pass@1 from 52.9% to 58.2% across three benchmarks, using 0.49× teacher-processed tokens and 0.73× training FLOPs versus full OPD.",
+      "watch_item": "Implementation requires reliable verifier feedback and teacher-repair evaluations to estimate step-level causal effects.",
       "hashtags": [
-        "#VisionLanguageModels",
-        "#VisualMathReasoning",
-        "#ModelMerging",
-        "#PerceptualTransfer",
-        "#LayerWiseAnalysis"
+        "#KnowledgeDistillation",
+        "#OnPolicyLearning",
+        "#CausalCreditAssignment",
+        "#MathematicalReasoning",
+        "#EfficientAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-03-arxiv-tracing_perceptual_transfer_in_vision_language_models_via_model_merging",
-      "paper_title": "Tracing Perceptual Transfer in Vision-Language Models via Model Merging",
-      "paper_date": "2026-12-03",
+      "paper_id": "2026-12-05-arxiv-causally_de_duplicated_on_policy_distillation",
+      "paper_title": "Causally De-duplicated On-Policy Distillation",
+      "paper_date": "2026-12-05",
       "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-06T21:05:16",
+      "generated_at": "2026-12-08T02:47:13",
       "generator": "openai"
     }
   }
