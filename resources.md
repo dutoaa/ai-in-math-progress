@@ -1,6 +1,6 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-12
+Generated: 2026-12-13
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
 ## 1. Consensus-Gated Lateral Prompting for Mathematical Discovery
@@ -59,7 +59,15 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.13173v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-08-arxiv-containing_error_propagation_across_quantum_algorithm_papers_from_rebuilding_proofs_to_for_infographic.json
 
-## 8. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
+## 8. The Implicit Bias of Normalized Momentum Mirror Descent for Separable Linear Classification
+
+- Date: 2026-12-09
+- Category: Geometry and Topology
+- arXiv: https://arxiv.org/abs/2612.14387v1
+- PDF: https://arxiv.org/pdf/2612.14387v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-09-arxiv-the_implicit_bias_of_normalized_momentum_mirror_descent_for_separable_linear_classificatio_infographic.json
+
+## 9. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
 
 - Date: 2026-12-10
 - Category: Theorem Proving
@@ -67,7 +75,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.17241v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-10-arxiv-fm_pochi_32b_beyond_open_weights_with_a_fully_open_imo_medalist_llm_to_study_emergent_math_infographic.json
 
-## 9. Omega Ratio Optimization in Markov Decision Processes
+## 10. Omega Ratio Optimization in Markov Decision Processes
 
 - Date: 2026-12-10
 - Category: Symbolic Computation
@@ -75,21 +83,13 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.16322v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-10-arxiv-omega_ratio_optimization_in_markov_decision_processes_infographic.json
 
-## 10. Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling
+## 11. Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling
 
 - Date: 2026-12-09
 - Category: Number Theory and Algebra
 - arXiv: https://arxiv.org/abs/2612.14689v1
 - PDF: https://arxiv.org/pdf/2612.14689v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-09-arxiv-attention_and_saliency_in_ai_weather_forecasts_for_multi_regional_energy_system_modeling_infographic.json
-
-## 11. The Implicit Bias of Normalized Momentum Mirror Descent for Separable Linear Classification
-
-- Date: 2026-12-09
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.14387v1
-- PDF: https://arxiv.org/pdf/2612.14387v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-09-arxiv-the_implicit_bias_of_normalized_momentum_mirror_descent_for_separable_linear_classificatio_infographic.json
 
 ## 12. Nearly Optimal Regret for Decentralized Online Riemannian Optimization
 
