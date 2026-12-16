@@ -1,19 +1,19 @@
 {
-  "key_insight": "Prediction MSE can misrank models by decision regret; under constant curvature, it orders every candidate pool by local quadratic regret if and only if the decision is isotropic.",
-  "engineering_relevance": "For optimization-driven systems under covariate shift, forecast averaging or decision-aware scoring may yield better decisions than selecting the lowest-validation-MSE predictor.",
+  "key_insight": "Predictive MSE can misrank models for downstream decisions; at fixed evaluation distribution and constant nonzero curvature, it agrees with local quadratic regret for every candidate pool if and only if curvature is isotropic.",
+  "engineering_relevance": "Select forecasting models using operational regret, not accuracy alone, especially when predictions affect constraints or deployment data differ from validation data.",
   "method": [
-    "Characterize when MSE rankings agree with local quadratic decision regret.",
-    "Evaluate model selection on synthetic covering tasks, a covering MILP, and energy dispatch.",
-    "Compare historical MSE and regret scoring with forecast averaging, importance weighting, and pseudo-label scoring."
+    "Characterize regret by prediction role and solution geometry: objective versus constraints, interior versus vertex, and recourse.",
+    "Compare MSE and regret rankings in covering optimization and taxi assignment.",
+    "Evaluate importance weighting, pseudo-label scoring, and forecast averaging under covariate shift."
   ],
-  "evidence_signal": "On the covering MILP under shift, historical-MSE selection performed worse than uniform random selection, while averaging, importance weighting, and pseudo-label scoring each closed roughly 90% of the regret gap to the hindsight-best candidate.",
-  "watch_item": "Results depend on the task: in energy dispatch, averaging improved on validation MSE, but no single-candidate selection rule reliably did.",
+  "evidence_signal": "In covering experiments, target-period MSE selection incurred excess regret of 0.18% of perfect-information cost for objective prediction versus 121.8% for constraint-demand prediction; three shift-aware strategies each reduced historical-MSE selection excess regret by approximately 90%.",
+  "watch_item": "The ranking equivalence concerns local quadratic regret under constant curvature; reported gains should not be assumed to generalize across optimization problems or shifts.",
   "hashtags": [
+    "#DecisionFocusedLearning",
     "#ContextualOptimization",
-    "#DecisionRegret",
     "#ModelSelection",
     "#CovariateShift",
-    "#PredictThenOptimize"
+    "#OptimizationGeometry"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization",
   "paper_date": "2026-12-14",
   "paper_category": "Geometry and Topology",
-  "generated_at": "2026-12-15T10:33:38",
+  "generated_at": "2026-12-16T06:20:18",
   "generator": "openai"
 }
