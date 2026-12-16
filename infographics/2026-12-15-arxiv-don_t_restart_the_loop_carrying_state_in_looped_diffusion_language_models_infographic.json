@@ -1,19 +1,19 @@
 {
-  "key_insight": "Carrying hidden states or predictions and loop state across denoising steps improves looped diffusion language models’ quality while reducing the looping needed per step.",
-  "engineering_relevance": "Reusing computation across denoising steps offers a practical route to better quality–compute trade-offs in iterative text generation and mathematical reasoning.",
+  "key_insight": "Preserving hidden states or predictions across denoising steps, together with loop state, improves looped diffusion language models’ quality at lower compute cost per step.",
+  "engineering_relevance": "State reuse offers a way to improve generation and mathematical reasoning while reducing loop iterations within each denoising step.",
   "method": [
-    "Train and compare looped and non-looped language models from scratch at scales up to 1.3B parameters.",
-    "Use horizontal carries to retain final hidden states or predictions across denoising steps.",
-    "Use a vertical carry to resume the loop from its previous state, and evaluate both carry types together."
+    "Use horizontal carries to pass final hidden states or predictions into the next denoising step.",
+    "Use a vertical carry to initialize each step’s loop from the previous step’s ending state.",
+    "Evaluate both carries separately and together in looped diffusion language models."
   ],
-  "evidence_signal": "The abstract reports that looping improves likelihood and all evaluated downstream tasks, especially math and reasoning; combined carries deliver the best quality at lower cost per denoising step on unconditional generation and GSM8K.",
-  "watch_item": "Lower cost per denoising step does not establish lower end-to-end latency; gains depend on denoising and loop counts, and retained state introduces memory considerations.",
+  "evidence_signal": "Comparisons with non-looped models trained from scratch at up to 1.3B parameters found looping improved likelihood and downstream tasks; combined carries gave the best quality on unconditional generation and GSM8K at lower cost per denoising step.",
+  "watch_item": "Lower cost per denoising step does not establish end-to-end speedup; total steps and state-transfer overhead also matter.",
   "hashtags": [
     "#DiffusionLanguageModels",
     "#LoopedTransformers",
-    "#MathematicalReasoning",
     "#StateReuse",
-    "#EfficientAI"
+    "#MathematicalReasoning",
+    "#EfficientInference"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
   "paper_date": "2026-12-15",
   "paper_category": "Mathematical Reasoning",
-  "generated_at": "2026-12-16T06:19:58",
+  "generated_at": "2026-12-16T21:31:06",
   "generator": "openai"
 }

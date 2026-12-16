@@ -1,18 +1,18 @@
 {
   "key_insight": "Penalizing only correct answers reduced output tokens by 26% while preserving similar accuracy; penalizing every answer collapsed reasoning.",
-  "engineering_relevance": "Correctness-gated length penalties can reduce inference costs while avoiding pressure toward short, incorrect outputs when rewards are sparse.",
+  "engineering_relevance": "Correctness-gated length penalties can improve inference efficiency, while unconditional penalties risk rewarding short, incorrect outputs under sparse rewards.",
   "method": [
     "Train Qwen2.5-0.5B-Instruct on GSM8K using GRPO.",
-    "Compare no length penalty, a penalty on every answer, and a penalty only on correct answers.",
-    "Evaluate token usage and accuracy under strict and lenient scoring."
+    "Compare no length penalty, an all-answer penalty, and a correct-answer-only penalty.",
+    "Evaluate output length and accuracy under strict and lenient scoring."
   ],
-  "evidence_signal": "On 500 held-out GSM8K problems, correct-only penalization averaged 137 versus 185 tokens with 43.4% versus 42.0% strict accuracy; penalizing every answer yielded 3-token outputs and 3.0% lenient accuracy.",
-  "watch_item": "Results are limited to one model and benchmark, and measured accuracy gains depend strongly on answer-format scoring.",
+  "evidence_signal": "On 500 held-out GSM8K problems, correct-answer-only penalization averaged 137 versus 185 tokens, with 43.4% versus 42.0% strict accuracy; unconditional penalization averaged 3 tokens and 3.0% lenient accuracy.",
+  "watch_item": "Results come from one model and benchmark, and measured gains over the untrained model depend strongly on answer-format scoring.",
   "hashtags": [
-    "#RewardShaping",
     "#GRPO",
-    "#MathematicalReasoning",
+    "#RewardShaping",
     "#TokenEfficiency",
+    "#MathematicalReasoning",
     "#VerifiableRewards"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
   "paper_date": "2026-12-14",
   "paper_category": "Number Theory and Algebra",
-  "generated_at": "2026-12-16T06:20:06",
+  "generated_at": "2026-12-16T21:31:04",
   "generator": "openai"
 }
