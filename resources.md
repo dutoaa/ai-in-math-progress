@@ -1,6 +1,6 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
 ## 1. VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization
