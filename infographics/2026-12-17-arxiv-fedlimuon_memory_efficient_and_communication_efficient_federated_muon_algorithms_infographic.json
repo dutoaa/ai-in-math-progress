@@ -1,19 +1,19 @@
 {
-  "key_insight": "FedLiMuon compresses momentum into low-rank factors to reduce optimizer-state memory and bidirectional communication in federated training.",
-  "engineering_relevance": "For an m×n parameter matrix, momentum communication scales as O((m+n)r̂) instead of O(mn), potentially easing client memory and network bottlenecks.",
+  "key_insight": "FedLiMuon uses low-rank momentum and bidirectional compression to reduce optimizer-state memory and communication in federated training.",
+  "engineering_relevance": "For an m×n parameter matrix, momentum communication drops from O(mn) to O((m+n)r̂), potentially easing bandwidth and memory bottlenecks.",
   "method": [
-    "Use low-rank representations for global and local momentum.",
-    "Compress momentum transfers in both uplink and downlink.",
-    "Add momentum-based variance reduction in FedLiMuon+ to accelerate convergence."
+    "Compress global and local momentum using target ranks r̂₁ and r̂₂, with r̂ = r̂₁ + r̂₂.",
+    "Compress momentum exchanges in both uplink and downlink directions.",
+    "Add momentum-based variance reduction in FedLiMuon⁺."
   ],
-  "evidence_signal": "The abstract reports convergence guarantees and pre-training experiments on CNNs, ViT, and NanoGPT, but gives no numerical performance comparisons.",
-  "watch_item": "The benefits depend on keeping momentum ranks small; rank selection and compression overhead need validation for each workload.",
+  "evidence_signal": "The abstract reports convergence guarantees and pre-training experiments on CNNs, ViT, and NanoGPT, but provides no numerical performance comparisons.",
+  "watch_item": "Practical gains depend on rank selection and compression overhead; the stated communication savings concern momentum, not necessarily all training traffic.",
   "hashtags": [
     "#FederatedLearning",
-    "#LowRankOptimization",
     "#MuonOptimizer",
-    "#CommunicationEfficiency",
-    "#MemoryEfficientAI"
+    "#LowRankCompression",
+    "#EfficientTraining",
+    "#NonconvexOptimization"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms",
   "paper_date": "2026-12-17",
   "paper_category": "Optimization and PDEs",
-  "generated_at": "2026-12-19T17:27:42",
+  "generated_at": "2026-12-20T17:36:40",
   "generator": "openai"
 }

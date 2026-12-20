@@ -1,19 +1,19 @@
 {
-  "key_insight": "Physics residuals bound neural-operator surrogate errors, while an adjoint-corrected gradient removes the need to control an additional sensitivity-error term.",
-  "engineering_relevance": "A frozen neural operator plus one linear adjoint solve can accelerate PDE-constrained control without nonlinear forward solves during optimization.",
+  "key_insight": "Computable physics residuals bound surrogate state and cost errors, while an adjoint-corrected gradient removes an uncontrolled sensitivity term from the gradient-error bound.",
+  "engineering_relevance": "Frozen neural operators can accelerate PDE-constrained control optimization while providing residual-based checks on accuracy and stationarity.",
   "method": [
-    "Use computable physics residuals to bound state, cost and stationarity errors.",
-    "Replace surrogate backpropagation with a linear adjoint solve at the predicted state.",
-    "Apply the correction after training, without retraining or derivative data."
+    "Replace repeated forward solves with a trained, frozen neural operator.",
+    "Evaluate physics residuals at candidate controls to bound surrogate errors.",
+    "Replace backpropagation with one linear adjoint solve at the predicted state, without retraining or a nonlinear forward solve."
   ],
-  "evidence_signal": "Across eight control problems using DeepONets and FNOs, correction reduced control error 4.6–35× in five nonvanishing-adjoint cases at each method’s best residual penalty; on two 2-D problems, it matched classical-adjoint accuracy up to 2.5× faster.",
-  "watch_item": "The correction still requires an adjoint solver, and speedups were not observed in every setting.",
+  "evidence_signal": "Across eight control problems using DeepONets and FNOs, adjoint correction reduced control error by 4.6–35× in five nonvanishing-adjoint cases and matched classical-adjoint accuracy up to 2.5× faster on two 2-D problems.",
+  "watch_item": "Adjoint correction still requires a linear solve, and speedups were not observed in every setting.",
   "hashtags": [
+    "#PhysicsInformedAI",
     "#NeuralOperators",
     "#OptimalControl",
-    "#PhysicsInformedAI",
     "#AdjointMethods",
-    "#PDEs"
+    "#ErrorBounds"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients",
   "paper_date": "2026-12-16",
   "paper_category": "Optimization and PDEs",
-  "generated_at": "2026-12-19T17:27:37",
+  "generated_at": "2026-12-20T17:36:34",
   "generator": "openai"
 }

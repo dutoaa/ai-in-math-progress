@@ -25,23 +25,23 @@
         "url": "https://arxiv.org/pdf/2612.28305v1"
       }
     ],
-    "score": 80,
+    "score": 75,
     "infographic": {
-      "key_insight": "VDRA improves segment-level reinforcement learning by reallocating a fixed rollout budget using prospective child-value dispersion and the downstream impact of estimation error.",
-      "engineering_relevance": "The framework targets more efficient training of mathematical reasoning models while keeping intermediate value estimates grounded in verifiable outcomes.",
+      "key_insight": "VDRA makes segment-level reinforcement learning more efficient by directing a fixed rollout budget toward reasoning states with greater estimated child-value dispersion and downstream influence.",
+      "engineering_relevance": "Adaptive rollout allocation can improve mathematical reasoning training under constrained compute while retaining verifier-grounded feedback.",
       "method": [
-        "Estimate prospective child-value dispersion before expansion with a lightweight short-horizon proxy.",
-        "Redistribute a fixed budget of main Monte Carlo rollouts rather than allocating uniformly.",
+        "Use a lightweight short-horizon proxy to estimate prospective child-value dispersion before expansion.",
+        "Redistribute a fixed main-rollout budget using dispersion estimates.",
         "Weight nodes by how sampling error propagates through value backups into existing advantages."
       ],
-      "evidence_signal": "The abstract reports higher macro-average accuracy than uniform segment-level allocation at 1.5B and 7B scales, plus the highest accuracy among five RLVR methods on Qwen3-1.7B after 10 training GPU-hours.",
-      "watch_item": "Practical gains depend on proxy accuracy and overhead; the abstract does not quantify improvement margins or variability.",
+      "evidence_signal": "The abstract reports higher macro-average math accuracy than uniform segment-level allocation at 1.5B and 7B scales, and the highest accuracy among five RLVR methods on Qwen3-1.7B after 10 training GPU-hours.",
+      "watch_item": "Proxy-estimation overhead and reliability need validation; the abstract provides no numerical accuracy gains or uncertainty estimates.",
       "hashtags": [
-        "#VDRA",
-        "#RLVR",
         "#MathematicalReasoning",
-        "#RolloutAllocation",
-        "#EfficientAI"
+        "#ReinforcementLearning",
+        "#RLVR",
+        "#AdaptiveSampling",
+        "#ComputeEfficiency"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -49,7 +49,7 @@
       "paper_title": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
       "paper_date": "2026-12-17",
       "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-19T17:27:29",
+      "generated_at": "2026-12-20T17:36:26",
       "generator": "openai"
     }
   },
@@ -79,23 +79,23 @@
         "url": "https://arxiv.org/pdf/2612.28041v1"
       }
     ],
-    "score": 73,
+    "score": 68,
     "infographic": {
-      "key_insight": "Bucket-TRBO uses LLM-proposed regions to guide Bayesian optimization restarts while preserving global exploration so misleading guidance cannot exclude parts of the search space.",
-      "engineering_relevance": "The framework targets expensive, high-dimensional scientific design tasks where only tens to hundreds of objective evaluations are affordable.",
+      "key_insight": "Bucket-TRBO uses LLM-proposed search regions to guide Bayesian optimization restarts while preserving exploration across the full search space.",
+      "engineering_relevance": "The approach targets high-dimensional materials and formulation design where only tens to hundreds of expensive evaluations are feasible.",
       "method": [
         "Use LLMs to propose candidate regions at initialization and restarts, not to predict objective values.",
-        "Combine semantic proposals, verified objective observations, and global exploration to select restart locations.",
+        "Combine proposed regions, verified objective observations, and global exploration to select restart locations.",
         "Keep surrogate modeling, acquisition optimization, and trust-region adaptation grounded in objective observations."
       ],
-      "evidence_signal": "Across five high-dimensional scientific composition-design benchmarks, the abstract reports improved early-stage efficiency and final solution quality over the evaluated baselines.",
-      "watch_item": "Global exploration protects search-space coverage, but gains from score-based reweighting depend on alignment between regional scores and actual utility.",
+      "evidence_signal": "Across five high-dimensional scientific composition-design benchmarks, the abstract reports improved early-stage efficiency and final solution quality over evaluated baselines, without numerical effect sizes.",
+      "watch_item": "Full-space exploration provides a hitting-probability lower bound, not guaranteed practical gains; score-based improvements depend on score–utility alignment.",
       "hashtags": [
         "#BayesianOptimization",
         "#LLMGuidedOptimization",
-        "#TrustRegionMethods",
+        "#TrustRegions",
         "#ScientificDesign",
-        "#GlobalExploration"
+        "#MaterialsDiscovery"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -103,7 +103,7 @@
       "paper_title": "Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization",
       "paper_date": "2026-12-17",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-19T17:27:31",
+      "generated_at": "2026-12-20T17:36:28",
       "generator": "openai"
     }
   },
@@ -133,23 +133,23 @@
         "url": "https://arxiv.org/pdf/2612.29361v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "Forward invariance of a constrained zonotope under linear dynamics with a ReLU controller can be verified exactly through convex-hull containment of its one-step reachable set.",
-      "engineering_relevance": "The approach can certify that a neural-network-controlled system remains inside a prescribed operating region for all future discrete-time steps.",
+      "key_insight": "Forward invariance of constrained zonotopes under ReLU neural control can be verified through exact reachable-set representations and convex containment tests.",
+      "engineering_relevance": "The approach supports safety verification for discrete-time linear plants with ReLU controllers by checking whether trajectories remain inside a prescribed operating region.",
       "method": [
-        "Represent one-step reachability exactly with hybrid zonotopes.",
-        "Test constrained-zonotope containment using an exact MILP or sufficient LP conditions.",
-        "Refine convex-hull overapproximations through a nested lift-and-project hierarchy, yielding a sound, complete, finitely terminating verification algorithm."
+        "Represent the one-step reachable set exactly as a hybrid zonotope.",
+        "Test containment using an exact MILP or sufficient LP conditions directly on constrained zonotopes.",
+        "Refine convex-hull overapproximations through a finite lift-and-project hierarchy, yielding sound and complete verification."
       ],
-      "evidence_signal": "Numerical examples compare containment-test conservatism and computational costs, illustrate progressive approximation tightening, and demonstrate invariance verification for a neural network control system.",
-      "watch_item": "Finite termination does not guarantee practical scalability; exact MILP verification and hierarchy refinement may be computationally costly.",
+      "evidence_signal": "Numerical examples evaluate containment-test conservatism and computational cost, demonstrate progressive approximation tightening, and verify invariance for an NNCS.",
+      "watch_item": "LP tests can be conservative, while exact MILP tests and hierarchy refinement may require substantially more computation.",
       "hashtags": [
-        "#FormalVerification",
         "#NeuralNetworkControl",
+        "#FormalVerification",
         "#ConstrainedZonotopes",
-        "#ReachabilityAnalysis",
-        "#MixedIntegerOptimization"
+        "#MixedIntegerOptimization",
+        "#SafeAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -157,7 +157,7 @@
       "paper_title": "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes",
       "paper_date": "2026-12-17",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-19T17:27:33",
+      "generated_at": "2026-12-20T17:36:30",
       "generator": "openai"
     }
   },
@@ -188,17 +188,17 @@
         "url": "https://arxiv.org/pdf/2612.28591v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "Stochastic modelling languages remain fragmented: none of the surveyed approaches provides all six desirable features identified for expressing uncertainty and decision structure.",
-      "engineering_relevance": "Engineers should assess how a modelling tool represents uncertainty, information stages and risk—not just which solvers it supports.",
+      "key_insight": "Stochastic algebraic modelling languages remain fragmented: none of the surveyed approaches provides all six desirable features identified for expressing uncertainty and decision structure.",
+      "engineering_relevance": "Better stochastic modelling languages could make uncertainty-aware optimization easier to maintain while separating model specification from solver selection.",
       "method": [
-        "Review 18 stochastic modelling approaches across roughly 40 years.",
+        "Survey 18 stochastic modelling approaches across four decades.",
         "Express a shared stochastic lot-sizing example in 12 approaches.",
         "Compare uncertainty inputs, nonanticipativity encoding and solution methods."
       ],
-      "evidence_signal": "The survey finds that most approaches separate decision-information staging from equations, while few support general joint distributions or embedded expectation, risk and chance-constraint operators.",
-      "watch_item": "The proposed higher-level language is a blueprint, not a demonstrated implementation; compiler-driven solution selection remains an engineering challenge.",
+      "evidence_signal": "The survey finds that most approaches keep decision-information staging outside equations, while few support general joint laws or embed expectations, risk measures and chance constraints in expressions.",
+      "watch_item": "The proposed enhanced language is a blueprint, not a demonstrated implementation with validated automatic solution-route selection.",
       "hashtags": [
         "#StochasticProgramming",
         "#AlgebraicModelling",
@@ -212,7 +212,7 @@
       "paper_title": "A survey of AMLs in stochastic programming",
       "paper_date": "2026-12-17",
       "paper_category": "Symbolic Computation",
-      "generated_at": "2026-12-19T17:27:35",
+      "generated_at": "2026-12-20T17:36:32",
       "generator": "openai"
     }
   },
@@ -242,23 +242,23 @@
         "url": "https://arxiv.org/pdf/2612.26388v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "Physics residuals bound neural-operator surrogate errors, while an adjoint-corrected gradient removes the need to control an additional sensitivity-error term.",
-      "engineering_relevance": "A frozen neural operator plus one linear adjoint solve can accelerate PDE-constrained control without nonlinear forward solves during optimization.",
+      "key_insight": "Computable physics residuals bound surrogate state and cost errors, while an adjoint-corrected gradient removes an uncontrolled sensitivity term from the gradient-error bound.",
+      "engineering_relevance": "Frozen neural operators can accelerate PDE-constrained control optimization while providing residual-based checks on accuracy and stationarity.",
       "method": [
-        "Use computable physics residuals to bound state, cost and stationarity errors.",
-        "Replace surrogate backpropagation with a linear adjoint solve at the predicted state.",
-        "Apply the correction after training, without retraining or derivative data."
+        "Replace repeated forward solves with a trained, frozen neural operator.",
+        "Evaluate physics residuals at candidate controls to bound surrogate errors.",
+        "Replace backpropagation with one linear adjoint solve at the predicted state, without retraining or a nonlinear forward solve."
       ],
-      "evidence_signal": "Across eight control problems using DeepONets and FNOs, correction reduced control error 4.6–35× in five nonvanishing-adjoint cases at each method’s best residual penalty; on two 2-D problems, it matched classical-adjoint accuracy up to 2.5× faster.",
-      "watch_item": "The correction still requires an adjoint solver, and speedups were not observed in every setting.",
+      "evidence_signal": "Across eight control problems using DeepONets and FNOs, adjoint correction reduced control error by 4.6–35× in five nonvanishing-adjoint cases and matched classical-adjoint accuracy up to 2.5× faster on two 2-D problems.",
+      "watch_item": "Adjoint correction still requires a linear solve, and speedups were not observed in every setting.",
       "hashtags": [
+        "#PhysicsInformedAI",
         "#NeuralOperators",
         "#OptimalControl",
-        "#PhysicsInformedAI",
         "#AdjointMethods",
-        "#PDEs"
+        "#ErrorBounds"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -266,7 +266,7 @@
       "paper_title": "Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients",
       "paper_date": "2026-12-16",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-19T17:27:37",
+      "generated_at": "2026-12-20T17:36:34",
       "generator": "openai"
     }
   },
@@ -295,23 +295,23 @@
         "url": "https://arxiv.org/pdf/2612.28864v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "APEX frames offline RLVR as learning the accuracy-optimal policy supported by logged reference responses, rather than simply imitating verifier-approved examples.",
-      "engineering_relevance": "APEX offers a way to reuse cached responses and binary verifier labels for policy improvement without collecting new online rollouts.",
+      "key_insight": "APEX frames offline RLVR as learning an accuracy-optimal projection of the reference policy, using both correct and incorrect logged responses.",
+      "engineering_relevance": "APEX offers a way to reuse cached verifier-labeled rollouts without online exploration, while remaining limited to reference-supported responses.",
       "method": [
-        "Define the target as the minimum-KL reference-supported policy with perfect verifier accuracy, assuming correct-response support exists.",
-        "Fit a KL reward-policy coordinate using a binary correctness likelihood on logged reference rollouts.",
-        "Use correct responses to support the target policy and incorrect labels to identify reference probability mass to remove."
+        "Target the minimum-KL, reference-supported policy with unit verifier accuracy.",
+        "Fit a KL reward-policy coordinate using a binary correctness likelihood.",
+        "Use correct responses as target support and incorrect labels to identify reference mass to remove."
       ],
-      "evidence_signal": "The abstract reports supporting GSM8K and BigMath experiments, plus improvements over offline baselines and online GRPO on Search-R1, with the largest gains in groups containing both correct and incorrect responses.",
-      "watch_item": "Learning cannot recover correct responses absent from reference support, and the stated finite-sample bound scales as 1/[Nq(1−q)], worsening as the correct-response fraction q approaches either extreme.",
+      "evidence_signal": "The abstract reports supporting results on ratio-stratified GSM8K and BigMath, plus improvements over offline baselines and online GRPO on Search-R1 multi-turn search and question answering.",
+      "watch_item": "The stated finite-sample bound scales as 1/[Nq(1−q)], highlighting sensitivity to rollout groups with very few correct or incorrect responses.",
       "hashtags": [
-        "#APEX",
         "#OfflineRL",
         "#RLVR",
         "#VerifiableRewards",
-        "#MathematicalReasoning"
+        "#MathematicalReasoning",
+        "#PolicyOptimization"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -319,7 +319,7 @@
       "paper_title": "APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR",
       "paper_date": "2026-12-17",
       "paper_category": "Number Theory and Algebra",
-      "generated_at": "2026-12-19T17:27:38",
+      "generated_at": "2026-12-20T17:36:36",
       "generator": "openai"
     }
   },
@@ -348,22 +348,22 @@
         "url": "https://arxiv.org/pdf/2612.28819v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "Decomposing latent reasoning geometry links the principal direction to core logical form and the orthogonal subspace to semantic transitions.",
-      "engineering_relevance": "A geometric auxiliary training objective can improve fixed-budget latent reasoning by preserving intermediate-state diversity rather than supervising answer outcomes alone.",
+      "key_insight": "Decomposing latent reasoning into a principal direction and an orthogonal subspace links reasoning geometry to core logical form and semantic transitions.",
+      "engineering_relevance": "A geometry-based auxiliary training objective can improve latent mathematical reasoning while retaining a small, fixed latent-state budget.",
       "method": [
-        "Use compact SVD to separate latent reasoning chains into a principal direction and an orthogonal subspace.",
-        "Align the latent chain with the language chain-of-thought’s principal direction.",
+        "Use compact singular value decomposition to separate principal and orthogonal reasoning components.",
+        "Align the latent chain’s principal direction with that of the language chain of thought.",
         "Uniformly expand the latent chain in the orthogonal subspace to counter intermediate-state convergence."
       ],
-      "evidence_signal": "The abstract reports 12.7%–35.5% average relative Pass@1 improvements over outcome-rewarding methods on difficult mathematical reasoning settings using Llama 3 and Qwen 3 models.",
-      "watch_item": "The abstract does not specify training overhead or whether gains generalize beyond the evaluated mathematical reasoning settings.",
+      "evidence_signal": "The abstract reports 12.7%–35.5% average relative Pass@1 improvements over outcome-rewarding methods on difficult mathematical reasoning settings using Llama 3 and Qwen 3.",
+      "watch_item": "The abstract does not specify benchmark details or training overhead, leaving generalization and implementation costs uncertain.",
       "hashtags": [
         "#LatentReasoning",
         "#MathematicalReasoning",
-        "#ChainOfThought",
-        "#RepresentationGeometry",
+        "#GeometricDecomposition",
+        "#KnowledgeDistillation",
         "#LLMTraining"
       ],
       "model": "gpt-6.1-sol",
@@ -372,7 +372,7 @@
       "paper_title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
       "paper_date": "2026-12-17",
       "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-19T17:27:40",
+      "generated_at": "2026-12-20T17:36:38",
       "generator": "openai"
     }
   },
@@ -403,23 +403,23 @@
         "url": "https://arxiv.org/pdf/2612.28684v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "FedLiMuon compresses momentum into low-rank factors to reduce optimizer-state memory and bidirectional communication in federated training.",
-      "engineering_relevance": "For an m×n parameter matrix, momentum communication scales as O((m+n)r̂) instead of O(mn), potentially easing client memory and network bottlenecks.",
+      "key_insight": "FedLiMuon uses low-rank momentum and bidirectional compression to reduce optimizer-state memory and communication in federated training.",
+      "engineering_relevance": "For an m×n parameter matrix, momentum communication drops from O(mn) to O((m+n)r̂), potentially easing bandwidth and memory bottlenecks.",
       "method": [
-        "Use low-rank representations for global and local momentum.",
-        "Compress momentum transfers in both uplink and downlink.",
-        "Add momentum-based variance reduction in FedLiMuon+ to accelerate convergence."
+        "Compress global and local momentum using target ranks r̂₁ and r̂₂, with r̂ = r̂₁ + r̂₂.",
+        "Compress momentum exchanges in both uplink and downlink directions.",
+        "Add momentum-based variance reduction in FedLiMuon⁺."
       ],
-      "evidence_signal": "The abstract reports convergence guarantees and pre-training experiments on CNNs, ViT, and NanoGPT, but gives no numerical performance comparisons.",
-      "watch_item": "The benefits depend on keeping momentum ranks small; rank selection and compression overhead need validation for each workload.",
+      "evidence_signal": "The abstract reports convergence guarantees and pre-training experiments on CNNs, ViT, and NanoGPT, but provides no numerical performance comparisons.",
+      "watch_item": "Practical gains depend on rank selection and compression overhead; the stated communication savings concern momentum, not necessarily all training traffic.",
       "hashtags": [
         "#FederatedLearning",
-        "#LowRankOptimization",
         "#MuonOptimizer",
-        "#CommunicationEfficiency",
-        "#MemoryEfficientAI"
+        "#LowRankCompression",
+        "#EfficientTraining",
+        "#NonconvexOptimization"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -427,7 +427,7 @@
       "paper_title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms",
       "paper_date": "2026-12-17",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-19T17:27:42",
+      "generated_at": "2026-12-20T17:36:40",
       "generator": "openai"
     }
   },
@@ -456,22 +456,22 @@
         "url": "https://arxiv.org/pdf/2612.28674v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "GNN-based priority-rule selection improves RCPSP schedules over using one fixed rule, but gains appear driven mainly by benchmark-set recognition rather than instance-specific structure.",
-      "engineering_relevance": "Learned rule selection can reduce project makespan, though simpler tabular models may offer nearly the same benefit.",
+      "key_insight": "GNN-based priority-rule selection improves project scheduling over the single best rule, but may rely more on benchmark identity than instance-specific structure.",
+      "engineering_relevance": "Learned rule selection can reduce makespan in resource-constrained project scheduling, though simpler tabular models offer nearly comparable performance.",
       "method": [
-        "Represent scheduling instances using precedence graphs and precomputed features.",
-        "Classify instances to select a priority rule, including variants with two cost-sensitive losses.",
-        "Evaluate 36 GNN configurations spanning three message-passing mechanisms and four portfolio sizes."
+        "Represent scheduling instances as precedence graphs with precomputed instance features.",
+        "Train GNN classifiers to select priority rules, including two cost-sensitive loss alternatives.",
+        "Compare 36 GNN configurations across three message-passing mechanisms and four portfolio sizes."
       ],
-      "evidence_signal": "Across twelve benchmark sets, every GNN configuration significantly reduced mean normalized makespan versus the single best rule, closing 15–33% of the gap to the virtual best solver depending on portfolio size.",
-      "watch_item": "Benchmark-set recognition may limit generalization to unfamiliar scheduling instances; GNNs only slightly outperform tabular baselines.",
+      "evidence_signal": "Across twelve benchmark sets, every GNN configuration significantly lowers mean normalized makespan versus the single best rule, closing 15–33% of the gap to the virtual best solver depending on portfolio size.",
+      "watch_item": "Validate on unseen instance distributions: benchmark recognition may limit generalization, and gains over tabular baselines are small.",
       "hashtags": [
-        "#AlgorithmSelection",
         "#GraphNeuralNetworks",
-        "#RCPSP",
+        "#AlgorithmSelection",
         "#ProjectScheduling",
+        "#RCPSP",
         "#OperationsResearch"
       ],
       "model": "gpt-6.1-sol",
@@ -480,7 +480,7 @@
       "paper_title": "Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem",
       "paper_date": "2026-12-17",
       "paper_category": "Geometry and Topology",
-      "generated_at": "2026-12-19T17:27:44",
+      "generated_at": "2026-12-20T17:36:42",
       "generator": "openai"
     }
   },
@@ -512,17 +512,17 @@
         "url": "https://arxiv.org/pdf/2612.28113v1"
       }
     ],
-    "score": 67,
+    "score": 62,
     "infographic": {
-      "key_insight": "Near-optimal online prediction needs only polylogarithmically many distinct experts, even when polynomially many switches are required.",
-      "engineering_relevance": "The results suggest ways to limit expert subscriptions and support privacy-preserving online decisions without substantially increasing regret.",
+      "key_insight": "Near-optimal online prediction needs only polylogarithmically many distinct expert subscriptions, even though it requires polynomially many switches.",
+      "engineering_relevance": "The results suggest ways to limit distinct expert access and support privacy-preserving online decisions without substantially increasing regret.",
       "method": [
-        "Observe all experts’ losses while choosing only among subscribed experts.",
-        "Achieve Õ(√T) regret against oblivious adversaries using polylogarithmically many subscriptions.",
-        "Extend the approach to ε-differentially private prediction and fixed-dimensional online convex optimization with expected regret Õ(√T + 1/ε)."
+        "Construct an efficient algorithm with polylogarithmically many subscriptions and Õ(√T) regret against oblivious adversaries.",
+        "Prove that Ω(log N) subscriptions are necessary even for sublinear regret.",
+        "Obtain ε-differentially private prediction with expected regret Õ(√T + 1/ε), extending the rate to online convex optimization in fixed dimension."
       ],
-      "evidence_signal": "The abstract reports theoretical guarantees and lower bounds, including Ω(log N) necessary subscriptions for sublinear regret, but no empirical benchmarks.",
-      "watch_item": "The guarantees assume oblivious adversaries and full observation of expert performance; few subscriptions do not imply low monitoring cost.",
+      "evidence_signal": "The abstract reports theoretical regret guarantees and matching privacy lower bounds up to polylogarithmic factors, rather than empirical benchmarks.",
+      "watch_item": "The learner still observes every expert’s performance; fewer subscriptions do not eliminate full-information monitoring costs.",
       "hashtags": [
         "#OnlineLearning",
         "#ExpertAdvice",
@@ -536,7 +536,7 @@
       "paper_title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
       "paper_date": "2026-12-17",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-19T17:27:46",
+      "generated_at": "2026-12-20T17:36:44",
       "generator": "openai"
     }
   },
@@ -566,23 +566,23 @@
         "url": "https://arxiv.org/pdf/2612.25630v1"
       }
     ],
-    "score": 67,
+    "score": 62,
     "infographic": {
-      "key_insight": "AgenticGlobalizer uses LLM agents to recover high-level combinatorial structure from linear MIP models and produce reusable, formally justified reformulation rules.",
-      "engineering_relevance": "The approach can expose global constraints, symmetry breaking, and presolve reductions that help CP and MIP solvers tackle difficult optimization models.",
+      "key_insight": "AgenticGlobalizer uses LLM agents to recover high-level combinatorial structure from linear MIP models and generate reusable, formally verified reformulation rules.",
+      "engineering_relevance": "The approach can improve optimization performance by translating MPS models into MiniZinc with global constraints, symmetry breaking, and presolve reductions.",
       "method": [
-        "Agents inspect MPS model files and solver logs to develop deterministic MPS-to-MiniZinc rules.",
-        "Each rule is expressed as a mathematical transformation with soundness proved in Lean; execution requires no further LLM calls.",
-        "Solutions are checked against the original model using exact rational arithmetic and MIPLIB tolerances."
+        "Agents inspect the original MPS model and solver logs to develop deterministic transformation rules.",
+        "Each rule is expressed mathematically, with its soundness proved in Lean, and runs without further LLM calls.",
+        "Reformulated models are solved with CP and MIP solvers; solutions are checked against the original model using exact rational arithmetic."
       ],
-      "evidence_signal": "On MIPLIB 2017 open problems, the paper reports 24 problems closed, improved best known solutions for 8 remaining problems, and improved best known lower bounds for 81.",
-      "watch_item": "Tolerance-based validation is not the same as exact feasibility: the abstract reports zero constraint violation for more than half, not all, of the solutions.",
+      "evidence_signal": "On MIPLIB 2017 open problems, the approach closed 24 problems and improved best known solutions on 8 and lower bounds on 81 remaining open problems.",
+      "watch_item": "Exact-rational checking found all solutions within MIPLIB tolerances, but only more than half had zero constraint violation.",
       "hashtags": [
-        "#CombinatorialOptimization",
-        "#ConstraintProgramming",
+        "#AgenticAI",
         "#MixedIntegerProgramming",
-        "#LLMAgents",
-        "#FormalVerification"
+        "#ConstraintProgramming",
+        "#FormalVerification",
+        "#Optimization"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -590,7 +590,7 @@
       "paper_title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
       "paper_date": "2026-12-15",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-19T17:27:47",
+      "generated_at": "2026-12-20T17:36:46",
       "generator": "openai"
     }
   },
@@ -619,17 +619,17 @@
         "url": "https://arxiv.org/pdf/2612.26486v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "BEERS solves optimistic continuous LP–LP bilevel problems using complementarity-based branch-and-bound without requiring user-supplied big-M constants.",
-      "engineering_relevance": "Its open-source, extensible design supports experimentation with hierarchical optimization models, branching rules, primal heuristics, and LP solvers.",
+      "key_insight": "BEERS solves optimistic continuous LP–LP bilevel optimization using complementarity-based branch-and-bound without user-supplied big-M constants.",
+      "engineering_relevance": "Its open-source, extensible framework supports hierarchical optimization research with customizable branching rules, primal heuristics, and LP solvers.",
       "method": [
-        "Enforce follower KKT conditions directly through complementarity-based branching.",
-        "Combine bilevel-tailored presolve, a penalty alternating direction heuristic, and root-node strong-duality inequalities.",
-        "Build on HiGHS with interfaces for custom solver components."
+        "Directly enforce follower KKT conditions through complementarity-based branching.",
+        "Combine bilevel-tailored presolve with a penalty alternating direction heuristic.",
+        "Strengthen the root relaxation with valid inequalities derived from lower-level strong duality."
       ],
-      "evidence_signal": "On 2,654 continuous BOBILib variants with a one-hour limit, BEERS solved 2,222 instances to optimality versus 1,573 for a Gurobi SOS1 reformulation.",
-      "watch_item": "The reported advantage is benchmark-specific; performance on other bilevel problem classes is not established by this evaluation.",
+      "evidence_signal": "On 2,654 continuous BOBILib-derived instances with a one-hour limit, BEERS solved 2,222 to optimality versus 1,573 for a Gurobi SOS1 reformulation.",
+      "watch_item": "The reported benchmark covers continuous optimistic LP–LP problems; performance should not be generalized to integer or nonlinear bilevel models.",
       "hashtags": [
         "#BilevelOptimization",
         "#LinearProgramming",
@@ -643,7 +643,7 @@
       "paper_title": "BEERS: A Bilevel Exact and Extensible Research Solver",
       "paper_date": "2026-12-16",
       "paper_category": "Optimization and PDEs",
-      "generated_at": "2026-12-19T17:27:49",
+      "generated_at": "2026-12-20T17:36:47",
       "generator": "openai"
     }
   },
@@ -674,23 +674,23 @@
         "url": "https://arxiv.org/pdf/2612.26859v1"
       }
     ],
-    "score": 64,
+    "score": 59,
     "infographic": {
-      "key_insight": "The Gadget Game translates mathematical statements into accessible puzzles for studying multi-step reasoning in humans and potentially AI systems.",
-      "engineering_relevance": "The framework could support controlled studies of planning, intermediate-goal selection, and persistence without requiring advanced mathematical training.",
+      "key_insight": "The Gadget Game turns mathematical reasoning into accessible puzzles for studying how people and machines plan, explore, and revise multi-step solutions.",
+      "engineering_relevance": "The framework offers a potential environment for evaluating AI reasoning strategies and collecting human problem-solving behavior without requiring advanced mathematical knowledge.",
       "method": [
-        "Encode any semigroup word-problem instance as a game level to establish theoretical expressiveness.",
-        "Manually translate mathematical statements into playable puzzles.",
-        "Observe reasoning strategies through a think-aloud study."
+        "Introduce a game framework for controlled studies of mathematical reasoning.",
+        "Show that any semigroup word-problem instance can be encoded as a game level.",
+        "Manually translate mathematical statements into puzzles and observe think-aloud play."
       ],
-      "evidence_signal": "The abstract reports initial qualitative observations from two experienced mathematics students, not a large-scale evaluation or AI benchmark.",
-      "watch_item": "Broad accessibility and usefulness for evaluating AI reasoning remain unvalidated by the small, mathematically experienced sample.",
+      "evidence_signal": "Initial behavioral evidence comes from a think-aloud study with two experienced mathematics students, rather than a large-scale evaluation.",
+      "watch_item": "Broader accessibility and usefulness for AI evaluation remain to be established beyond manually designed levels and the small expert-participant study.",
       "hashtags": [
         "#MathematicalReasoning",
+        "#GadgetGame",
         "#TheoremProving",
         "#CognitiveScience",
-        "#HumanAI",
-        "#GadgetGame"
+        "#AIResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -698,7 +698,7 @@
       "paper_title": "Studying Mathematical Reasoning through the Gadget Game",
       "paper_date": "2026-12-16",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-19T17:27:51",
+      "generated_at": "2026-12-20T17:36:49",
       "generator": "openai"
     }
   },
@@ -728,23 +728,23 @@
         "url": "https://arxiv.org/pdf/2612.25922v1"
       }
     ],
-    "score": 64,
+    "score": 59,
     "infographic": {
-      "key_insight": "AFTD continuously turns research questions into Lean 4 statements and proofs, using proof-assistant verdicts rather than model self-reports to govern progress.",
-      "engineering_relevance": "The architecture illustrates how deterministic verification can gate AI-generated artifacts, campaign progress, and updates to an autonomous prover.",
+      "key_insight": "AFTD continuously turns research questions into Lean 4 statements and machine-checked proofs, using Lean—not model self-reports—to judge proof success.",
+      "engineering_relevance": "The architecture illustrates how deterministic checks and proof-assistant feedback can govern autonomous research workflows and changes to the prover.",
       "method": [
-        "Read papers, extract open problems, and formulate new questions in Lean 4.",
-        "Combine continuously running low-cost models with two frontier coding agents and deterministic orchestration.",
-        "Publish Lean-accepted results with source for rebuilding and contesting."
+        "Read papers, extract open problems, and propose new questions.",
+        "Formalize statements in Lean 4 and coordinate low-cost models with two frontier coding agents.",
+        "Use Lean checks to gate proof acceptance, campaign progress, and prover changes; publish rebuildable results."
       ],
-      "evidence_signal": "The abstract reports 10,754 Lean-accepted theorems and 117 resolved open problems; campaign success changed from 0/15 to 14/25 after introducing Lean-based assessment and general-statement goals.",
-      "watch_item": "Lean verifies formal proofs, not fidelity to source claims or research significance; independent blind expert evaluation remains absent.",
+      "evidence_signal": "The abstract reports 10,754 Lean-accepted theorems and campaign success rising from 0/15 under agent self-assessment to 14/25 after introducing Lean-based assessment and general-statement goals.",
+      "watch_item": "Lean acceptance verifies proofs of formal statements, not fidelity to source claims or research significance; the reported results lack blind evaluation by field experts.",
       "hashtags": [
-        "#AutomatedTheoremProving",
+        "#AutoFormalization",
         "#Lean4",
-        "#FormalVerification",
+        "#TheoremProving",
         "#AIAgents",
-        "#AutoFormalization"
+        "#VerifiedResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -752,7 +752,7 @@
       "paper_title": "AFTD: An Open Programme for Auto-Formalizing Theoretical Domains",
       "paper_date": "2026-12-16",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-19T17:27:53",
+      "generated_at": "2026-12-20T17:36:51",
       "generator": "openai"
     }
   },
@@ -781,22 +781,22 @@
         "url": "https://arxiv.org/pdf/2612.28969v1"
       }
     ],
-    "score": 62,
+    "score": 57,
     "infographic": {
-      "key_insight": "A low-dimensional concave neural-network parametrization makes globally convergent optimization tractable for a reduced electrical impedance tomography reconstruction problem.",
-      "engineering_relevance": "The approach offers EIT reconstruction with certified optimization-error bounds for the reduced problem.",
+      "key_insight": "A concave autoencoder reduces EIT reconstruction to a lower-dimensional optimization problem with global convergence and certified optimization-error bounds.",
+      "engineering_relevance": "The approach offers a way to reconstruct conductivity from electrical measurements while quantifying optimization uncertainty in the reduced model.",
       "method": [
-        "Reformulate finite-dimensional EIT reconstruction as concave minimization over a convex set.",
-        "Reduce dimensionality using a concave neural network and solve with polyhedral outer approximation.",
-        "Certify optimization error with upper and lower objective bounds."
+        "Formulate finite-dimensional EIT reconstruction as concave minimization over a convex feasible set.",
+        "Reduce dimension using a concave neural-network parametrization, then apply polyhedral outer approximation.",
+        "Certify reduced-objective error with upper and lower bounds; relax the semidefinite constraint for noisy data."
       ],
-      "evidence_signal": "Tests on synthetic low-resolution lung phantoms showed good reconstructions with exact data; a noise-calibrated semidefinite-constraint relaxation improved noisy-data results.",
-      "watch_item": "Global convergence applies to the reduced optimization problem, not necessarily accurate full-resolution recovery, and outer approximation remains computationally expensive.",
+      "evidence_signal": "Tests on synthetic low-resolution lung phantoms produced good reconstructions with exact data, while noise-calibrated constraint relaxation improved results with noisy data.",
+      "watch_item": "Outer approximation remains computationally expensive, and reduced-model optimization certificates do not establish full-resolution reconstruction accuracy.",
       "hashtags": [
         "#ElectricalImpedanceTomography",
         "#InverseProblems",
         "#GlobalOptimization",
-        "#ConcaveNeuralNetworks",
+        "#ConcaveAutoencoder",
         "#ScientificMachineLearning"
       ],
       "model": "gpt-6.1-sol",
@@ -805,7 +805,7 @@
       "paper_title": "A globally convergent EIT reconstruction algorithm based on low-dimensional concave autoencoder parametrization",
       "paper_date": "2026-12-17",
       "paper_category": "Geometry and Topology",
-      "generated_at": "2026-12-19T17:27:54",
+      "generated_at": "2026-12-20T17:36:53",
       "generator": "openai"
     }
   },
@@ -834,23 +834,23 @@
         "url": "https://arxiv.org/pdf/2612.28878v1"
       }
     ],
-    "score": 62,
+    "score": 57,
     "infographic": {
-      "key_insight": "Strong mathematical problem-solving accuracy in small language models does not necessarily translate into pedagogically appropriate explanations of students’ misconceptions.",
-      "engineering_relevance": "Resource-efficient educational AI should be evaluated for diagnostic explanation quality, not just answer accuracy, and integrated with educator verification.",
+      "key_insight": "Small language models can solve mathematics problems accurately, but this does not guarantee pedagogically appropriate explanations of student misconceptions.",
+      "engineering_relevance": "Resource-efficient educational AI should be evaluated for diagnostic explanation quality, not just answer accuracy, and deployed with educator verification.",
       "method": [
         "Applied parameter-efficient fine-tuning to three small language models.",
-        "Evaluated mathematical problem-solving accuracy on 1,319 problems.",
-        "Conducted blinded educator assessment of explanations for 29 incorrect-answer cases."
+        "Evaluated mathematical problem-solving accuracy.",
+        "Used blinded educator assessments to evaluate misconception explanations."
       ],
-      "evidence_signal": "Accuracy reached 92.19%, but evaluations by 30 mathematics educators favored Llama’s misconception explanations despite its lower problem-solving accuracy; all three models scored significantly below reference explanations.",
-      "watch_item": "The misconception evaluation covered only 29 cases, and model-generated explanations require educator verification before instructional use.",
+      "evidence_signal": "Across 1,319 problems, accuracy reached 92.19%; 30 mathematics educators evaluated explanations for 29 incorrect-answer cases, with Llama receiving the highest acceptance despite lower problem-solving accuracy.",
+      "watch_item": "All three models performed significantly below reference misconception explanations, so their feedback requires educator review.",
       "hashtags": [
         "#SmallLanguageModels",
         "#MathematicsEducation",
-        "#MisconceptionDiagnosis",
-        "#ParameterEfficientFineTuning",
-        "#HumanInTheLoop"
+        "#MathematicalReasoning",
+        "#EducationalAI",
+        "#ParameterEfficientFineTuning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -858,7 +858,7 @@
       "paper_title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
       "paper_date": "2026-12-17",
       "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-19T17:27:56",
+      "generated_at": "2026-12-20T17:36:55",
       "generator": "openai"
     }
   },
@@ -889,23 +889,23 @@
         "url": "https://arxiv.org/pdf/2612.25480v1"
       }
     ],
-    "score": 62,
+    "score": 57,
     "infographic": {
-      "key_insight": "Dovetail uses LLMs to construct compositional hardware proofs while a mechanically checked proof graph guards against unsound reasoning.",
-      "engineering_relevance": "It helps scale formal verification of large out-of-order processors without trusting LLM-generated lemmas.",
+      "key_insight": "Dovetail uses LLM-guided proof search and mechanically checked proof graphs to automate sound compositional verification of large out-of-order cores.",
+      "engineering_relevance": "It helps scale hardware correctness proofs beyond monolithic model checking without trusting LLM-generated reasoning.",
       "method": [
         "Represent lemmas and assume-guarantee dependencies in a proof graph checked by a small trusted computing base.",
         "Support multi-cycle invariants and sound reasoning about circular dependencies.",
-        "Guide incremental LLM proof search with frequent model-checking feedback and a CEGAR-inspired agent harness."
+        "Guide LLM agents with frequent model-checking feedback and CEGAR-inspired search."
       ],
-      "evidence_signal": "On MegaBOOM, with 1.3 million state bits, Dovetail certified 10 of 25 selected assertions and refuted 1 with a 2,048-cycle concrete counterexample; monolithic IC3 proved 4.",
-      "watch_item": "The evaluation covers selected assertions on one core, and 14 of 25 assertions remained unresolved.",
+      "evidence_signal": "On MegaBOOM's 1.3 million state bits, Dovetail proved and certified 10 of 25 selected assertions and refuted 1 with a 2,048-cycle concrete counterexample; monolithic IC3 proved 4.",
+      "watch_item": "Results cover selected assertions on one core, not full-core correctness; 14 of the 25 assertions were neither proved nor refuted.",
       "hashtags": [
         "#FormalVerification",
         "#TheoremProving",
         "#LLM",
         "#HardwareVerification",
-        "#AssumeGuarantee"
+        "#RISCV"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -913,7 +913,7 @@
       "paper_title": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
       "paper_date": "2026-12-15",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-19T17:27:58",
+      "generated_at": "2026-12-20T17:36:56",
       "generator": "openai"
     }
   },
@@ -942,23 +942,23 @@
         "url": "https://arxiv.org/pdf/2612.28357v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "COBIR improves the accuracy–cost trade-off by adaptively choosing whether a stronger model should replace a weak model’s reasoning step or guide its revision.",
-      "engineering_relevance": "A lightweight hidden-state router enables selective strong-model assistance while preserving useful weak-model reasoning.",
+      "key_insight": "COBIR improves reasoning accuracy and cost efficiency by adaptively choosing whether a stronger model should replace a weak model’s step or guide its revision.",
+      "engineering_relevance": "A lightweight hidden-state router enables selective strong-model assistance, offering a practical accuracy–cost trade-off for multi-model reasoning pipelines.",
       "method": [
-        "Choose between Takeover (step replacement) and Guidance (targeted feedback for revision).",
-        "Construct paired counterfactual intervention trajectories for trajectory-level supervision.",
-        "Train with backward-recurrence targets to allocate a limited Guidance budget across routing points."
+        "Choose between Takeover, which regenerates a step, and Guidance, which gives targeted revision feedback.",
+        "Construct paired counterfactual intervention trajectories to supervise routing decisions.",
+        "Train with backward-recurrence targets to allocate a limited Guidance budget across current and future route points."
       ],
-      "evidence_signal": "Across five math benchmarks, COBIR with Qwen2.5-7B-Instruct reports gains of 5.00 percentage points in average accuracy and 0.215 in average ΔIBC over the strongest baseline for each metric; with Qwen3-4B-Instruct, it achieves the lowest mean latency at 10.10 seconds per problem.",
-      "watch_item": "Deployment requires hidden-state access and counterfactual training trajectories; generalization beyond the evaluated math benchmarks remains unestablished.",
+      "evidence_signal": "Across five math benchmarks, Qwen2.5-7B-Instruct-based COBIR reports average gains of 5.00 percentage points in accuracy and 0.215 in ΔIBC over the strongest baseline for each metric; the Qwen3-4B-Instruct configuration achieves the lowest mean latency at 10.10 seconds per problem.",
+      "watch_item": "Deployment requires hidden-state access and counterfactual training trajectories; generalization beyond the evaluated models and math benchmarks remains unestablished.",
       "hashtags": [
-        "#LLMRouting",
         "#MathematicalReasoning",
-        "#CostEfficientAI",
-        "#CollaborativeReasoning",
-        "#AdaptiveInference"
+        "#ModelRouting",
+        "#CollaborativeAI",
+        "#EfficientInference",
+        "#COBIR"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -966,7 +966,7 @@
       "paper_title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
       "paper_date": "2026-12-17",
       "paper_category": "Mathematical Reasoning",
-      "generated_at": "2026-12-19T17:28:00",
+      "generated_at": "2026-12-20T17:36:58",
       "generator": "openai"
     }
   },
@@ -995,23 +995,23 @@
         "url": "https://arxiv.org/pdf/2612.27559v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "Default TRPO and tuned PPO completed all evaluation runs without monitored safety aborts, while tuned PPO achieved lower tracking error without a statistically significant advantage.",
-      "engineering_relevance": "Simulation-trained reinforcement learning with runtime monitoring offers a promising approach to space-robot path tracking, but does not establish operational readiness or closed-loop safety.",
+      "key_insight": "Default TRPO and tuned PPO completed all evaluated runs without monitored safety aborts; tuned PPO achieved lower mean tracking error, but the difference was not statistically significant.",
+      "engineering_relevance": "Simulation-trained reinforcement learning with runtime monitoring shows promise for Cartesian path tracking despite the coupled base motion of free-floating space robots.",
       "method": [
         "Benchmark six deep reinforcement learning algorithms in a physics-based Simulink/Simscape environment.",
-        "Train each configuration with ten seeds; assess success rates separately from successful-run performance.",
-        "Monitor collisions and joint limits, formally check torque saturation, and test selected perturbations."
+        "Train each configuration with ten seeds and evaluate completion rates separately from successful-run tracking performance.",
+        "Monitor collisions and joint limits, formally check torque saturation, and test selected disturbances and parameter changes."
       ],
-      "evidence_signal": "Tuned PPO achieved mean squared tracking error of 0.0041 versus TRPO’s 0.0145; both completed all runs under the tested disturbances and model changes.",
-      "watch_item": "Results are simulation-only, and runtime monitors for selected properties are not a formal proof of closed-loop safety.",
+      "evidence_signal": "Tuned PPO achieved mean squared tracking error of 0.0041 versus TRPO’s 0.0145, and both completed all runs under the reported robustness tests.",
+      "watch_item": "Controlled simulation results and selected runtime monitors neither establish operational readiness nor formally prove closed-loop safety.",
       "hashtags": [
         "#DeepReinforcementLearning",
         "#SpaceRobotics",
-        "#RuntimeMonitoring",
         "#CartesianPathTracking",
-        "#SimulationBenchmarking"
+        "#RuntimeMonitoring",
+        "#SimulationBenchmark"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1019,7 +1019,7 @@
       "paper_title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
       "paper_date": "2026-12-16",
       "paper_category": "Theorem Proving",
-      "generated_at": "2026-12-19T17:28:01",
+      "generated_at": "2026-12-20T17:37:00",
       "generator": "openai"
     }
   },
@@ -1049,23 +1049,23 @@
         "url": "https://arxiv.org/pdf/2612.27491v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "The paper establishes whole-sequence convergence for randomized nonconvex block optimization without requiring every block to be updated within bounded sweep windows.",
-      "engineering_relevance": "Sweep-free scheduling can preserve cached computations, avoid unnecessary updates to converged blocks, and support flexible parallel subset updates in matrix and tensor factorization.",
+      "key_insight": "The paper establishes whole-sequence convergence for randomized nonconvex block optimization without mandatory sweeps, under stated decrease, residual-selection, and regularity conditions.",
+      "engineering_relevance": "Sweep-free scheduling can support cache-reusing update bursts and flexible parallel subsets without repeatedly updating already-converged blocks.",
       "method": [
-        "Combine selected-block decrease with residual-dependent block-selection conditions.",
+        "Replace bounded sweep windows with a condition linking persistent block residuals to repeated selection.",
         "Apply the Kurdyka–Łojasiewicz inequality at a virtual full proximal point to establish almost-sure finite trajectory length.",
-        "Use conditional Borel–Cantelli arguments and an augmented potential to handle randomized schedules and memory-based estimators."
+        "Use conditional Borel–Cantelli arguments and an augmented potential to handle random scheduling and memory-based estimators."
       ],
       "evidence_signal": "Across 1,920 paired runs of 16 methods on four ℓ₀-sparse nonnegative matrix and tensor benchmarks, sweep-free schedules achieved the lowest mean objectives on every dataset.",
-      "watch_item": "The guarantees depend on technical decrease, sampling, and regularity assumptions; lower objectives alone do not establish wall-clock speedups.",
+      "watch_item": "The guarantees are conditional, not universal: implementations must satisfy the relevant decrease, selection, regularity, and stochastic-estimator assumptions.",
       "hashtags": [
         "#NonconvexOptimization",
         "#RandomizedAlgorithms",
         "#BlockCoordinateMethods",
         "#ParallelComputing",
-        "#TensorFactorization"
+        "#MatrixAndTensorFactorization"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1073,7 +1073,7 @@
       "paper_title": "Randomized Block and Parallel Proximal Linearization without Mandatory Sweeps",
       "paper_date": "2026-12-16",
       "paper_category": "Number Theory and Algebra",
-      "generated_at": "2026-12-19T17:28:03",
+      "generated_at": "2026-12-20T17:37:02",
       "generator": "openai"
     }
   }
