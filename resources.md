@@ -1,164 +1,164 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-21
+Generated: 2026-12-22
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
-## 1. Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers
+## 1. EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations
 
-- Date: 2026-12-18
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.30878v1
-- PDF: https://arxiv.org/pdf/2612.30878v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-residual_correction_training_for_finite_basis_physics_informed_neural_networks_rc_fbpinns_infographic.json
-
-## 2. Topology of spatiotemporal trajectories
-
-- Date: 2026-12-18
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.31211v1
-- PDF: https://arxiv.org/pdf/2612.31211v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-topology_of_spatiotemporal_trajectories_infographic.json
-
-## 3. CREAM: A Smoothed Augmented Lagrangian Method for Stochastic Nonconvex Optimization with Robust Constraints
-
-- Date: 2026-12-18
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.30213v1
-- PDF: https://arxiv.org/pdf/2612.30213v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-cream_a_smoothed_augmented_lagrangian_method_for_stochastic_nonconvex_optimization_with_ro_infographic.json
-
-## 4. VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization
-
-- Date: 2026-12-17
-- Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2612.28305v1
-- PDF: https://arxiv.org/pdf/2612.28305v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-vdra_value_dispersion_guided_rollout_allocation_for_segment_level_policy_optimization_infographic.json
-
-## 5. A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs
-
-- Date: 2026-12-18
-- Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2612.30827v1
-- PDF: https://arxiv.org/pdf/2612.30827v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-a_wrong_turn_in_addition_generation_routing_and_correction_of_arithmetic_errors_in_llms_infographic.json
-
-## 6. Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization
-
-- Date: 2026-12-18
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.30959v1
-- PDF: https://arxiv.org/pdf/2612.30959v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-conformal_preference_weighting_for_label_noise_robust_direct_preference_optimization_infographic.json
-
-## 7. An operator iteration method based on neural networks for solving elliptic problems to machine precision
-
-- Date: 2026-12-18
+- Date: 2026-12-20
 - Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2612.30840v1
-- PDF: https://arxiv.org/pdf/2612.30840v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-an_operator_iteration_method_based_on_neural_networks_for_solving_elliptic_problems_to_mac_infographic.json
+- arXiv: https://arxiv.org/abs/2612.33358v1
+- PDF: https://arxiv.org/pdf/2612.33358v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-20-arxiv-equip_towards_a_diffusion_foundation_model_for_pdes_under_partial_observations_infographic.json
 
-## 8. Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization
+## 2. DeepVisualMath: Comprehensive Evaluation of Visual Mathematical Reasoning in Large Multimodal Models
 
-- Date: 2026-12-17
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.28041v1
-- PDF: https://arxiv.org/pdf/2612.28041v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-don_t_put_all_your_trust_in_one_bucket_support_preserving_llm_guided_restarts_for_high_dim_infographic.json
-
-## 9. A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach
-
-- Date: 2026-12-18
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.31324v1
-- PDF: https://arxiv.org/pdf/2612.31324v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-a_multi_compartment_pickup_and_delivery_problem_parallel_and_reinforcement_learning_guided_infographic.json
-
-## 10. Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets
-
-- Date: 2026-12-17
+- Date: 2026-12-20
 - Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.29781v1
-- PDF: https://arxiv.org/pdf/2612.29781v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-amnesic_orchestration_multi_model_agentic_mathematical_discovery_on_small_token_budgets_infographic.json
+- arXiv: https://arxiv.org/abs/2612.33417v1
+- PDF: https://arxiv.org/pdf/2612.33417v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-20-arxiv-deepvisualmath_comprehensive_evaluation_of_visual_mathematical_reasoning_in_large_multimod_infographic.json
 
-## 11. Delta Steering: Can RLVR Math Reasoning Transfer Across Models?
+## 3. MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis
 
-- Date: 2026-12-17
+- Date: 2026-12-19
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.32345v1
+- PDF: https://arxiv.org/pdf/2612.32345v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-19-arxiv-musea_towards_sample_efficient_recursive_self_improvement_in_algorithm_synthesis_infographic.json
+
+## 4. Could a large language model have reached the podium of the International Timetabling Competition 2021? Short answer: almost
+
+- Date: 2026-12-21
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.33763v1
+- PDF: https://arxiv.org/pdf/2612.33763v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-could_a_large_language_model_have_reached_the_podium_of_the_international_timetabling_comp_infographic.json
+
+## 5. Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems
+
+- Date: 2026-12-21
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.33764v1
+- PDF: https://arxiv.org/pdf/2612.33764v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-design_space_analysis_of_plug_and_play_diffusion_for_pde_constrained_inverse_problems_infographic.json
+
+## 6. Beyond Correctness: Measuring Reasoning Diversity in Large Language Models
+
+- Date: 2026-12-20
 - Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2612.29747v1
-- PDF: https://arxiv.org/pdf/2612.29747v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-delta_steering_can_rlvr_math_reasoning_transfer_across_models_infographic.json
+- arXiv: https://arxiv.org/abs/2612.33618v1
+- PDF: https://arxiv.org/pdf/2612.33618v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-20-arxiv-beyond_correctness_measuring_reasoning_diversity_in_large_language_models_infographic.json
 
-## 12. A survey of AMLs in stochastic programming
+## 7. Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference
 
-- Date: 2026-12-17
+- Date: 2026-12-21
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.35431v1
+- PDF: https://arxiv.org/pdf/2612.35431v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-simultaneous_estimation_and_uncertainty_quantification_for_physics_constrained_machine_lea_infographic.json
+
+## 8. A Comparative Review of Strategic Oscillation (SO) and Tabu Search (TS)-Based Methods with Adaptive Large Neighborhood Search (ALNS)
+
+- Date: 2026-12-21
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.34414v1
+- PDF: https://arxiv.org/pdf/2612.34414v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-a_comparative_review_of_strategic_oscillation_so_and_tabu_search_ts_based_methods_with_ada_infographic.json
+
+## 9. Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence
+
+- Date: 2026-12-21
 - Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2612.28591v1
-- PDF: https://arxiv.org/pdf/2612.28591v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-a_survey_of_amls_in_stochastic_programming_infographic.json
+- arXiv: https://arxiv.org/abs/2612.35305v1
+- PDF: https://arxiv.org/pdf/2612.35305v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-neural_subdomain_solvers_for_schwarz_methods_a_study_of_generalization_and_convergence_infographic.json
 
-## 13. Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs
+## 10. Three Decades of the Nonlinear ISS Small-Gain Theorem: Theory, Methodologies and Applications
 
-- Date: 2026-12-18
+- Date: 2026-12-21
 - Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.30879v1
-- PDF: https://arxiv.org/pdf/2612.30879v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-machine_checked_polynomial_formal_verification_tighter_adder_bounds_with_ai_written_lean_p_infographic.json
+- arXiv: https://arxiv.org/abs/2612.33852v1
+- PDF: https://arxiv.org/pdf/2612.33852v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-three_decades_of_the_nonlinear_iss_small_gain_theorem_theory_methodologies_and_application_infographic.json
 
-## 14. From Lyapunov Analysis to Algorithm Design in two-sided PL Minimax Optimization
+## 11. Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs
 
-- Date: 2026-12-17
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.29762v1
-- PDF: https://arxiv.org/pdf/2612.29762v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-from_lyapunov_analysis_to_algorithm_design_in_two_sided_pl_minimax_optimization_infographic.json
-
-## 15. APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR
-
-- Date: 2026-12-17
+- Date: 2026-12-21
 - Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.28864v1
-- PDF: https://arxiv.org/pdf/2612.28864v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-apex_accuracy_projection_from_verifier_labeled_experience_for_offline_rlvr_infographic.json
+- arXiv: https://arxiv.org/abs/2612.33829v1
+- PDF: https://arxiv.org/pdf/2612.33829v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-linear_attention_is_not_all_you_need_rethinking_field_memory_for_stochastic_pdes_infographic.json
 
-## 16. Geometric Decomposition of Reasoning Logic in Latent Spaces
+## 12. Formal Theorem Proving with Lean World Models
 
-- Date: 2026-12-17
+- Date: 2026-12-21
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.34760v1
+- PDF: https://arxiv.org/pdf/2612.34760v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-formal_theorem_proving_with_lean_world_models_infographic.json
+
+## 13. Adaptive Variance-Reduced Stochastic Gradient Descent Ascent Algorithm for nonconvex-PL Minimax Optimization
+
+- Date: 2026-12-21
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.34249v1
+- PDF: https://arxiv.org/pdf/2612.34249v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-adaptive_variance_reduced_stochastic_gradient_descent_ascent_algorithm_for_nonconvex_pl_mi_infographic.json
+
+## 14. Max-Structured Nonsmooth Nonconvex Semi-Infinite Optimization
+
+- Date: 2026-12-21
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.33808v1
+- PDF: https://arxiv.org/pdf/2612.33808v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-max_structured_nonsmooth_nonconvex_semi_infinite_optimization_infographic.json
+
+## 15. Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective
+
+- Date: 2026-12-21
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.35045v1
+- PDF: https://arxiv.org/pdf/2612.35045v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-modern_optimizers_as_noise_shaping_mechanisms_a_stochastic_differential_equation_perspecti_infographic.json
+
+## 16. Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+
+- Date: 2026-12-21
 - Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2612.28819v2
-- PDF: https://arxiv.org/pdf/2612.28819v2
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-geometric_decomposition_of_reasoning_logic_in_latent_spaces_infographic.json
+- arXiv: https://arxiv.org/abs/2612.35406v1
+- PDF: https://arxiv.org/pdf/2612.35406v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-judging_the_thinking_pattern_enables_self_distillation_on_hard_reasoning_tasks_infographic.json
 
-## 17. FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms
+## 17. Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models
 
-- Date: 2026-12-17
+- Date: 2026-12-21
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.35007v1
+- PDF: https://arxiv.org/pdf/2612.35007v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-flexible_reveal_orders_for_reinforcement_learning_of_masked_diffusion_language_models_infographic.json
+
+## 18. Beyond solution scores: formally verified mathematics from records of unsuccessful AI searches
+
+- Date: 2026-12-21
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.35106v1
+- PDF: https://arxiv.org/pdf/2612.35106v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-beyond_solution_scores_formally_verified_mathematics_from_records_of_unsuccessful_ai_searc_infographic.json
+
+## 19. Global Convergence of EM for Univariate Gaussian Mixtures with Free Weights
+
+- Date: 2026-12-21
 - Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.28684v1
-- PDF: https://arxiv.org/pdf/2612.28684v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-fedlimuon_memory_efficient_and_communication_efficient_federated_muon_algorithms_infographic.json
+- arXiv: https://arxiv.org/abs/2612.34252v1
+- PDF: https://arxiv.org/pdf/2612.34252v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-global_convergence_of_em_for_univariate_gaussian_mixtures_with_free_weights_infographic.json
 
-## 18. A Bias-Variance Perspective on Diffusion Models and Flow Matching
+## 20. From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory
 
-- Date: 2026-12-18
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.30701v1
-- PDF: https://arxiv.org/pdf/2612.30701v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-18-arxiv-a_bias_variance_perspective_on_diffusion_models_and_flow_matching_infographic.json
-
-## 19. Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem
-
-- Date: 2026-12-17
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.28674v1
-- PDF: https://arxiv.org/pdf/2612.28674v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-algorithm_selection_with_graph_neural_networks_for_the_resource_constrained_project_schedu_infographic.json
-
-## 20. Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes
-
-- Date: 2026-12-17
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.29361v1
-- PDF: https://arxiv.org/pdf/2612.29361v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-17-arxiv-verifying_invariance_of_relu_neural_network_control_systems_via_constrained_zonotopes_infographic.json
+- Date: 2026-12-21
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.35042v1
+- PDF: https://arxiv.org/pdf/2612.35042v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-21-arxiv-from_reduction_free_to_algorithmic_normalisation_in_dependent_type_theory_infographic.json
