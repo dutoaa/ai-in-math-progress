@@ -1,19 +1,19 @@
 {
-  "key_insight": "Sparse on-policy distillation works because learning signals concentrate in a few tokens: the top 5% by gradient norm account for over 90% of the net projection on average.",
-  "engineering_relevance": "NormProxy selects informative tokens without per-token backpropagation, using just 1% of tokens per batch while rivaling full-supervision final performance.",
+  "key_insight": "Sparse on-policy distillation works because a small fraction of student-generated tokens carries most of the learning signal aligned with the full gradient.",
+  "engineering_relevance": "NormProxy can concentrate supervision on just 1% of tokens per batch while rivaling full on-policy distillation’s final performance on the evaluated tasks.",
   "method": [
-    "Measure token-level gradient concentration across tasks and training stages.",
-    "Use lightweight NormProxy scores to select tokens for sparse supervision.",
-    "Separate AdamW updates into components parallel and orthogonal to the full OPD update."
+    "Measure token-level gradient norms and contributions along the full distillation gradient.",
+    "Use NormProxy to select high-signal tokens without per-token backpropagation.",
+    "Split AdamW updates into parallel and orthogonal components to test which drives learning."
   ],
-  "evidence_signal": "Across mathematical reasoning, code generation, and function calling, evaluations of six selection rules show that parallel-only updates preserve most or all gains, while orthogonal-only updates are ineffective or harmful.",
-  "watch_item": "The abstract does not quantify end-to-end compute savings, so supervising 1% of tokens should not be interpreted as a 100× training speedup.",
+  "evidence_signal": "Across mathematical reasoning, code generation, and function calling, the top 5% of tokens by gradient norm account for over 90% of net projection on average; parallel-only updates preserve most or all gains.",
+  "watch_item": "Matching final performance with fewer supervised tokens does not establish proportional end-to-end compute savings.",
   "hashtags": [
     "#OnPolicyDistillation",
-    "#SparseSupervision",
+    "#MathematicalReasoning",
     "#GradientAnalysis",
-    "#EfficientAI",
-    "#MathematicalReasoning"
+    "#EfficientTraining",
+    "#TokenSelection"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
   "paper_date": "2026-12-24",
   "paper_category": "Mathematical Reasoning",
-  "generated_at": "2026-12-25T19:12:10",
+  "generated_at": "2026-12-26T17:55:44",
   "generator": "openai"
 }
