@@ -1,6 +1,6 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
 ## 1. Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations
@@ -51,15 +51,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.38385v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-hybrid_riemannian_gradient_tracking_for_decentralized_geodesically_convex_optimization_infographic.json
 
-## 7. A stabilized empirical interpolation method
-
-- Date: 2026-12-24
-- Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2612.41339v1
-- PDF: https://arxiv.org/pdf/2612.41339v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-a_stabilized_empirical_interpolation_method_infographic.json
-
-## 8. Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures
+## 7. Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures
 
 - Date: 2026-12-23
 - Category: Number Theory and Algebra
@@ -67,7 +59,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.38299v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-optimization_free_high_order_three_scale_randomized_neural_network_method_for_dynamic_heat_infographic.json
 
-## 9. GNNs, Logics, and Query Languages Compared
+## 8. GNNs, Logics, and Query Languages Compared
 
 - Date: 2026-12-24
 - Category: Theorem Proving
@@ -75,7 +67,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.40320v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-gnns_logics_and_query_languages_compared_infographic.json
 
-## 10. Grid Optimization Foundational Models with Multi-Task Pre-Training
+## 9. Grid Optimization Foundational Models with Multi-Task Pre-Training
 
 - Date: 2026-12-23
 - Category: Geometry and Topology
@@ -83,7 +75,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.39979v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-grid_optimization_foundational_models_with_multi_task_pre_training_infographic.json
 
-## 11. Interior-point algorithms for approximating Lindahl equilibria with private and public goods
+## 10. Interior-point algorithms for approximating Lindahl equilibria with private and public goods
 
 - Date: 2026-12-23
 - Category: Optimization and PDEs
@@ -91,7 +83,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.38651v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-interior_point_algorithms_for_approximating_lindahl_equilibria_with_private_and_public_goo_infographic.json
 
-## 12. MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading
+## 11. MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading
 
 - Date: 2026-12-22
 - Category: Number Theory and Algebra
@@ -99,7 +91,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.37875v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-22-arxiv-mathstack_de_a_natural_language_and_symbolic_mathematics_corpus_with_executable_grading_infographic.json
 
-## 13. MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL
+## 12. MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL
 
 - Date: 2026-12-24
 - Category: Theorem Proving
@@ -107,7 +99,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.41388v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-minihol_a_minimal_object_logic_for_teaching_practical_formalisation_work_in_isabelle_hol_infographic.json
 
-## 14. Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity
+## 13. Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity
 
 - Date: 2026-12-23
 - Category: Symbolic Computation
@@ -115,7 +107,7 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.38890v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-physics_informed_wiener_chaos_operators_for_it_stochastic_partial_differential_equations_w_infographic.json
 
-## 15. Exact positivity certificates for polynomials over D-finite functions
+## 14. Exact positivity certificates for polynomials over D-finite functions
 
 - Date: 2026-12-23
 - Category: Symbolic Computation
@@ -123,13 +115,21 @@ Public site: https://dutoaa.github.io/ai-in-math-progress/
 - PDF: https://arxiv.org/pdf/2612.38880v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-exact_positivity_certificates_for_polynomials_over_d_finite_functions_infographic.json
 
-## 16. Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design
+## 15. Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design
 
 - Date: 2026-12-22
 - Category: Geometry and Topology
 - arXiv: https://arxiv.org/abs/2612.37870v1
 - PDF: https://arxiv.org/pdf/2612.37870v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-22-arxiv-order_or_not_tabpfn_in_mixed_variable_bayesian_optimization_for_engineering_design_infographic.json
+
+## 16. A stabilized empirical interpolation method
+
+- Date: 2026-12-24
+- Category: Symbolic Computation
+- arXiv: https://arxiv.org/abs/2612.41339v1
+- PDF: https://arxiv.org/pdf/2612.41339v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-a_stabilized_empirical_interpolation_method_infographic.json
 
 ## 17. Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis
 
