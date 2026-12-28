@@ -1,19 +1,19 @@
 {
-  "key_insight": "Sparse on-policy distillation works because learning signals concentrate in a few tokens: the top 5% by gradient norm account for over 90% of the net projection onto the full gradient.",
-  "engineering_relevance": "NormProxy selects informative tokens without per-token backpropagation, matching full on-policy distillation’s final performance using just 1% of tokens per batch across the evaluated tasks.",
+  "key_insight": "Sparse on-policy distillation works because a small subset of high-gradient-norm tokens preserves most of the full supervision signal.",
+  "engineering_relevance": "NormProxy can reduce token-level supervision while retaining final performance comparable to full on-policy distillation, without per-token backpropagation.",
   "method": [
-    "Measure token-level gradient concentration across tasks and training stages.",
-    "Use NormProxy to prioritize high-norm tokens for sparse supervision.",
-    "Decompose AdamW updates into components parallel and orthogonal to the full-supervision update."
+    "Measure token gradient norms and contributions along the full distillation gradient.",
+    "Use lightweight NormProxy scores to select informative tokens.",
+    "Separate AdamW updates into parallel and orthogonal components to test which drives learning."
   ],
-  "evidence_signal": "Across mathematical reasoning, code generation, and function calling, parallel-only updates preserved most or all gains across six selection rules, while orthogonal-only updates were ineffective or harmful.",
-  "watch_item": "The abstract reports token-supervision savings, not measured end-to-end compute savings; scoring overhead and generalization to other teacher–student pairs need validation.",
+  "evidence_signal": "Across mathematical reasoning, code generation, and function calling, the top 5% of tokens accounted for over 90% of net projection on average, while NormProxy using 1% of tokens per batch rivaled full OPD's final performance.",
+  "watch_item": "Reduced token supervision does not establish proportional end-to-end compute savings; selection overhead and teacher inference costs still matter.",
   "hashtags": [
     "#OnPolicyDistillation",
-    "#GradientAnalysis",
+    "#MathematicalReasoning",
     "#EfficientTraining",
-    "#TokenSelection",
-    "#MathematicalReasoning"
+    "#GradientAnalysis",
+    "#NormProxy"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
   "paper_date": "2026-12-24",
   "paper_category": "Mathematical Reasoning",
-  "generated_at": "2026-12-27T18:20:56",
+  "generated_at": "2026-12-28T23:11:59",
   "generator": "openai"
 }

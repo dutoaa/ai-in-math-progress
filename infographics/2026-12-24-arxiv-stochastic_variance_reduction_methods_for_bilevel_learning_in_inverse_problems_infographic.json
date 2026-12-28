@@ -1,13 +1,13 @@
 {
-  "key_insight": "Two variance-reduced, function-value-only methods learn regularization parameters for inverse problems without hypergradients or differentiable reconstruction operators.",
-  "engineering_relevance": "The methods can improve reconstruction-accuracy tuning under a fixed budget of lower-level solves while tolerating controlled inexact reconstructions.",
+  "key_insight": "Two variance-reduced, zeroth-order proximal methods learn regularization parameters for inverse problems without hypergradients or differentiable reconstruction operators.",
+  "engineering_relevance": "The methods support bilevel parameter tuning using function values and controlled-accuracy reconstruction solves, with explicit convergence guarantees.",
   "method": [
     "Formulate regularization selection as finite-sum bilevel optimization.",
-    "Apply BiLZOSVRG or BiLZOSPIDER using zeroth-order proximal updates.",
-    "Establish complexity bounds under Lipschitz losses, with one proximal postprocessing step for original-problem stationarity."
+    "Apply BiLZOSVRG or BiLZOSPIDER using function-value evaluations and variance reduction.",
+    "Combine smoothing with one proximal postprocessing step to obtain stationarity guarantees for the original problem."
   ],
-  "evidence_signal": "Experiments on bilevel ridge regression and Laplace source inversion report substantially higher accuracy than tuned zeroth-order SGD for smooth losses at equal lower-level-solve budgets; only BiLZOSVRG retains an advantage for a nonsmooth loss.",
-  "watch_item": "Inexact lower-level solves require controlled accuracy, and BiLZOSPIDER’s empirical advantage does not extend to the tested nonsmooth loss.",
+  "evidence_signal": "On bilevel ridge regression and Laplace source inversion, both methods outperform tuned zeroth-order SGD in accuracy at equal reconstruction-solve budgets for smooth losses; only BiLZOSVRG retains an advantage for a nonsmooth loss.",
+  "watch_item": "Guarantees require Lipschitz component losses and controlled lower-level solve errors; computable stopping criteria are provided for strongly convex lower-level problems.",
   "hashtags": [
     "#BilevelOptimization",
     "#InverseProblems",
@@ -21,6 +21,6 @@
   "paper_title": "Stochastic variance reduction methods for bilevel learning in inverse problems",
   "paper_date": "2026-12-24",
   "paper_category": "Optimization and PDEs",
-  "generated_at": "2026-12-27T18:20:58",
+  "generated_at": "2026-12-28T23:12:01",
   "generator": "openai"
 }
