@@ -1,164 +1,164 @@
 # AI math Progress Public Resources
 
-Generated: 2026-12-28
+Generated: 2026-12-29
 Public site: https://dutoaa.github.io/ai-in-math-progress/
 
-## 1. Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier
+## 1. AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization
 
-- Date: 2026-12-23
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.38135v1
-- PDF: https://arxiv.org/pdf/2612.38135v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-massively_collaborative_mathematics_in_the_ai_era_open_communities_as_a_path_to_the_fronti_infographic.json
-
-## 2. Diversity-Preserving RLVR via Information Projection
-
-- Date: 2026-12-23
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.38168v1
-- PDF: https://arxiv.org/pdf/2612.38168v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-diversity_preserving_rlvr_via_information_projection_infographic.json
-
-## 3. Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations
-
-- Date: 2026-12-23
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.39852v1
-- PDF: https://arxiv.org/pdf/2612.39852v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-positive_polynomials_on_the_sphere_average_case_degree_bounds_for_sum_of_squares_represent_infographic.json
-
-## 4. Hybrid Riemannian Gradient Tracking for Decentralized Geodesically Convex Optimization
-
-- Date: 2026-12-23
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.38385v1
-- PDF: https://arxiv.org/pdf/2612.38385v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-hybrid_riemannian_gradient_tracking_for_decentralized_geodesically_convex_optimization_infographic.json
-
-## 5. Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures
-
-- Date: 2026-12-23
-- Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.38299v1
-- PDF: https://arxiv.org/pdf/2612.38299v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-optimization_free_high_order_three_scale_randomized_neural_network_method_for_dynamic_heat_infographic.json
-
-## 6. Finite Groups have no Nontrivial Periodic Automorphism Towers
-
-- Date: 2026-12-24
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.41408v1
-- PDF: https://arxiv.org/pdf/2612.41408v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-finite_groups_have_no_nontrivial_periodic_automorphism_towers_infographic.json
-
-## 7. GNNs, Logics, and Query Languages Compared
-
-- Date: 2026-12-24
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.40320v1
-- PDF: https://arxiv.org/pdf/2612.40320v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-gnns_logics_and_query_languages_compared_infographic.json
-
-## 8. Interior-point algorithms for approximating Lindahl equilibria with private and public goods
-
-- Date: 2026-12-23
-- Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.38651v1
-- PDF: https://arxiv.org/pdf/2612.38651v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-interior_point_algorithms_for_approximating_lindahl_equilibria_with_private_and_public_goo_infographic.json
-
-## 9. Evaluating LLMs on Formal Models Coursework
-
-- Date: 2026-12-24
-- Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.41384v1
-- PDF: https://arxiv.org/pdf/2612.41384v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-evaluating_llms_on_formal_models_coursework_infographic.json
-
-## 10. Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity
-
-- Date: 2026-12-23
-- Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2612.38890v1
-- PDF: https://arxiv.org/pdf/2612.38890v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-physics_informed_wiener_chaos_operators_for_it_stochastic_partial_differential_equations_w_infographic.json
-
-## 11. Exact positivity certificates for polynomials over D-finite functions
-
-- Date: 2026-12-23
-- Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2612.38880v1
-- PDF: https://arxiv.org/pdf/2612.38880v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-exact_positivity_certificates_for_polynomials_over_d_finite_functions_infographic.json
-
-## 12. A stabilized empirical interpolation method
-
-- Date: 2026-12-24
-- Category: Symbolic Computation
-- arXiv: https://arxiv.org/abs/2612.41339v1
-- PDF: https://arxiv.org/pdf/2612.41339v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-a_stabilized_empirical_interpolation_method_infographic.json
-
-## 13. Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis
-
-- Date: 2026-12-24
+- Date: 2026-12-28
 - Category: Mathematical Reasoning
-- arXiv: https://arxiv.org/abs/2612.40441v1
-- PDF: https://arxiv.org/pdf/2612.40441v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-why_do_so_few_tokens_suffice_for_on_policy_distillation_a_gradient_based_analysis_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44590v1
+- PDF: https://arxiv.org/pdf/2612.44590v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-aforts_reflective_tree_search_with_pareto_guidance_for_agentic_workflow_optimization_infographic.json
 
-## 14. Stochastic variance reduction methods for bilevel learning in inverse problems
+## 2. Émery generative adversarial networks
 
-- Date: 2026-12-24
+- Date: 2026-12-28
+- Category: Geometry and Topology
+- arXiv: https://arxiv.org/abs/2612.44938v1
+- PDF: https://arxiv.org/pdf/2612.44938v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-mery_generative_adversarial_networks_infographic.json
+
+## 3. Polynomial tractability through nonlinear Monte Carlo: Gradient dependent semilinear heat equations can be solved without the curse of dimensionality
+
+- Date: 2026-12-28
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.44687v1
+- PDF: https://arxiv.org/pdf/2612.44687v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-polynomial_tractability_through_nonlinear_monte_carlo_gradient_dependent_semilinear_heat_e_infographic.json
+
+## 4. ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus
+
+- Date: 2026-12-28
+- Category: Number Theory and Algebra
+- arXiv: https://arxiv.org/abs/2612.45062v1
+- PDF: https://arxiv.org/pdf/2612.45062v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-reascent_recursive_self_improvement_beyond_reinforcement_learning_plateaus_infographic.json
+
+## 5. Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards
+
+- Date: 2026-12-28
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.44752v1
+- PDF: https://arxiv.org/pdf/2612.44752v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-rubrics_as_selectors_quality_aware_trajectory_downsampling_for_reinforcement_learning_with_infographic.json
+
+## 6. On the Convergence Behavior of the Stochastic Bregman Proximal Gradient Method under Increasing Batch Sizes and Learning Rates
+
+- Date: 2026-12-27
 - Category: Optimization and PDEs
-- arXiv: https://arxiv.org/abs/2612.40397v1
-- PDF: https://arxiv.org/pdf/2612.40397v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-stochastic_variance_reduction_methods_for_bilevel_learning_in_inverse_problems_infographic.json
+- arXiv: https://arxiv.org/abs/2612.43171v1
+- PDF: https://arxiv.org/pdf/2612.43171v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-27-arxiv-on_the_convergence_behavior_of_the_stochastic_bregman_proximal_gradient_method_under_incre_infographic.json
 
-## 15. Grid Optimization Foundational Models with Multi-Task Pre-Training
+## 7. VMathCube: A Structured Benchmark of Vietnamese Mathematics across Curricular and Cognitive Dimensions
 
-- Date: 2026-12-23
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.39979v1
-- PDF: https://arxiv.org/pdf/2612.39979v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-grid_optimization_foundational_models_with_multi_task_pre_training_infographic.json
+- Date: 2026-12-27
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.43147v1
+- PDF: https://arxiv.org/pdf/2612.43147v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-27-arxiv-vmathcube_a_structured_benchmark_of_vietnamese_mathematics_across_curricular_and_cognitive_infographic.json
 
-## 16. MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading
+## 8. Exact Multi-Objective Optimization Data Reduction for Hard-Margin Linear Support Vector Machines
 
-- Date: 2026-12-22
+- Date: 2026-12-27
+- Category: Optimization and PDEs
+- arXiv: https://arxiv.org/abs/2612.43631v1
+- PDF: https://arxiv.org/pdf/2612.43631v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-27-arxiv-exact_multi_objective_optimization_data_reduction_for_hard_margin_linear_support_vector_ma_infographic.json
+
+## 9. Bounding Token Divergence to Unlock Stable Reinforcement Learning for Large Language Models
+
+- Date: 2026-12-25
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.42394v1
+- PDF: https://arxiv.org/pdf/2612.42394v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-25-arxiv-bounding_token_divergence_to_unlock_stable_reinforcement_learning_for_large_language_model_infographic.json
+
+## 10. Gradient-Guided Fine-Tuning
+
+- Date: 2026-12-28
 - Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.37875v1
-- PDF: https://arxiv.org/pdf/2612.37875v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-22-arxiv-mathstack_de_a_natural_language_and_symbolic_mathematics_corpus_with_executable_grading_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44613v1
+- PDF: https://arxiv.org/pdf/2612.44613v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-gradient_guided_fine_tuning_infographic.json
 
-## 17. MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL
+## 11. CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images
 
-- Date: 2026-12-24
+- Date: 2026-12-28
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.45386v1
+- PDF: https://arxiv.org/pdf/2612.45386v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-codeplot_cot_r1_reinforced_mathematical_visual_reasoning_by_thinking_with_code_driven_imag_infographic.json
+
+## 12. Finiteness of central configurations of six bodies in the plane for all positive masses
+
+- Date: 2026-12-28
 - Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.41388v1
-- PDF: https://arxiv.org/pdf/2612.41388v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-minihol_a_minimal_object_logic_for_teaching_practical_formalisation_work_in_isabelle_hol_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44272v1
+- PDF: https://arxiv.org/pdf/2612.44272v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-finiteness_of_central_configurations_of_six_bodies_in_the_plane_for_all_positive_masses_infographic.json
 
-## 18. Certified Stabilization of Nonlinear Discrete-Time Systems with Input and State Constraints via Set-Based Value Functions and Physics-Informed Neural Networks
+## 13. Same Math, Different Paths? How Training Data Shapes Reasoning
 
-- Date: 2026-12-23
+- Date: 2026-12-25
+- Category: Mathematical Reasoning
+- arXiv: https://arxiv.org/abs/2612.41943v1
+- PDF: https://arxiv.org/pdf/2612.41943v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-25-arxiv-same_math_different_paths_how_training_data_shapes_reasoning_infographic.json
+
+## 14. A crossing lemma with constant 2/27
+
+- Date: 2026-12-28
 - Category: Theorem Proving
-- arXiv: https://arxiv.org/abs/2612.38139v1
-- PDF: https://arxiv.org/pdf/2612.38139v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-23-arxiv-certified_stabilization_of_nonlinear_discrete_time_systems_with_input_and_state_constraint_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44886v1
+- PDF: https://arxiv.org/pdf/2612.44886v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-a_crossing_lemma_with_constant_2_27_infographic.json
 
-## 19. Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design
+## 15. The k-page crossing number of the complete graph
 
-- Date: 2026-12-22
-- Category: Geometry and Topology
-- arXiv: https://arxiv.org/abs/2612.37870v1
-- PDF: https://arxiv.org/pdf/2612.37870v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-22-arxiv-order_or_not_tabpfn_in_mixed_variable_bayesian_optimization_for_engineering_design_infographic.json
+- Date: 2026-12-28
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.44632v1
+- PDF: https://arxiv.org/pdf/2612.44632v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-the_k_page_crossing_number_of_the_complete_graph_infographic.json
 
-## 20. Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design
+## 16. PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models
 
-- Date: 2026-12-24
+- Date: 2026-12-28
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.44179v1
+- PDF: https://arxiv.org/pdf/2612.44179v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-psylib_a_formalized_library_of_verifiable_psychological_findings_for_large_language_models_infographic.json
+
+## 17. Skew braces of order $p^3$: a uniform classification, a duality, and a formal proof
+
+- Date: 2026-12-27
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.43968v1
+- PDF: https://arxiv.org/pdf/2612.43968v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-27-arxiv-skew_braces_of_order_p_3_a_uniform_classification_a_duality_and_a_formal_proof_infographic.json
+
+## 18. Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs
+
+- Date: 2026-12-26
+- Category: Theorem Proving
+- arXiv: https://arxiv.org/abs/2612.42926v1
+- PDF: https://arxiv.org/pdf/2612.42926v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-26-arxiv-understanding_and_improving_llm_reasoning_reliability_in_multimodal_geometry_proofs_infographic.json
+
+## 19. Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games
+
+- Date: 2026-12-28
+- Category: AI math
+- arXiv: https://arxiv.org/abs/2612.45316v1
+- PDF: https://arxiv.org/pdf/2612.45316v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-nearly_minimax_optimal_reinforcement_learning_for_two_player_zero_sum_linear_markov_games_infographic.json
+
+## 20. Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training
+
+- Date: 2026-12-28
 - Category: Number Theory and Algebra
-- arXiv: https://arxiv.org/abs/2612.40340v1
-- PDF: https://arxiv.org/pdf/2612.40340v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-24-arxiv-recursive_self_improvement_of_agentic_systems_for_spacecraft_rendezvous_trajectory_design_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44597v1
+- PDF: https://arxiv.org/pdf/2612.44597v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-math-progress/infographics/2026-12-28-arxiv-sobol_leverage_collocation_sets_for_the_quasi_newton_phase_of_physics_informed_neural_netw_infographic.json
