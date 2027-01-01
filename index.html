@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI math Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-31. Ranked from recent arXiv AI math papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2027-01-01. Ranked from recent arXiv AI math papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Geometry and Topology</span><span>arXiv</span><strong>86</strong></div>
+        <div class="meta"><span>Geometry and Topology</span><span>arXiv</span><strong>81</strong></div>
         <p class="date">2026-12-29</p>
         <h2>RL-SPAI: Algebraically Guided Reinforcement Learning for Sparse Approximate Inverse Preconditioning</h2>
         <p class="authors">Xiaofeng Guo, Meiyue Shao, Muzhi Song</p>
@@ -39,18 +39,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47904v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47904v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> RL-SPAI uses algebraically guided reinforcement learning to move beyond greedy sparsity-pattern selection and build stronger sparse approximate inverse preconditioners.</p>
-          <p><b>Engineering relevance:</b> Better preconditioners can accelerate Krylov solvers for large, unstructured sparse linear systems in scientific and engineering computing.</p>
-          <ul><li>IBEX-SPAI adaptively allocates nonzeros using exact residual-reduction evaluation.</li><li>Algebraic information constrains the reinforcement-learning search space.</li><li>Proximal Policy Optimization learns sequence-aware SPAI construction.</li></ul>
-          <p><b>Evidence signal:</b> Experiments on SuiteSparse matrices of orders 10³–10⁷ with multiple Krylov solvers report that IBEX-SPAI beats Grote–Huckle at comparable or lower setup cost, while RL-SPAI outperforms classical algebraic and graph neural network methods.</p>
-          <p><b>Watch item:</b> The abstract does not quantify reinforcement-learning training costs or establish generalization to unseen matrix families.</p>
+          <p><b>Key insight:</b> RL-SPAI uses algebraically guided reinforcement learning to move beyond greedy sparsity-pattern selection when constructing sparse approximate inverse preconditioners.</p>
+          <p><b>Engineering relevance:</b> Better sparse approximate inverse preconditioners can accelerate Krylov solvers for large, unstructured sparse linear systems.</p>
+          <ul><li>IBEX-SPAI adaptively allocates nonzeros and evaluates exact residual reduction instead of the Grote–Huckle approximation.</li><li>RL-SPAI uses algebraic information to constrain the reinforcement-learning search space.</li><li>Proximal Policy Optimization learns sequential choices for preconditioner construction.</li></ul>
+          <p><b>Evidence signal:</b> On SuiteSparse matrices of orders 10³–10⁷ with multiple Krylov solvers, the abstract reports that IBEX-SPAI beats Grote–Huckle at comparable or lower setup cost, while PPO-based RL-SPAI outperforms classical algebraic and graph neural network methods.</p>
+          <p><b>Watch item:</b> The abstract does not quantify RL training overhead or establish generalization to matrix families outside the evaluation set.</p>
           <div class="tags"><span>#ReinforcementLearning</span> <span>#SparseLinearAlgebra</span> <span>#Preconditioning</span> <span>#KrylovMethods</span> <span>#ScientificComputing</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>84</strong></div>
+        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>80</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>An operator iteration method based on neural networks for solving nonsymmetric partial differential equations to machine precision</h2>
+        <p class="authors">Yi Sun, Zhaodong Xu, Zhiqiang Sheng</p>
+        <p class="abstract">We propose an operator iteration method (OI-GMRES) that combines neural networks with the generalized minimal residual method (GMRES) for solving partial differential equations (PDEs) with nonsymmetric operators. Starting from an initial function satisfying the boundary conditions, we progressively expand the approximation subspace by solving auxiliary equations to obtain new basis functions. Solving an auxiliary equation is analogous to introducing a preconditioning technique. Modified Gram-Schmidt orthogonalization reduces the residual minimization problem for the PDE to a residual minimization problem for a small-scale algebraic system. We derive error estimates for the boundary correction, establish the equivalence between the PDE residual and the residual of the small-scale algebraic system, and prove that the PDE residual is nonincreasing with the iteration count. We extend our method to a class of nonlinear PDEs by employing linearization strategies such as Picard and Newton linearization. Numerical experiments cover four linear and six nonlinear examples, including the incompressible and compressible Navier-Stokes equations and the Euler equations. The numerical results show that OI-GMRES can attain solution accuracy at the level of machine precision.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49983v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49983v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> OI-GMRES combines neural networks with operator-level GMRES to solve nonsymmetric PDEs, with numerical experiments reporting accuracy at machine-precision levels.</p>
+          <p><b>Engineering relevance:</b> The method offers a route to high-accuracy solutions for challenging flow equations, including Navier–Stokes and Euler systems.</p>
+          <ul><li>Expand a boundary-compatible approximation space using neural-network solutions of auxiliary equations that act like preconditioning.</li><li>Apply modified Gram–Schmidt orthogonalization to reduce PDE residual minimization to a small algebraic problem.</li><li>Extend to nonlinear PDEs through Picard or Newton linearization.</li></ul>
+          <p><b>Evidence signal:</b> Experiments cover four linear and six nonlinear examples; the analysis establishes residual equivalence and nonincreasing PDE residuals across iterations.</p>
+          <p><b>Watch item:</b> Machine-precision accuracy is demonstrated on the tested examples, not guaranteed universally; auxiliary-solve cost and numerical stability warrant evaluation.</p>
+          <div class="tags"><span>#ScientificMachineLearning</span> <span>#NumericalPDEs</span> <span>#GMRES</span> <span>#NeuralNetworks</span> <span>#ComputationalFluidDynamics</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>79</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Learning Constrained Transport Maps for Generative Models</h2>
         <p class="authors">Irina Wang, Jieh-Sheng Hsu, Yunqin Zhu, Yao Xie</p>
@@ -58,18 +77,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47619v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47619v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Learned transport maps adapt pretrained generators to new constraints by moving their samples rather than retraining the model, with entropy regularization discouraging mass collapse.</p>
-          <p><b>Engineering relevance:</b> This enables sample-only adaptation of robotic plans to new obstacles while explicitly minimizing displacement from the original outputs.</p>
-          <ul><li>Optimize parameterized maps under distribution-level chance constraints and hard constraints on a designated input set.</li><li>Allow piecewise-Lipschitz maps to tear between separated targets while using entropy regularization to discourage collapse.</li><li>Use proximal majorize–minimize optimization, with explicit margins connecting finite constraint checks to broader guarantees.</li></ul>
+          <p><b>Key insight:</b> Learned transport maps adapt pretrained generative samples to new constraints without retraining, while limiting displacement and discouraging mass collapse.</p>
+          <p><b>Engineering relevance:</b> The approach can update robotic plans around new obstacles even when only samples from the original model are available.</p>
+          <ul><li>Optimize sample displacement with an entropy term, distribution-level chance constraints, and hard constraints on designated inputs.</li><li>Use piecewise-Lipschitz maps to support nonconvex constraints and tearing between separated targets.</li><li>Apply proximal majorize–minimize optimization, with explicit margins for extending finite constraint checks.</li></ul>
           <p><b>Evidence signal:</b> Experiments correct plans from a pretrained robotic policy; on a planar nonconvex-target problem, tearing reduces displacement by about fivefold.</p>
-          <p><b>Watch item:</b> General optimization guarantees concern stationary points; the global guarantee applies to a convex upper bound under restrictive constraint and map assumptions.</p>
+          <p><b>Watch item:</b> General optimization guarantees concern stationary points; global optimality applies only to a convex upper bound under additional structural assumptions.</p>
           <div class="tags"><span>#GenerativeModels</span> <span>#ConstrainedOptimization</span> <span>#TransportMaps</span> <span>#RobotPlanning</span> <span>#ScientificMachineLearning</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Geometry and Topology</span><span>arXiv</span><strong>82</strong></div>
+        <div class="meta"><span>Geometry and Topology</span><span>arXiv</span><strong>77</strong></div>
         <p class="date">2026-12-30</p>
         <h2>AGAM: Alignment-Gated Momentum For Deep Learning Optimization</h2>
         <p class="authors">Omar AlSuwaidi, Mohamed AlHajri, Yusra Abdulrahman</p>
@@ -77,37 +96,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.49043v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49043v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> AGAM gates historical momentum according to its alignment with the current gradient, reducing misaligned contributions without changing stored optimizer state.</p>
-          <p><b>Engineering relevance:</b> The method offers a drop-in modification for momentum-based training, with minimal computational overhead and no additional hyperparameters.</p>
-          <ul><li>Compute a tensor-wise, alignment-adaptive gate to transiently attenuate historical momentum.</li><li>Instantiate the mechanism with SGDM, AdamW, and Lion using a reported two-line modification.</li><li>Relate the updates to quasihyperbolic optimization and establish a sharp descent certificate for AGAM-SGD.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports consistent improvements over base optimizers and alignment-aware baselines across ResNet classification, MAE ViT pre-training, and LLM fine-tuning.</p>
-          <p><b>Watch item:</b> The abstract provides no numerical gains or variability estimates, and the stated descent certificate is specific to AGAM-SGD.</p>
-          <div class="tags"><span>#DeepLearning</span> <span>#Optimization</span> <span>#Momentum</span> <span>#AdaptiveGating</span> <span>#AGAM</span></div>
+          <p><b>Key insight:</b> AGAM adaptively reduces historical momentum when it conflicts with the current gradient, while preserving the optimizer’s accumulated state.</p>
+          <p><b>Engineering relevance:</b> The method offers a drop-in modification for SGDM, AdamW, and Lion with minimal computational overhead and no additional hyperparameters.</p>
+          <ul><li>Compute a tensor-wise, alignment-adaptive gate to transiently attenuate historical momentum.</li><li>Preserve momentum state rather than resetting it when alignment deteriorates.</li><li>Characterize connections to quasihyperbolic optimization and establish a sharp descent certificate for AGAM-SGD.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports consistent improvements over base optimizers and alignment-aware baselines across ResNet classification, MAE ViT pre-training, and LLM fine-tuning, without numerical results.</p>
+          <p><b>Watch item:</b> The stated descent certificate applies to AGAM-SGD; comparable guarantees for AdamW and Lion are not specified in the abstract.</p>
+          <div class="tags"><span>#DeepLearning</span> <span>#Optimization</span> <span>#Momentum</span> <span>#GradientAlignment</span> <span>#AGAM</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Mathematical Reasoning</span><span>arXiv</span><strong>80</strong></div>
-        <p class="date">2026-12-29</p>
-        <h2>VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning</h2>
-        <p class="authors">Yanhui Zhang, Yuchen Zhang, Yue Zhuo, Cangqi Zhou</p>
-        <p class="abstract">Reinforcement learning with verifiable rewards is crucial for enhancing the complex reasoning capabilities of multimodal language models. However, existing paradigms primarily rely on outcome supervision, providing sparse guidance for intermediate reasoning and lacking reliable verification signals to mitigate hallucination propagation. To address these limitations, we propose VISPO, Verification-State-Aware Policy Optimization, which trains an agentic verifier to acquire evidence through tool interactions, perform evidence-grounded verification across support, insufficient, and contradict states, and generate verification explanations. Moreover, VISPO introduces region-level advantage redistribution to enable state-aware credit assignment and alleviate credit misalignment. We construct a dual-agent pipeline that mines hard examples, verifies reasoning steps with tools, and filters trajectories to produce FGMV for step-level verifier supervision. Building upon VISPO, we further propose VISPO-R, a synergistic multimodal reasoning framework that leverages iterative verifier feedback via verification-aware hierarchical advantage assignment. Extensive experiments show that VISPO-R consistently improves Qwen3-VL backbones, achieving average relative improvements of 13.6%, 5.6%, and 10.3% on mathematical reasoning, general reasoning, and hallucination benchmarks.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.46157v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.46157v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Symbolic Computation</span><span>arXiv</span><strong>73</strong></div>
+        <p class="date">2026-12-30</p>
+        <h2>Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions</h2>
+        <p class="authors">Georgios Arampatzis, Masoumeh Dashti, Stylianos Katsarakis, Charalambos Makridakis</p>
+        <p class="abstract">In this work we introduce neural measure spaces generated by neural operators, and we use them to approximate probability measures on infinite-dimensional spaces arising in Bayesian inverse problems for partial differential equations with random field parameters. Neural measures are parametrised families of probability measures obtained as push-forwards of a reference measure through neural network maps. When the random input is itself a function, the networks are replaced by neural operators, which are viewed as a tool of learning functions between infinite-dimensional spaces. The resulting neural measure spaces are defined independently of the specific equation, loss or surrogate, and can be used as general approximation spaces of probability measures. We show that they are expressive enough, and that estimates for function learning in infinite dimensions provide error control in Wasserstein distances. As a key application, we consider the Bayesian framework for inverse problems: an appropriate functional of the forward problem is minimised over the neural measure space, without solver data, and the resulting neural measure provides a surrogate for the likelihood. We estimate the error of the corresponding posteriors in terms of the training loss. The neural measure spaces are independent of the specific problem, and can be used in other inference tasks.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49379v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49379v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> VISPO uses tool-grounded verification states to guide intermediate reasoning and improve credit assignment beyond final-answer rewards.</p>
-          <p><b>Engineering relevance:</b> The approach offers a design for multimodal reasoning systems that use explicit evidence checks and iterative feedback to reduce error propagation.</p>
-          <ul><li>Train an agentic verifier to gather tool evidence, classify steps as support, insufficient, or contradict, and explain its judgments.</li><li>Build FGMV step-level supervision through hard-example mining, tool-assisted verification, and trajectory filtering.</li><li>Redistribute advantages by verification region; extend to VISPO-R with iterative verifier feedback and hierarchical advantage assignment.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports average relative improvements for VISPO-R on Qwen3-VL backbones of 13.6% in mathematical reasoning, 5.6% in general reasoning, and 10.3% on hallucination benchmarks.</p>
-          <p><b>Watch item:</b> Tool use and iterative verification may add latency and cost; the abstract does not quantify these overheads or verifier reliability.</p>
-          <div class="tags"><span>#MultimodalReasoning</span> <span>#VerifiableRewards</span> <span>#ReinforcementLearning</span> <span>#AgenticVerification</span> <span>#MathematicalReasoning</span></div>
+          <p><b>Key insight:</b> Neural operators push reference probability measures into expressive neural measure spaces for approximating distributions over functions in infinite-dimensional Bayesian inverse problems.</p>
+          <p><b>Engineering relevance:</b> The framework offers a route to likelihood surrogates for PDE inverse problems with random field parameters, without requiring solver-generated training data.</p>
+          <ul><li>Construct neural measures by pushing a reference measure through neural operators.</li><li>Minimise a forward-problem functional over the neural measure space to obtain a likelihood surrogate.</li><li>Control measure approximation in Wasserstein distance and bound posterior error using training loss.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical expressivity and error guarantees, but provides no numerical benchmarks or empirical performance metrics.</p>
+          <p><b>Watch item:</b> Practical accuracy and cost still require validation under finite discretisation and imperfect optimisation.</p>
+          <div class="tags"><span>#NeuralOperators</span> <span>#BayesianInverseProblems</span> <span>#InfiniteDimensions</span> <span>#ScientificMachineLearning</span> <span>#UncertaintyQuantification</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>77</strong></div>
+        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>72</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Engaging with fallible and negotiable feedback: Undergraduates revise their proofs after dialogue with an LLM</h2>
         <p class="authors">Igor&#x27; Kontorovich, Miriam N. Wallach, Aliza Malek</p>
@@ -115,37 +134,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48392v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48392v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Dialogue with an LLM improved initially flawed undergraduate proofs, but students sometimes accepted mathematically invalid feedback.</p>
-          <p><b>Engineering relevance:</b> AI proof-feedback tools should support independent verification rather than treat persuasive or persistent feedback as evidence of correctness.</p>
-          <ul><li>First-year linear algebra students wrote proofs without AI.</li><li>Students discussed LLM feedback, then revised independently.</li><li>Researchers assessed 30 proof pairs for validity, readability, and fluency.</li></ul>
-          <p><b>Evidence signal:</b> Initially validity-gapped proofs improved from a mean of 4.88 to 6.38 out of 9; LLMs withdrew 14 of 23 contested comments, none fully valid, while students followed eight of nine comments the models defended.</p>
-          <p><b>Watch item:</b> The abstract reports no control group, and all validity repairs followed LLM critiques rather than student-initiated corrections.</p>
-          <div class="tags"><span>#AIMath</span> <span>#ProofFeedback</span> <span>#HumanAIInteraction</span> <span>#MathematicsEducation</span> <span>#LLMEvaluation</span></div>
+          <p><b>Key insight:</b> Dialogue with fallible, negotiable LLM feedback improved initially flawed undergraduate proofs, but students sometimes adopted mathematically invalid advice.</p>
+          <p><b>Engineering relevance:</b> AI proof-feedback tools should support independent mathematical verification rather than encourage reliance on an LLM’s confidence or willingness to concede.</p>
+          <ul><li>First-year linear algebra students wrote proofs without AI.</li><li>Students discussed LLM-generated feedback with an LLM, then revised independently.</li><li>Researchers assessed 30 proof pairs for validity, readability, and fluency.</li></ul>
+          <p><b>Evidence signal:</b> Proofs with initial validity gaps improved from a mean of 4.88 to 6.38 out of 9; LLMs withdrew 14 of 23 contested comments, and students followed eight of nine comments the LLMs maintained.</p>
+          <p><b>Watch item:</b> All validity repairs followed LLM critiques, so the observed improvement does not establish independent error-detection ability.</p>
+          <div class="tags"><span>#AIFeedback</span> <span>#MathematicalProof</span> <span>#HumanAIInteraction</span> <span>#MathEducation</span> <span>#LLMEvaluation</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>75</strong></div>
+        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>70</strong></div>
         <p class="date">2026-12-30</p>
         <h2>The John-Nirenberg inequality is dimension-free</h2>
         <p class="authors">Xinyuan Xie</p>
         <p class="abstract">In 1961, John and Nirenberg proved a remarkable fact about functions of bounded mean oscillation: deviations from the mean on any hypercube have exponentially decaying tails, with a constant depending only on the dimension. This celebrated inequality has since become a basic tool in harmonic analysis, with applications in partial differential equations, signal recovery, image processing, and machine learning. In this note, we show that the constant in the John-Nirenberg inequality can be taken as an absolute constant, independent of the dimension. Our proof is based on answering a geometric question on the hypercube posed by Cwikel, Sagher and Shvartsman in the affirmative.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.49131v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49131v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49131v2" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49131v2" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> The paper claims that the John–Nirenberg inequality holds with an absolute constant independent of dimension, preserving exponential tail bounds for bounded-mean-oscillation functions.</p>
-          <p><b>Engineering relevance:</b> Dimension-independent bounds could strengthen theoretical guarantees in high-dimensional applications involving bounded mean oscillation, though no engineering gains are demonstrated in the abstract.</p>
-          <ul><li>Study deviations from the mean over hypercubes.</li><li>Affirmatively resolve a geometric hypercube question posed by Cwikel, Sagher, and Shvartsman.</li><li>Use this geometric result to obtain a dimension-free John–Nirenberg inequality.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports a mathematical proof, not numerical experiments, benchmarks, or an AI-assisted evaluation.</p>
-          <p><b>Watch item:</b> The abstract does not provide the constant’s value or proof details, so sharpness and practical usefulness require checking the full paper.</p>
-          <div class="tags"><span>#JohnNirenberg</span> <span>#HarmonicAnalysis</span> <span>#DimensionFree</span> <span>#BoundedMeanOscillation</span> <span>#MathematicalProof</span></div>
+          <p><b>Key insight:</b> The paper claims that the John–Nirenberg inequality has an absolute, dimension-independent constant governing exponential tails for functions of bounded mean oscillation.</p>
+          <p><b>Engineering relevance:</b> Dimension-independent bounds could strengthen theoretical guarantees in high-dimensional applications involving bounded mean oscillation, though no engineering results are reported.</p>
+          <ul><li>Study deviations from the mean on hypercubes.</li><li>Affirmatively resolve a geometric question posed by Cwikel, Sagher, and Shvartsman.</li><li>Use that geometric result to establish a dimension-free inequality.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports a mathematical proof, not datasets, numerical evaluations, or AI theorem-proving experiments.</p>
+          <p><b>Watch item:</b> The abstract does not provide the constant, proof details, or application-level validation; consult the full paper before relying on the claimed bound.</p>
+          <div class="tags"><span>#JohnNirenberg</span> <span>#HarmonicAnalysis</span> <span>#BoundedMeanOscillation</span> <span>#DimensionFree</span> <span>#MathematicalProof</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>75</strong></div>
+        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>70</strong></div>
         <p class="date">2026-12-29</p>
         <h2>Stochastic control without dynamic programming: direct optimization over combinations of path features</h2>
         <p class="authors">Anastasis Kratsios, Chong Liu, Giulia Livieri, Philipp Schmocker</p>
@@ -153,37 +172,56 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47177v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47177v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Optimizing linear combinations of preselected stochastic path features offers a convex alternative to dynamic programming, with asymptotic optimality under suitable density and loss assumptions.</p>
-          <p><b>Engineering relevance:</b> The framework supports control with non-Markovian features while enabling direct optimization without solving a Bellman equation.</p>
-          <ul><li>Construct states using a bounded linear operator on controls that weight offline-selected features, including Volterra and signature features.</li><li>Expand nested feature ranges that are dense in the target process subspace to approach its minimum expected cost.</li><li>For smooth convex costs, use exact forward-backward splitting with O(ε⁻¹) iterations at fixed resolution, or geometric convergence with a strongly convex penalty.</li></ul>
-          <p><b>Evidence signal:</b> Numerical evaluations cover a linear-quadratic problem with a closed-form solution and signal-adaptive liquidation, including comparison with an approximate dynamic programming benchmark.</p>
-          <p><b>Watch item:</b> Asymptotic optimality depends on feature-range density; finite-resolution approximation quality and the practical cost of exact splitting require assessment.</p>
+          <p><b>Key insight:</b> Representing states as linear combinations of exogenous path features enables convex stochastic control without dynamic programming, including non-Markovian settings.</p>
+          <p><b>Engineering relevance:</b> The framework offers an alternative for trajectory optimization and financial control when useful path features can be constructed offline.</p>
+          <ul><li>Map controls to states through a bounded linear operator using features such as Volterra integrals or signatures.</li><li>Expand nested feature spaces whose ranges are dense in the desired process subspace to approach its minimum cost.</li><li>Apply forward-backward splitting for smooth convex costs, achieving ε objective accuracy in O(ε⁻¹) iterations at fixed resolution.</li></ul>
+          <p><b>Evidence signal:</b> Numerical evaluations cover a linear-quadratic problem with a closed-form solution and signal-adaptive liquidation compared against approximate dynamic programming.</p>
+          <p><b>Watch item:</b> Asymptotic optimality depends on feature-space density, while iteration bounds alone do not establish practical runtime or finite-resolution approximation quality.</p>
           <div class="tags"><span>#StochasticControl</span> <span>#ConvexOptimization</span> <span>#PathFeatures</span> <span>#NonMarkovianModels</span> <span>#ComputationalFinance</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Geometry and Topology</span><span>arXiv</span><strong>75</strong></div>
-        <p class="date">2026-12-28</p>
-        <h2>Émery generative adversarial networks</h2>
-        <p class="authors">Aleksandar Arandjelović</p>
-        <p class="abstract">We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.44938v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.44938v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>68</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>Deductive Numerics: Mathematical Reasoning as a Computational Resource</h2>
+        <p class="authors">Michael Feischl, Stefan Neumann</p>
+        <p class="abstract">Since the advent of computational mathematics, matrix--vector multiplication, the solution of linear systems, random number generation, and Fourier transforms are standard building blocks of numerical algorithms. Given the recent advances of large language models, we propose to treat mathematical reasoning itself as a computational primitive. In deductive numerics, an algorithm draws on its input and intermediate results to formulate and prove mathematical statements at run time. It can use these proofs to certify error bounds, decide which branch to take, or simplify the remaining problem. We demonstrate theoretically and empirically, that deductive numerics can achieve significant speed ups over classical numerical algorithms.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.51102v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.51102v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Émery GANs provide a neural-network framework for approximating semimartingales in the Émery topology, with mathematical characterizations of attainable accuracy.</p>
-          <p><b>Engineering relevance:</b> The framework offers a principled basis for learning stochastic-process approximations while accounting for the information available to generators.</p>
-          <ul><li>Construct two metric families inducing the Émery topology, including one using only terminal stochastic-integral values.</li><li>Represent a common countable family of predictable discriminators with feedforward networks and construct dense neural generators for stochastic integrals.</li><li>Under additional assumptions, identify a simultaneously optimal projection and characterize irreducible error.</li></ul>
-          <p><b>Evidence signal:</b> Numerical experiments with a stochastic volatility model illustrate how approximation error changes with generator information and the underlying filtration; the abstract reports no quantitative results.</p>
-          <p><b>Watch item:</b> Density guarantees do not establish practical training convergence, and the optimal-projection result requires additional assumptions on the driving semimartingale.</p>
-          <div class="tags"><span>#EmeryTopology</span> <span>#GenerativeAdversarialNetworks</span> <span>#StochasticProcesses</span> <span>#MathematicalMachineLearning</span> <span>#StochasticModeling</span></div>
+          <p><b>Key insight:</b> Deductive numerics treats mathematical reasoning as a computational primitive, using proofs generated at run time to guide numerical algorithms.</p>
+          <p><b>Engineering relevance:</b> Runtime proofs could help numerical software certify error bounds, select computational branches, and simplify problems to reduce computation.</p>
+          <ul><li>Formulate mathematical statements from inputs and intermediate results.</li><li>Prove those statements during execution.</li><li>Use proofs to certify bounds, choose branches, or simplify remaining computations.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical and empirical demonstrations of significant speedups over classical numerical algorithms, without specifying benchmarks or speedup magnitudes.</p>
+          <p><b>Watch item:</b> Practical gains depend on keeping proof-generation and verification costs below the numerical work they eliminate.</p>
+          <div class="tags"><span>#DeductiveNumerics</span> <span>#MathematicalReasoning</span> <span>#TheoremProving</span> <span>#NumericalAlgorithms</span> <span>#ScientificComputing</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Symbolic Computation</span><span>arXiv</span><strong>72</strong></div>
+        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>68</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>A sharp regularity threshold for the skew mean curvature flow of surfaces near a plane</h2>
+        <p class="authors">Shao Jie, Zhang Zexian, Zhou Yi</p>
+        <p class="abstract">We study the skew mean curvature flow of surfaces in $\mathbb{R}^4$ for small perturbations of a plane, in the modified heat gauge of Zhang and Zhou. Let $\varrho$ be the Sobolev regularity of the second fundamental form; the scaling-critical value is $\varrho=0$. Let $\varrho_c=(\sqrt{89}-7)/10\approx0.2434$. We take small admissible data in harmonic coordinates and Coulomb frame, with $0&lt;δ\le\varrho&lt;1/2$ and $δ$ sufficiently small. For $\varrho\ge\rc$, including equality, we prove well-posedness among limits of smooth geometric flows. Below $\rc$ we construct arbitrarily small data with a continuum of geometrically distinct limits. Hence the smooth flow has no continuous extension. The threshold is the equality $\frac{1}{3+2\varrho}+\frac15=2\varrho$. The positive proof combines a geometric $L^2$ estimate for normal variations with a bound on the time that nearly parallel waves spend close to each other on a rough metric. In the construction, guides and lenses made from the surface concentrate a wave across and along its direction of motion. At the regularity of the construction, the inverse widths reach the powers $1/(3+2\varrho)$ and $1/5$ of the frequency. A four-wave resonance transfers the instability from high frequencies to a fixed observation scale. The well-posedness theorem and the two-limit theorem are formalized and checked in the proof assistant Lean~4 with the Mathlib library. The formal proofs take two published results as hypotheses: the existence and uniqueness of smooth solutions for small smooth data, due to Huang and Tataru, and the a priori bound of Zhang and Zhou.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.50586v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.50586v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> For small surface perturbations near a plane in ℝ⁴, skew mean curvature flow has a sharp Sobolev threshold ρc = (√89 − 7)/10 ≈ 0.2434: well-posedness holds at and above it, while geometrically distinct smooth-flow limits occur below it.</p>
+          <p><b>Engineering relevance:</b> The threshold identifies when smooth approximations determine a unique limiting geometric evolution, informing convergence expectations for numerical simulations.</p>
+          <ul><li>Combine a geometric L² estimate for normal variations with control of nearly parallel waves on rough metrics.</li><li>Construct surface-based guides and lenses that concentrate waves, then transfer instability to a fixed observation scale through four-wave resonance.</li><li>Formalize the well-posedness and two-limit theorems in Lean 4 with Mathlib.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports analytical proofs and machine-checked theorems, rather than empirical benchmarks, with smooth-solution existence/uniqueness and an a priori bound assumed from published results.</p>
+          <p><b>Watch item:</b> The conclusions require small admissible data and specified gauge conditions; the formal verification remains conditional on two external analytical results.</p>
+          <div class="tags"><span>#GeometricPDE</span> <span>#SkewMeanCurvatureFlow</span> <span>#SharpRegularity</span> <span>#Lean4</span> <span>#FormalVerification</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Symbolic Computation</span><span>arXiv</span><strong>67</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Shape optimization of waveguide junctions with Boundary Integral Neural Networks</h2>
         <p class="authors">Mehdi Elasmi, Tim Laufer, Nilo Schwencke, Willy Dörfler</p>
@@ -191,37 +229,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.49000v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49000v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Boundary Integral Neural Networks enable two-stage shape optimization of waveguide junctions to maximize transmission while retaining boundary-integral physics.</p>
-          <p><b>Engineering relevance:</b> The approach supports smoother, low-reflection waveguide junction designs with high energy transmission across a target frequency band.</p>
-          <ul><li>Reduce the scattering problem to the bounded junction using exact port DtN operators and a direct boundary integral equation.</li><li>Represent boundary Cauchy data with BINNs and junction walls with NURBS curves smoothly coupled to the guides.</li><li>Explore designs with a shape- and wave-number-conditioned BINN surrogate, then refine using forward–adjoint BINN gradients and trust-region quasi-Newton optimization.</li></ul>
-          <p><b>Evidence signal:</b> Numerical studies match boundary element solutions, including strongly reflecting cases; an optimized sharp S-bend transmits almost all incident energy across the design band and matches an adjoint-based boundary element design.</p>
-          <p><b>Watch item:</b> Evidence is limited to numerical two-dimensional studies; three-dimensional performance and computational savings are not established in the abstract.</p>
-          <div class="tags"><span>#ScientificMachineLearning</span> <span>#BoundaryIntegralMethods</span> <span>#ShapeOptimization</span> <span>#WaveguideDesign</span> <span>#NeuralNetworks</span></div>
+          <p><b>Key insight:</b> Boundary Integral Neural Networks enable two-stage shape optimization of waveguide junctions to maximize transmission.</p>
+          <p><b>Engineering relevance:</b> The approach offers a differentiable design workflow for reducing wave reflection across a target frequency band.</p>
+          <ul><li>Reduce scattering to the junction using exact port DtN operators and a boundary integral equation.</li><li>Represent boundary data with a BINN and parameterize smooth junction walls using NURBS.</li><li>Explore designs with a shape- and wave-number-conditioned surrogate, then refine using forward–adjoint BINN shape gradients.</li></ul>
+          <p><b>Evidence signal:</b> Numerical studies reproduce boundary element solutions; an optimized sharp S-bend transmits almost all incident energy over the design band and matches an adjoint-based boundary element design.</p>
+          <p><b>Watch item:</b> Evidence is numerical and limited to two-dimensional Dirichlet-wall junctions; broader applicability and computational savings require validation.</p>
+          <div class="tags"><span>#ScientificMachineLearning</span> <span>#ShapeOptimization</span> <span>#BoundaryIntegralMethods</span> <span>#WaveguideDesign</span> <span>#NeuralNetworks</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>70</strong></div>
-        <p class="date">2026-12-28</p>
-        <h2>Polynomial tractability through nonlinear Monte Carlo: Gradient dependent semilinear heat equations can be solved without the curse of dimensionality</h2>
-        <p class="authors">Thomas Beretti, Thang Do, Alberto Fernández-Hernández, Arnulf Jentzen, Benno Kuckuck</p>
-        <p class="abstract">It is challenging to solve high-dimensional partial differential equations (PDEs). Standard deterministic PDE solvers rely on spatial grids and suffer from the curse of dimensionality (COD) in the sense that the number of computational operations grows at least exponentially in the PDE dimension $d\in\mathbb N$. Linear Kolmogorov PDEs enjoy Feynman--Kac stochastic representations, through which they can be solved mesh free without the COD by the Monte Carlo (MC) method. The MC method shows that the numerical solution is a \emph{polynomially tractable} approximation problem: the number of computational operations to achieve accuracy $\varepsilon&gt;0$ grows at most polynomially $O(d^c\varepsilon^{-c})$. In the case of semilinear Kolmogorov PDEs with nonlinearities depending not, or only very mildly, on the gradient of the solution, nonlinear MC methods had been proposed and shown to overcome the COD. Such semilinear PDEs with gradient independent nonlinearities exclude important Hamilton--Jacobi--Bellman (HJB) equations associated to stochastic optimal control (SOC) problems. Numerical simulations for deep learning (DL) methods indicate that it is possible to solve such PDEs without the COD but there is no proof that DL methods can avoid the COD and it remains a fundamental open research problem whether high-dimensional gradient dependent semilinear PDEs can be solved in polynomial time. We address this problem by proposing a new class of nonlinear MC schemes, which we refer to as random level Picard (RLP) methods, and by proving that RLP methods can solve semilinear heat PDEs with gradient dependent nonlinearities -- covering classes of HJB equations from SOC -- without the COD. We reveal that the numerical solution is a \emph{polynomially tractable} approximation problem $O(d^2\varepsilon^{-7})$. All mathematical results are formalized in {\sc Lean 4} using {\sc Mathlib}.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.44687v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.44687v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Symbolic Computation</span><span>arXiv</span><strong>64</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>A Fourier-Based PINN-FNO Composite Solver for Fractional Advection-Diffusion: Toward Multi-Dimensional Problems</h2>
+        <p class="authors">Tian Gong, Pengbo Xu, Lijing Zhao, Huimin Zhu</p>
+        <p class="abstract">High-dimensional fractional advection--diffusion problems are challenging because the fractional Laplacian introduces costly nonlocal interactions in physical space. We propose a Fourier-based PINN--FNO composite solver as a step toward high-dimensional fractional advection--diffusion. For linear problems, the solution is decomposed into homogeneous evolution and a source-response component. In Fourier space, the fractional Laplacian becomes the multiplier $|k|^α$, allowing a physics-informed neural network to enforce the transformed equation and initial data without directly evaluating the nonlocal integral. For the source-response component, Duhamel&#x27;s principle gives a time convolution, and a Fourier neural operator learns the source-to-response map. The two outputs are superposed to reconstruct the full solution, with characteristic field amplitudes used for scaling and loss normalization. We test the solver on three one-dimensional problems and one two-dimensional Gaussian diffusion problem over ten fractional orders. In one dimension, it is most competitive at intermediate to high orders, depending on the error metric and solution regularity. For the two-dimensional Gaussian benchmark, it achieves the lowest MAE and RMSE among four neural solvers at all ten orders. In a separate two-dimensional test with a rotating drift, the predicted contours agree with a numerical reference for both the moving pulse and the plume from a fixed source. These results support Fourier-space physics constraints and operator learning as a promising route toward higher-dimensional fractional advection--diffusion, although broader high-dimensional validation remains future work.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49699v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49699v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Random level Picard (RLP) methods provably avoid the curse of dimensionality for a class of gradient-dependent semilinear heat equations, with computational cost O(d²ε⁻⁷).</p>
-          <p><b>Engineering relevance:</b> The result establishes polynomial-time approximation for PDE classes that include Hamilton–Jacobi–Bellman equations arising in stochastic optimal control.</p>
-          <ul><li>Introduce RLP methods, a new class of nonlinear Monte Carlo schemes.</li><li>Prove polynomial complexity in dimension d and inverse accuracy ε⁻¹.</li><li>Formalize all mathematical results in Lean 4 using Mathlib.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports a formalized complexity proof, rather than empirical runtime benchmarks, establishing the O(d²ε⁻⁷) bound.</p>
-          <p><b>Watch item:</b> Polynomial tractability does not guarantee practical efficiency: the ε⁻⁷ dependence can make high-accuracy computation expensive.</p>
-          <div class="tags"><span>#ScientificComputing</span> <span>#MonteCarlo</span> <span>#HighDimensionalPDEs</span> <span>#StochasticOptimalControl</span> <span>#FormalVerification</span></div>
+          <p><b>Key insight:</b> A composite PINN–FNO solver combines Fourier-space physics constraints with learned source responses to solve fractional advection–diffusion problems.</p>
+          <p><b>Engineering relevance:</b> The approach avoids direct evaluation of costly nonlocal integrals, offering a promising route toward higher-dimensional transport simulation.</p>
+          <ul><li>Decompose linear solutions into homogeneous evolution and source response.</li><li>Use a PINN to enforce Fourier-space dynamics, where the fractional Laplacian becomes the multiplier |k|^α.</li><li>Train an FNO on the Duhamel source-to-response map, then superpose outputs with amplitude-based scaling.</li></ul>
+          <p><b>Evidence signal:</b> Tests cover three 1D problems and one 2D Gaussian benchmark across ten fractional orders; the composite solver achieves the lowest MAE and RMSE among four neural solvers on the 2D Gaussian benchmark at every order.</p>
+          <p><b>Watch item:</b> Validation is limited to 1D and 2D examples; broader high-dimensional performance remains unproven.</p>
+          <div class="tags"><span>#ScientificMachineLearning</span> <span>#PhysicsInformedNeuralNetworks</span> <span>#FourierNeuralOperator</span> <span>#FractionalPDEs</span> <span>#ComputationalEngineering</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Mathematical Reasoning</span><span>arXiv</span><strong>69</strong></div>
+        <div class="meta"><span>Mathematical Reasoning</span><span>arXiv</span><strong>64</strong></div>
         <p class="date">2026-12-29</p>
         <h2>Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato&#x27;s Key and the Rank of the World Conjecture</h2>
         <p class="authors">Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang</p>
@@ -229,18 +267,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47086v2" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47086v2" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A single static affine relay can connect two frozen language models for autonomous generation, suggesting a compact shared interface whose required bandwidth depends on the task.</p>
-          <p><b>Engineering relevance:</b> The approach suggests a way to compose heterogeneous pretrained models without updating either backbone, while tailoring interface capacity to task demands.</p>
-          <ul><li>Map early-layer activations from one frozen model into another’s upper layers using z = Wx + b.</li><li>Train the relay with strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation.</li><li>Probe communication requirements using directional ablations and end-to-end low-rank re-embedding.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports bridges involving models up to 31B parameters, near-native reading, reasoning, and science performance, zero-shot transfer to unseen languages and visual inputs, and roughly fourfold higher bandwidth requirements for mathematical reasoning than reading comprehension.</p>
-          <p><b>Watch item:</b> The compact shared-subspace interpretation remains a conjecture; the abstract provides no exact benchmark scores or compression thresholds.</p>
-          <div class="tags"><span>#ModelStitching</span> <span>#RepresentationLearning</span> <span>#KnowledgeDistillation</span> <span>#MathematicalReasoning</span> <span>#FrozenModels</span></div>
+          <p><b>Key insight:</b> A single affine relay connects frozen language models for autonomous generation, suggesting transferable representations with task-dependent bandwidth requirements.</p>
+          <p><b>Engineering relevance:</b> Static affine interfaces could enable cross-model component reuse without updating either backbone, though reasoning tasks demand more communication capacity than reading comprehension.</p>
+          <ul><li>Bridge early layers of one frozen model to upper layers of another using z = Wx + b.</li><li>Train with strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader.</li><li>Probe communication bandwidth using directional ablations and end-to-end low-rank re-embedding.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports near-native generation on reading, reasoning, and science benchmarks across model configurations up to 31B parameters, zero-shot language and visual transfer, and roughly fourfold higher bandwidth needs for mathematical reasoning than reading comprehension.</p>
+          <p><b>Watch item:</b> The Rank of the World remains a conjecture; the abstract provides no exact benchmark scores or compression thresholds to establish its generality.</p>
+          <div class="tags"><span>#ModelStitching</span> <span>#RepresentationLearning</span> <span>#AffineRelays</span> <span>#MathematicalReasoning</span> <span>#MechanisticInterpretability</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>68</strong></div>
+        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>63</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>On a conjecture of Liang on congruences for overpartitions modulo powers of $2$</h2>
+        <p class="authors">Manjil P. Saikia, Prabal Talukdar</p>
+        <p class="abstract">Let $\overline{p}(n)$ denote the number of overpartitions of $n$. Recently, Liang conjectured that for any $m\ge 2$, $α\ge 0$ and $n\ge 0$, $\overline{p}(3^{2^mα+2^m-1}(24n+5))\equiv\overline{p}(3^{2^mα+2^m-1}(24n+13))\equiv 0\pmod{2^{m+6}}$, and she proved the case $m=3$ by using $q$-series techniques. In this paper, employing elementary techniques, we prove that the conjecture is true for $2\le m\le 14$. We also show that, for every fixed range of $m$, our method reduces the conjecture to finitely many identities between Laurent polynomials in one variable. Verifying these identities by exact computer algebra, we find that the conjecture is true for $2\le m\le 246$. We also provide an exact three-term relation for $\overline{p}(n)$, an explicit generating function for the numbers appearing in the conjecture, which also covers the residue class $24n+21$, and the exact $2$-adic valuations on some infinite subfamilies.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.50577v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.50577v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> The paper establishes Liang’s overpartition congruences modulo powers of 2 for 2 ≤ m ≤ 246, combining elementary proofs with exact computer algebra.</p>
+          <p><b>Engineering relevance:</b> The work illustrates how symbolic computation can extend rigorous number-theoretic verification through finite, exactly checkable polynomial identities.</p>
+          <ul><li>Use elementary techniques to prove the conjecture for 2 ≤ m ≤ 14.</li><li>Reduce any fixed range of m to finitely many univariate Laurent-polynomial identities and verify them exactly.</li><li>Derive an exact three-term relation, a generating function, and exact 2-adic valuations for selected infinite subfamilies.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports elementary proofs through m = 14 and exact computer-algebra verification through m = 246.</p>
+          <p><b>Watch item:</b> The conjecture remains unresolved for unrestricted m; verification through m = 246 is not a proof for all m.</p>
+          <div class="tags"><span>#NumberTheory</span> <span>#Overpartitions</span> <span>#Congruences</span> <span>#SymbolicComputation</span> <span>#ComputerAssistedProof</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>63</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Model and Algorithm for a Class of Stochastic Function Learning from Distribution-Driven Data</h2>
         <p class="authors">Mengyao Zhang, Jia Wu, Liwei Zhang</p>
@@ -248,113 +305,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48502v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48502v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> The paper combines covering-number generalization bounds with an algorithm for learning stochastic vector-valued functions from distribution-driven data.</p>
-          <p><b>Engineering relevance:</b> The approach could support distribution-driven learning in reinforcement learning and related applications where nonsmooth losses complicate optimization.</p>
-          <ul><li>Bound the uniform gap between empirical and generalization risk using covering numbers.</li><li>Reformulate empirical risk minimization as nonsmooth stochastic compositional minimax optimization.</li><li>Apply MSPCG: mini-batch stochastic projected gradient descent–ascent with modified moving-average momentum.</li></ul>
+          <p><b>Key insight:</b> Distribution-driven stochastic function learning is formulated as nonsmooth stochastic compositional minimax optimization, with generalization bounds and a convergent training algorithm.</p>
+          <p><b>Engineering relevance:</b> The framework could support learning stochastic vector-valued functions in reinforcement learning and related applications with nonsmooth losses.</p>
+          <ul><li>Derive uniform deviation generalization bounds using covering numbers.</li><li>Reformulate empirical risk minimization as stochastic compositional minimax optimization.</li><li>Apply MSPCG with mini-batch estimators, projected gradient descent–ascent, and modified moving-average momentum.</li></ul>
           <p><b>Evidence signal:</b> The abstract reports almost-sure convergence under assumptions, an expected O(k^(-1/3)) convergence rate in the convex–concave case, and numerical improvements in convergence and stability.</p>
-          <p><b>Watch item:</b> The abstract does not specify experimental benchmarks or computational costs, and the stated rate applies to the convex–concave setting.</p>
-          <div class="tags"><span>#StochasticLearning</span> <span>#CompositionalOptimization</span> <span>#MinimaxOptimization</span> <span>#GeneralizationBounds</span> <span>#NonsmoothOptimization</span></div>
+          <p><b>Watch item:</b> The stated rate is limited to the convex–concave setting, and the abstract does not specify experimental benchmarks or computational costs.</p>
+          <div class="tags"><span>#StochasticLearning</span> <span>#MinimaxOptimization</span> <span>#NonsmoothOptimization</span> <span>#GeneralizationBounds</span> <span>#ComputationalMathematics</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Symbolic Computation</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-29</p>
-        <h2>Minimum-Residual Approximation of Elliptic Partial Differential Equations with Small Parametric Uncertainty</h2>
-        <p class="authors">Jorge Perera, Gujji Murali Mohan Reddy, Sergio Rojas</p>
-        <p class="abstract">We consider diffusion problems whose coefficient is a known function perturbed by a random field of small amplitude $ε$, parameterized by finitely many random variables. The nominal problem, obtained by setting $ε=0$, and the first-order sensitivity problems are approximated by residual minimization in a broken (primal discontinuous Petrov-Galerkin) setting, in which the skeleton flux is an additional unknown. We show that the remainder of the first-order expansion is of order $ε^2$ in the norm of the trial space. Moreover, for every approximation of the nominal solution, the root-mean-square error in this norm is bounded from above by the dual norm of the nominal residual and a computable uncertainty estimator, and from below by the dual norm and a computable uncertainty indicator; similar bounds hold for first-order approximations. For finite element trial spaces with a Fortin operator, this yields a priori estimates of order $h^s+ε$ for the nominal approximation and $h^s+ε^2$ for the first-order approximation, and a posteriori estimates up to oscillation terms. In the case of neural networks whose skeleton flux is tied to the network, the part of the residual that is not seen by the discrete test space is bounded by a computable estimator with an explicit constant. Numerical experiments illustrate the rates and the estimators.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.45712v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.45712v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Geometry and Topology</span><span>arXiv</span><strong>62</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>The Euclidean distance degree of lightning self-attention</h2>
+        <p class="authors">Scott Mullane</p>
+        <p class="abstract">We use classical complex algebraic geometry to compute the Euclidean distance degree of the decision boundary of a lightning self-attention layer with scalar rank-one weights, for every number of tokens $t$ and embedding dimension $d$. For general weights with nonzero readout bias, and the Frobenius metric, it is $3$, $9$ and $12$ for $t=1$, and $7$, $17$ and $20$ for $t\ge2$, where $d=1$, $d=2$ and $d\ge3$ respectively, in agreement with the numerical computations of Alexandr, Duan and Montúfar. Our strategy is to consider the projective closure of the boundary and to analyse the singularities and Euler characteristic of the locus added at infinity, allowing an application of the Euler characteristic formula of Maxim, Rodriguez and Wang.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49834v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49834v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> For elliptic diffusion with small parametric uncertainty ε, first-order sensitivity corrections reduce the uncertainty contribution to approximation error from order ε to order ε².</p>
-          <p><b>Engineering relevance:</b> The framework provides computable error bounds for uncertainty-aware diffusion simulations using finite elements or neural-network approximations.</p>
-          <ul><li>Approximate nominal and first-order sensitivity problems by residual minimization in a broken primal discontinuous Petrov–Galerkin setting.</li><li>Combine residual dual norms with computable uncertainty estimators and indicators to bound root-mean-square error.</li><li>Derive finite-element convergence estimates and bound residual components unseen by discrete neural-network test spaces.</li></ul>
-          <p><b>Evidence signal:</b> Numerical experiments illustrate the predicted convergence rates and estimator behavior; the abstract reports no quantitative benchmark results.</p>
-          <p><b>Watch item:</b> The analysis assumes small-amplitude uncertainty; finite-element estimates require a Fortin operator, and the neural-network residual bound assumes a network-tied skeleton flux.</p>
-          <div class="tags"><span>#UncertaintyQuantification</span> <span>#EllipticPDEs</span> <span>#ResidualMinimization</span> <span>#FiniteElementMethods</span> <span>#ScientificMachineLearning</span></div>
+          <p><b>Key insight:</b> For general scalar rank-one weights and nonzero readout bias, the lightning self-attention decision boundary has Euclidean distance degree 3, 9, or 12 for one token, and 7, 17, or 20 for multiple tokens, across embedding dimensions 1, 2, or at least 3.</p>
+          <p><b>Engineering relevance:</b> These exact counts characterize the algebraic complexity of finding critical points of distance to the decision boundary under the Frobenius metric, rather than runtime or predictive accuracy.</p>
+          <ul><li>Take the projective closure of the decision boundary.</li><li>Analyze singularities and the Euler characteristic of the locus added at infinity.</li><li>Apply the Euler characteristic formula of Maxim, Rodriguez, and Wang.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports exact results for every token count and embedding dimension, agreeing with numerical computations by Alexandr, Duan, and Montúfar.</p>
+          <p><b>Watch item:</b> The results assume general scalar rank-one weights, nonzero readout bias, and the Frobenius metric; other attention configurations require separate analysis.</p>
+          <div class="tags"><span>#SelfAttention</span> <span>#AlgebraicGeometry</span> <span>#EuclideanDistanceDegree</span> <span>#DecisionBoundaries</span> <span>#MathematicalAI</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-28</p>
-        <h2>ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus</h2>
-        <p class="authors">Guanyu Wang, Xu Chu</p>
-        <p class="abstract">Recursive self-improvement (RSI) methods based on iterative weight updates typically construct training signals from the previous generation&#x27;s problem-solving experience and rely primarily on reinforcement learning (RL) to update the language model&#x27;s weights. During RL, however, gradient interference across problems causes the model to forget some solutions as it learns others. Performance plateaus when forgetting offsets the gains from learning new solutions. We introduce ReAscent, an RSI method that uses distillation to reduce forgetting during subsequent RL. In each round, we initialize the student with the weights of the original model. Through on-policy distillation (OPD), the student inherits its predecessor&#x27;s strategies and closely matches its performance while returning to a learning state in which the acquisition rate exceeds the forgetting rate. The student then explores new solutions independently using Group Relative Policy Optimization (GRPO) and becomes the teacher for the next round. Experiments on mathematical reasoning, code generation, and question answering show that ReAscent surpasses the performance plateau of a single RL run and yields further gains over multiple rounds without additional training data or a larger model.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.45062v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.45062v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> ReAscent aims to push recursive self-improvement beyond reinforcement-learning plateaus by using distillation to preserve learned strategies and reduce subsequent forgetting.</p>
-          <p><b>Engineering relevance:</b> The approach offers a way to improve model performance across training rounds without additional training data or a larger model.</p>
-          <ul><li>Initialize each round’s student from the original model weights.</li><li>Use on-policy distillation to transfer the predecessor’s strategies while closely matching its performance.</li><li>Train the student with Group Relative Policy Optimization, then use it as the next round’s teacher.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports gains beyond single-run RL plateaus across mathematical reasoning, code generation, and question answering, with further improvements over multiple rounds.</p>
-          <p><b>Watch item:</b> The abstract does not quantify training costs or benchmark gains, leaving compute efficiency and improvement magnitude unclear.</p>
-          <div class="tags"><span>#RecursiveSelfImprovement</span> <span>#ReinforcementLearning</span> <span>#KnowledgeDistillation</span> <span>#MathematicalReasoning</span> <span>#LanguageModels</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Mathematical Reasoning</span><span>arXiv</span><strong>67</strong></div>
-        <p class="date">2026-12-29</p>
-        <h2>Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning</h2>
-        <p class="authors">Jianghao Wu, Weiqiang Wang, Daniel F. Schmidt, Jianfei Cai, Yasmeen George</p>
-        <p class="abstract">Test-time reinforcement learning aims to adapt large language models on unlabeled queries using only self-generated reasoning trajectories. This setting is attractive when ground-truth labels, executable verifiers, or trusted reward models are unavailable, but it also makes the learning signal fragile. Existing self-consistency-based objectives often use the same query-only rollouts both to define pseudo-rewards and to receive updates, which can turn unreliable agreement into overconfident supervision. Moreover, standard policy-gradient objectives apply a trajectory-level advantage to all tokens, despite the fact that only a subset of tokens is likely to determine the final answer. We propose RCTS, a reflection-conditioned teacher-student framework for label-free test-time reasoning adaptation. RCTS uses a single policy snapshot in two contextual roles: query-only student rollouts reveal the model&#x27;s initial behavior, while reflection-conditioned teacher rollouts provide a structured reference. From the teacher rollouts, RCTS constructs a teacher-weighted answer distribution that assigns soft consistency scores to student trajectories. It further introduces Cross-Group Token Divergence to select student tokens that most differ from the reflection-conditioned teacher distribution. The final update applies mask-selective GRPO only to selected query-only student tokens, regularized by a KL anchor to the base policy. Experiments across mathematical reasoning and knowledge-intensive QA show that RCTS consistently improves the frozen models and is competitive with representative label-free test-time adaptation baselines.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.46050v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.46050v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> RCTS adapts language models at test time without labels by using reflection-conditioned teacher rollouts to guide selective updates to query-only student reasoning.</p>
-          <p><b>Engineering relevance:</b> The framework supports reasoning adaptation when ground-truth labels, executable verifiers, and trusted reward models are unavailable.</p>
-          <ul><li>Use one policy snapshot in two roles: a query-only student and a reflection-conditioned teacher.</li><li>Score student trajectories using a teacher-weighted answer distribution and select tokens with Cross-Group Token Divergence.</li><li>Apply mask-selective GRPO to selected student tokens, with a KL anchor to the base policy.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports consistent improvements over frozen models on mathematical reasoning and knowledge-intensive QA, with competitive results against representative label-free adaptation baselines; no numerical results are provided.</p>
-          <p><b>Watch item:</b> Teacher guidance remains self-generated, so reflection-conditioned agreement can still reinforce incorrect answers.</p>
-          <div class="tags"><span>#MathematicalReasoning</span> <span>#TestTimeAdaptation</span> <span>#ReinforcementLearning</span> <span>#TeacherStudentLearning</span> <span>#LargeLanguageModels</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>67</strong></div>
-        <p class="date">2026-12-29</p>
-        <h2>Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis</h2>
-        <p class="authors">Zecheng Zhang, Hao Liu, Yahong Yang</p>
-        <p class="abstract">Multimodal machine learning combines information from different sources to make predictions. In many scientific applications such as PDE solving, the inputs are functions that may differ in both domain dimension and smoothness and jointly determine an output function, this system is formulated as the multi-input multi-operator learning where we use neural network to approximate this system. In this work, we investigate how these differences in input functions, output functions and operator affect the network size required for an accurate approximation and the generalization error of the learned operator. For Lipschitz operators with input classes bounded in $C^{s_i}([0,1]^{d_i})$, we construct a ReLU neural operator that encodes each input by local B-spline quasi-interpolation and combines the resulting features through tensor-product fusion. To achieve a uniform approximation error of at most $\varepsilon$, the construction uses $O(\varepsilon^{-d_i/s_i})$ point evaluations of input $i$ and at most $\exp\{C\varepsilon^{-α_*}\log(2/\varepsilon)\}$ nonzero parameters, where $α_*=\max_i d_i/s_i$. Thus, the largest dimension-to-smoothness ratio among the input modalities determines the leading exponent in the parameter bound. We further show that an empirical risk minimizer trained on noisy pointwise observations achieves an expected squared $L^2$ error of $O((\log\log n_1/\log n_1)^{2/α_*})$, where $n_1$ is the number of independent outer samples in a hierarchical sampling scheme. Finally, we extend both results to a broader class of activation functions, including $\tanh$ and GELU, while preserving the order of the parameter bound and the generalization rate.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.45877v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.45877v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> The largest input dimension-to-smoothness ratio, α* = maxᵢ(dᵢ/sᵢ), governs the leading exponent in the proved network-size bound and the generalization rate.</p>
-          <p><b>Engineering relevance:</b> For multimodal PDE surrogates, the bounds clarify how input dimension and smoothness affect sensing requirements and neural-operator complexity.</p>
-          <ul><li>Encode each input function using local B-spline quasi-interpolation.</li><li>Fuse encoded features through tensor products in a ReLU neural operator.</li><li>Extend approximation and learning guarantees to activations including tanh and GELU.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports theoretical guarantees—not empirical benchmarks—including O(ε^(−dᵢ/sᵢ)) point evaluations per input and expected squared L² error O((log log n₁ / log n₁)^(2/α*)) for empirical risk minimization under hierarchical noisy sampling.</p>
-          <p><b>Watch item:</b> The parameter upper bound is exponential in ε^(−α*) up to a logarithmic factor, so these guarantees alone do not establish practical scalability.</p>
-          <div class="tags"><span>#MultimodalLearning</span> <span>#NeuralOperators</span> <span>#ApproximationTheory</span> <span>#ScientificMachineLearning</span> <span>#PDESurrogates</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Mathematical Reasoning</span><span>arXiv</span><strong>67</strong></div>
-        <p class="date">2026-12-28</p>
-        <h2>Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards</h2>
-        <p class="authors">Jiaye Feng, Jie Huang, Yuankun Liu, Tong Mo, Weiping Li</p>
-        <p class="abstract">Reinforcement Learning with Verifiable Rewards (RLVR) trains policies from automatically checked outcomes, yet answer correctness does not guarantee a sound solution process. Rigorous trajectories and those containing invalid intermediate steps, missing justification, or unnecessary detours can receive the same positive reward despite differing in training utility. This mismatch motivates selecting better trajectories for policy updates while preserving binary verification. We introduce Rubrics as Selectors (RaS), an online trajectory downsampling framework that uses a strong external LLM judge and an explicit, domain-adaptable rubric to rank verifier-correct rollouts by process quality. RaS retains higher-scoring correct trajectories and matched incorrect trajectories to form a half-size update set. Rubric scores guide selection only, while binary verifier rewards remain unchanged. Across two base models and mathematical-reasoning and code-generation tasks, RaS generally outperforms full-update RLVR, maximum-variance downsampling, and random or low-rubric selection in domain while remaining competitive out of domain. By retaining all rollouts but using quality-aware downsampling to halve trajectories for actor optimization, RaS improves both performance and end-to-end training efficiency across models and tasks.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.44752v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.44752v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Rubrics as Selectors (RaS) improves RLVR training by selecting higher-quality solution processes without changing binary correctness rewards.</p>
-          <p><b>Engineering relevance:</b> Quality-aware downsampling halves the trajectories used for actor optimization while improving reported performance and end-to-end training efficiency.</p>
-          <ul><li>Generate rollouts and verify final-answer correctness automatically.</li><li>Use a strong external LLM judge and domain-adaptable rubric to rank verifier-correct trajectories by process quality.</li><li>Select higher-scoring correct trajectories plus matched incorrect trajectories for a half-size update set; retain binary verifier rewards.</li></ul>
-          <p><b>Evidence signal:</b> Across two base models and mathematical-reasoning and code-generation tasks, RaS generally beats full-update RLVR and alternative downsampling methods in domain while remaining competitive out of domain.</p>
-          <p><b>Watch item:</b> External judging adds cost and potential selection bias; the abstract provides no numerical gains or judge-cost breakdown.</p>
-          <div class="tags"><span>#ReinforcementLearning</span> <span>#VerifiableRewards</span> <span>#MathematicalReasoning</span> <span>#TrajectorySelection</span> <span>#EfficientTraining</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>66</strong></div>
+        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>61</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Diffusion-Conditioned QUBO Refinement for Capacitated Vehicle Routing</h2>
         <p class="authors">Merve Rumelli, Hassan Khalifa, Mustafa Mert Özyılmaz</p>
@@ -362,18 +343,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48532v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48532v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Diffusion-predicted route membership improves how QUBO scores rank local vehicle-routing assignments, but gains in final routing performance remain statistically inconclusive.</p>
-          <p><b>Engineering relevance:</b> Learned structural guidance can augment capacity-constrained routing refinement while accepting changes only when actual travel cost decreases.</p>
-          <ul><li>Translate predicted route-mate probabilities into a QUBO for two-route reassignment.</li><li>Derive a capacity-penalty guarantee under integer demands and capacities, assuming a feasible assignment exists.</li><li>Solve, repair capacity violations, rebuild routes deterministically, and accept only cost-reducing changes.</li></ul>
-          <p><b>Evidence signal:</b> Across 96 development neighborhoods, rank correlation rose from 0.367 to 0.410; on 96 independent instances, refinement improved 89 initial neural solutions, while the added learned bias reduced the average reference gap by a statistically inconclusive 0.131 percentage points.</p>
-          <p><b>Watch item:</b> The capacity guarantee applies to global QUBO minima under stated assumptions; solver proposals may still require repair, and better assignment ranking need not yield better final routes.</p>
-          <div class="tags"><span>#VehicleRouting</span> <span>#DiffusionModels</span> <span>#QUBO</span> <span>#CombinatorialOptimization</span> <span>#LearningToOptimize</span></div>
+          <p><b>Key insight:</b> Diffusion-predicted route affinities improve how QUBO scores rank local vehicle-routing assignments, but gains in final routing performance remain statistically inconclusive.</p>
+          <p><b>Engineering relevance:</b> Learned structural guidance can complement classical routing refinement while an acceptance rule ensures that only changes lowering actual travel cost are retained.</p>
+          <ul><li>Convert predicted customer route affinities into a QUBO for two-route reassignment.</li><li>Derive a capacity-penalty bound for integer demands and capacities when a feasible assignment exists.</li><li>Solve, repair capacity violations, rebuild routes, and accept only travel-cost improvements.</li></ul>
+          <p><b>Evidence signal:</b> Across 96 development neighborhoods, rank correlation rose from 0.367 to 0.410; on 96 independent instances, refinement improved 89 initial neural solutions, but its additional 0.131-percentage-point average reference-gap reduction over unguided refinement was statistically inconclusive.</p>
+          <p><b>Watch item:</b> Better assignment ranking does not guarantee better final routes; capacity repair and route reconstruction remain important implementation steps.</p>
+          <div class="tags"><span>#VehicleRouting</span> <span>#DiffusionModels</span> <span>#QUBO</span> <span>#CombinatorialOptimization</span> <span>#LearningGuidedOptimization</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>66</strong></div>
+        <div class="meta"><span>Optimization and PDEs</span><span>arXiv</span><strong>61</strong></div>
         <p class="date">2026-12-30</p>
         <h2>KL convergence of SGLD algorithm under a fourth-moment stochastic-gradient noise assumption</h2>
         <p class="authors">Iosif Lytras</p>
@@ -381,31 +362,50 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48437v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48437v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Under a fourth-moment stochastic-gradient noise assumption, the paper bounds long-run KL divergence between SGLD and Langevin dynamics and establishes non-asymptotic sampling and optimization guarantees.</p>
-          <p><b>Engineering relevance:</b> The results provide theoretical guidance for using noisy-gradient Langevin methods in sampling and optimization, including convex and non-convex settings.</p>
-          <ul><li>Control KL divergence between SGLD and the Langevin SDE under a fourth-moment noise assumption.</li><li>Derive sampling convergence rates under a log-Sobolev inequality, alongside results for the convex case.</li><li>Translate these estimates into non-asymptotic optimization guarantees.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports theoretical guarantees, including sampling rates matching state-of-the-art full-gradient rates under a log-Sobolev inequality, but describes no empirical evaluation.</p>
-          <p><b>Watch item:</b> Practical applicability depends on satisfying the noise-moment and target-distribution assumptions, which may be difficult to verify.</p>
-          <div class="tags"><span>#SGLD</span> <span>#LangevinDynamics</span> <span>#KLDivergence</span> <span>#StochasticOptimization</span> <span>#SamplingTheory</span></div>
+          <p><b>Key insight:</b> The paper bounds long-run KL divergence between SGLD and Langevin dynamics under a fourth-moment stochastic-gradient noise assumption, with sampling convergence rates matching full-gradient benchmarks under a log-Sobolev inequality.</p>
+          <p><b>Engineering relevance:</b> These guarantees help quantify the accuracy of stochastic-gradient sampling and optimization when full-gradient computations are costly.</p>
+          <ul><li>Control KL divergence between SGLD and the Langevin SDE.</li><li>Derive non-asymptotic sampling guarantees under a log-Sobolev inequality and in convex settings.</li><li>Apply the estimates to optimization in convex and non-convex regimes.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical convergence guarantees but mentions no datasets, empirical benchmarks, or numerical evaluations.</p>
+          <p><b>Watch item:</b> Practical applicability requires checking the fourth-moment noise assumption and the structural conditions supporting the relevant convergence guarantee.</p>
+          <div class="tags"><span>#SGLD</span> <span>#LangevinDynamics</span> <span>#StochasticOptimization</span> <span>#SamplingTheory</span> <span>#KLdivergence</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>64</strong></div>
-        <p class="date">2026-12-30</p>
-        <h2>Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems</h2>
-        <p class="authors">Oleg Grynets, Vasyl Lyashkevych, Danylo Kovalchuk, Dmytro Babarytskyi, Dmytro Koziuberda, Viktoriia Tsymbal</p>
-        <p class="abstract">A migration agent may report success when PostgreSQL executes the converted code. However, Oracle might yield a different result for the same input data. This article examines how six studies on Oracle-to-PostgreSQL migration used existing evidence to refine code, select experience-derived rules, and evaluate prompt revisions. Three large language models (LLMs), acting as judges, agreed with execution results in 28 to 35 of 45 cases each. In a separate experiment, PostgreSQL execution feedback enabled the agent to complete 84 of 87 transformations, compared with 71 successful outcomes on the first attempt. An agent that additionally analyzed its own errors and stored the resulting diagnoses in episodic memory completed 85 transformations while consuming approximately 23 percent more tokens than with feedback alone. Seven of the 28 retained rules originated in tests run only on PostgreSQL. Checks against Oracle led to the removal of six rules and the revision of a seventh. Following a prompt update, the median number of accepted transformations matching the original Oracle output increased from 17 to 46 out of 80 development units. For the 36 held-out units, the median increased only from 10 to 11. A decline in reliability may remain undetected when the distribution of success reports remains unchanged. Independent verification of accepted results can reveal such errors before the agent reuses them in subsequent tasks.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.47646v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47646v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Number Theory and Algebra</span><span>arXiv</span><strong>60</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise</h2>
+        <p class="authors">Hai-Xiao Wang</p>
+        <p class="abstract">In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source such as labels or an interaction network. Yet fusing features with a network raises a core challenge: when the noise tails are unknown, the relative reliability of the two sources cannot be calibrated in advance. We address both challenges for community detection in the Degree-Corrected Contextual Stochastic Block Model with feature dimension sublinear in sample size, where community-specific centers, covariances, and noise tails are unknown. First, we establish a supervision barrier: whereas well-separated communities under Gaussian noise allow unsupervised recovery, labels or graph edges are necessary under sub-Gaussian noise at any separation. Second, we design an efficient adaptive fusion algorithm that resolves feature ambiguity via the network or labels and calibrates the feature-to-network weight without knowing the tails or model parameters. Above a sharp threshold in a combined graph-feature signal, our algorithm achieves exact recovery without labels even when neither source alone can, and below it attains an error rate decaying exponentially in this signal with sufficient labels. We further show that when tails can be heavier than a variance-matched Gaussian, this threshold and error exponent are minimax optimal even against an oracle knowing the noise law and model parameters. In the worst case, such tails weaken the feature signal and erase the covariance-difference gains of Gaussian models, yet adapting to unknown tails with our algorithm is asymptotically costless. Our theoretical findings are validated by extensive numerical experiments.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.51147v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.51147v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> An LLM migration agent’s success claim—or successful PostgreSQL execution—does not establish that converted code preserves Oracle results.</p>
-          <p><b>Engineering relevance:</b> Verify accepted migrations against the source database before using their outcomes to build reusable rules or judge prompt improvements.</p>
-          <ul><li>Examine six Oracle-to-PostgreSQL migration studies using evidence of differing strength.</li><li>Compare LLM judgments, execution feedback, and error diagnoses stored in episodic memory.</li><li>Audit learned rules against Oracle and evaluate prompt changes on development and held-out units.</li></ul>
-          <p><b>Evidence signal:</b> Execution feedback raised completed transformations from 71 to 84 of 87; episodic memory reached 85 with approximately 23% more tokens, while prompt revisions improved median Oracle-matching acceptances from 17 to 46 of 80 development units but only 10 to 11 of 36 held-out units.</p>
-          <p><b>Watch item:</b> Development gains may not generalize, and unchanged success-report distributions can conceal declining correctness.</p>
-          <div class="tags"><span>#LLMAgents</span> <span>#DatabaseMigration</span> <span>#EvidenceBasedAI</span> <span>#AgentEvaluation</span> <span>#SemanticCorrectness</span></div>
+          <p><b>Key insight:</b> Under unknown sub-Gaussian noise, features alone can leave communities unidentifiable even at large separation, while adaptive fusion with a network enables optimal recovery.</p>
+          <p><b>Engineering relevance:</b> Multimodal clustering systems can benefit from learning how to weight features against network evidence rather than assuming known noise tails or fixed source reliability.</p>
+          <ul><li>Establish when labels or network edges are necessary to resolve feature ambiguity.</li><li>Adaptively calibrate graph–feature fusion without knowing noise tails or model parameters.</li><li>Achieve exact recovery above a sharp combined-signal threshold and exponentially decreasing error below it with sufficient labels.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical recovery guarantees, minimax optimality under specified noise conditions, and validation through extensive numerical experiments, but provides no numerical results.</p>
+          <p><b>Watch item:</b> Guarantees assume a degree-corrected contextual stochastic block model with feature dimension sublinear in sample size; applicability beyond these assumptions requires validation.</p>
+          <div class="tags"><span>#CommunityDetection</span> <span>#AdaptiveDataFusion</span> <span>#SubGaussianNoise</span> <span>#GraphLearning</span> <span>#StatisticalLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Theorem Proving</span><span>arXiv</span><strong>60</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>Ridge Canonical Correlation Analysis in High Dimensions: Optimality and Tuning</h2>
+        <p class="authors">Pratik Patil</p>
+        <p class="abstract">Canonical correlation analysis (CCA) seeks linear combinations of two sets of variables with maximum population correlation. When both dimensions grow in proportion to the sample size, the fitted combinations can have high training correlation but much lower correlation on new observations. We study how to tune ridge CCA to maximize the squared population correlation of the fitted combinations. We consider a Gaussian model with identity marginal covariances and one nonzero population canonical correlation strictly below one. For each fixed pair of positive penalties, we derive the limiting squared correlation. This limit is positive precisely when the largest generalized eigenvalue of ridge CCA separates from the upper edge of the noise spectrum. We identify oracle penalties that attain sharp asymptotic Bayes and minimax bounds on expected squared population correlation. We estimate the squared population correlation by correcting the covariance matrix of the fitted scores without sample splitting or refitting. For Gaussian data with general covariance, the estimate is uniformly consistent on compact sets of positive penalties under eigenvalue separation. In the one-pair model, the smoothed estimate remains uniformly consistent at the noise edge if the bandwidth tends to zero sufficiently slowly. Maximizing the smoothed estimate attains the oracle limit on increasingly dense grids in a compact set containing the limiting oracle penalties in its interior. Simulations and an analysis of handwritten digits illustrate how the correction can improve estimation even when different tuning rules yield similar performance. Lean 4 proofs of all theoretical results are available at https://pratikpatil.io/lean/ridge-cca/</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.50207v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.50207v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> In a high-dimensional Gaussian model with one correlated variable pair, optimally tuned ridge CCA attains sharp asymptotic Bayes and minimax bounds for squared population correlation.</p>
+          <p><b>Engineering relevance:</b> A corrected score-covariance estimate enables penalty tuning for out-of-sample correlation without sample splitting or refitting.</p>
+          <ul><li>Derive limiting squared population correlation for fixed positive penalties and link positive performance to spectral separation.</li><li>Identify oracle penalties and correct fitted-score covariances to estimate population correlation.</li><li>Maximize a smoothed estimate over increasingly dense penalty grids to attain the oracle limit under stated assumptions.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports simulations, a handwritten-digit analysis, and Lean 4 proofs of all theoretical results.</p>
+          <p><b>Watch item:</b> Oracle optimality is established in a restrictive Gaussian one-pair model; consistency and tuning guarantees require specific spectral, bandwidth, and penalty-grid conditions.</p>
+          <div class="tags"><span>#CanonicalCorrelation</span> <span>#HighDimensionalStatistics</span> <span>#Regularization</span> <span>#HyperparameterTuning</span> <span>#Lean4</span></div>
         </section>
       </article>
     </section>
